@@ -25,7 +25,7 @@ class MainActivity : AppCompatActivity(), View.OnClickListener {
         //
 //        viewBinding.gotoOstextviewactivity.setOnClickListener(this)
         viewBinding.gotoOstextviewactivity.setOnClickListener{
-            startActivity(Intent(this, OSTextViewActivity::class.java))
+            startActivity(Intent(this, SimpleColorClickActivity::class.java))
         }
     }
 

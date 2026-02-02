@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 文本样式属性 -->
+    <declare-styleable name="OSTextAttr">
+        <attr name="os_text_color_style" format="reference"/>
+    </declare-styleable>
+
+    <!-- 核心文本属性 -->
+    <declare-styleable name="CoreTextAttr">
+        <attr name="core_text_color" format="reference"/>
+        <attr name="core_text_color_alpha" format="reference"/>
+    </declare-styleable>
+</resources>

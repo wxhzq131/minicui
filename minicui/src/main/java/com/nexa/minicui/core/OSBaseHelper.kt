@@ -4,16 +4,10 @@ import android.content.Context
 import android.util.AttributeSet
 import java.lang.ref.WeakReference
 
-abstract class OSBaseHelper(atomicLevelHelper: AtomicLevelHelper) {
+abstract class OSBaseHelper(helper: AtomicLevelHelper) {
+    protected val mHelperContext = WeakReference(helper)
 
-    protected val atomicHelperContext = WeakReference(atomicLevelHelper)
+    abstract fun initAttr(context: Context, attrs: AttributeSet?, defStyle: Int)
 
-    protected fun getTarget(): OSTarget? = atomicHelperContext.get()?.target?.get()
-
-    abstract fun initAttr(context: Context, attr: AttributeSet?, defStyle: Int)
-
-    abstract fun getHelperType(): Int
-
-    abstract fun drawableStateChanged(drawableState: IntArray)
-    abstract fun onStateChange(weight: Int, inOrOutState: Int)
+    protected fun getTarget(): OSTarget? = mHelperContext.get()?.target?.get()
 }

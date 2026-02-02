@@ -14,6 +14,7 @@
         app:layout_constraintRight_toRightOf="parent"
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintBottom_toBottomOf="parent"
+        app:os_text_color_style="@style/os_styles_text_color_common_1"
         />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

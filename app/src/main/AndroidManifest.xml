@@ -27,6 +27,11 @@
             android:configChanges="touchscreen|fontScale|locale|layoutDirection|keyboard|keyboardHidden|uiMode"
             android:launchMode="singleTask"
             android:resizeableActivity="true"/>
+        <activity
+            android:name=".SimpleColorClickActivity"
+            android:exported="true"
+            android:label="点击变色示例"
+            android:configChanges="touchscreen|fontScale|locale|layoutDirection|keyboard|keyboardHidden|uiMode" />
     </application>
 
 </manifest>

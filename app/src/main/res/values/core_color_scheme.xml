@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 14 态颜色数组 -->
+    <array name="core_color_foreground">
+        <item>@color/text_normal</item>    <!-- 0 normal -->
+        <item>@color/text_selected</item>  <!-- 1 selected -->
+        <item>@color/text_normal</item>    <!-- 2 focus -->
+        <item>@color/text_disable</item>   <!-- 3 disable -->
+        <item>@color/text_normal</item>    <!-- 4 press -->
+        <item>@color/text_active</item>    <!-- 5 active -->
+        <item>@color/text_normal</item>    <!-- 6 accelerated -->
+        <item>@color/text_normal</item>    <!-- 7 hovered -->
+        <item>@color/text_normal</item>    <!-- 8 drag_can_accept -->
+        <item>@color/text_normal</item>    <!-- 9 drag_hovered -->
+        <item>@color/text_normal</item>    <!-- 10 long_click -->
+        <item>@color/text_active</item>    <!-- 11 select&press -->
+        <item>@color/text_active</item>    <!-- 12 active&press -->
+        <item>@color/text_normal</item>    <!-- 13 select&disable -->
+    </array>
+</resources>
