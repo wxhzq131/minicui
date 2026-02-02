@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 完整的16状态颜色数组,应对16种viewstate -->
+    <array name="os_scheme_color_common_1">
+        <item>@color/color_normal</item>        <!-- 0: normal -->
+        <item>@color/color_selected</item>       <!-- 1: selected -->
+        <item>@color/color_normal</item>         <!-- 2: focus -->
+        <item>@color/color_disabled</item>       <!-- 3: disable -->
+        <item>@color/color_pressed</item>        <!-- 4: press -->
+        <item>@color/color_selected</item>       <!-- 5: active -->
+        <item>@color/color_normal</item>         <!-- 6: accelerated -->
+        <item>@color/color_normal</item>         <!-- 7: hovered -->
+        <item>@color/color_normal</item>         <!-- 8: drag_can_accept -->
+        <item>@color/color_normal</item>         <!-- 9: drag_hovered -->
+        <item>@color/color_normal</item>         <!-- 10: long_click -->
+        <item>@color/color_selected</item>       <!-- 11: select&press -->
+        <item>@color/color_selected</item>       <!-- 12: active&press -->
+        <item>@color/color_disabled</item>       <!-- 13: select&disable -->
+        <item>@color/color_normal</item>        <!-- 14: checked ⭐新增 -->
+        <item>@color/color_normal</item><!-- 15: checked&disable ⭐新增 -->
+    </array>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="os_weight_color_common_1">
+        <item>13</item> <!--13 select&disable -->
+        <item>12</item> <!--12 active&press -->
+        <item>11</item> <!--11 select&press-->
+        <item>10</item> <!--10 long_click-->
+        <item>15</item> <!--10 long_click-->
+        <item>14</item> <!--14 check-->
+        <item>4</item>  <!--4 press-->
+        <item>1</item>  <!--1 selected-->
+        <item>5</item>  <!--5 active-->
+        <item>3</item>  <!--3 disable-->
+        <item>2</item>  <!--2 focus-->
+        <item>6</item>  <!--6 accelerated-->
+        <item>7</item>  <!--7 hovered-->
+        <item>8</item>  <!--8 drag_can_accept-->
+        <item>9</item>  <!--9 drag_hovered-->
+        <item>0</item>  <!--0 normal-->
+    </array>
+</resources>

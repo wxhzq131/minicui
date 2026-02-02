@@ -1,0 +1,60 @@
+package com.nexa.minicui.core.viewstate
+
+object ViewStateBinaryMap {
+    // 16种状态是槽,一条槽可以有很多槽位，槽位可以塞颜色、动画、字体大小、边框、填充、背景等
+    const val BINARY_NORMAL = 0b000000000000
+    const val BINARY_SELECT = 0b010000000000
+    const val BINARY_FOCUS = 0b001000000000
+    const val BINARY_DISABLE = 0b000100000000
+    const val BINARY_PRESS = 0b000010000000
+    const val BINARY_ACTIVE = 0b000001000000
+    const val BINARY_ACCELERATE = 0b000000100000
+    const val BINARY_HOVER = 0b000000010000
+    const val BINARY_DRAG_CAN_ACCEPT = 0b000000001000
+    const val BINARY_DRAG_HOVERED = 0b000000000100
+    const val BINARY_LONG_CLICK = 0b000000000010
+    const val BINARY_CHECKED = 0b000000000001 // 2025-2-17新增checked状态
+    const val BINARY_PRESS_SELECT = 0b010010000000
+    const val BINARY_PRESS_ACTIVE = 0b000011000000
+    const val BINARY_SELECT_DISABLE = 0b010100000000
+    const val BINARY_CHECKED_DISABLE = 0b000100000001 // 2025-2-18新增checked&disable状态
+
+    // 使用索引进行对应
+    const val INDEX_NORMAL = 0
+    const val INDEX_SELECT = 1
+    const val INDEX_FOCUS = 2
+    const val INDEX_DISABLE = 3
+    const val INDEX_PRESS = 4
+    const val INDEX_ACTIVE = 5
+    const val INDEX_ACCELERATE = 6
+    const val INDEX_HOVER = 7
+    const val INDEX_DRAG_CAN_ACCEPT = 8
+    const val INDEX_DRAG_HOVERED = 9
+    const val INDEX_LONG_CLICK = 10
+    const val INDEX_PRESS_SELECT = 11
+    const val INDEX_PRESS_ACTIVE = 12
+    const val INDEX_SELECT_DISABLE = 13
+    const val INDEX_CHECKED = 14
+    const val INDEX_CHECKED_DISABLE = 15
+
+    val map = mapOf<Int, Int>(
+        INDEX_NORMAL to BINARY_NORMAL,
+        INDEX_SELECT to BINARY_SELECT,
+        INDEX_FOCUS to BINARY_FOCUS,
+        INDEX_DISABLE to BINARY_DISABLE,
+        INDEX_PRESS to BINARY_PRESS,
+        INDEX_ACTIVE to BINARY_ACTIVE,
+        INDEX_ACCELERATE to BINARY_ACCELERATE,
+        INDEX_HOVER to BINARY_HOVER,
+        INDEX_DRAG_CAN_ACCEPT to BINARY_DRAG_CAN_ACCEPT,
+        INDEX_DRAG_HOVERED to BINARY_DRAG_HOVERED,
+        INDEX_LONG_CLICK to BINARY_LONG_CLICK,
+        INDEX_PRESS_SELECT to BINARY_PRESS_SELECT,
+        INDEX_PRESS_ACTIVE to BINARY_PRESS_ACTIVE,
+        INDEX_SELECT_DISABLE to BINARY_SELECT_DISABLE,
+        INDEX_CHECKED to BINARY_CHECKED,
+        INDEX_CHECKED_DISABLE to BINARY_CHECKED_DISABLE,
+    )
+
+    fun get() = map
+}

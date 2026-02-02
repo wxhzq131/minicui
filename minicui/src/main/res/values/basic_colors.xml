@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="color_normal">#0A1532</color>
+    <color name="color_selected">#0078D4</color>
+    <color name="color_pressed">#005A9E</color>
+    <color name="color_disabled">#888888</color>
+</resources>

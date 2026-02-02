@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="os_scheme_text_size_common_1">
+        <item>@dimen/size_26</item>   <!-- 0: normal -->
+        <item>@dimen/size_26</item>   <!-- 1: selected -->
+        <item>@dimen/size_26</item>   <!-- 2: focus -->
+        <item>@dimen/size_26</item>    <!-- 3: disable -->
+        <item>@dimen/size_26</item>   <!-- 4: press -->
+        <item>@dimen/size_26</item>   <!-- 5: active -->
+        <item>@dimen/size_26</item>   <!-- 6: accelerated -->
+        <item>@dimen/size_26</item>   <!-- 7: hovered -->
+        <item>@dimen/size_26</item>   <!-- 8: drag_can_accept -->
+        <item>@dimen/size_26</item>   <!-- 9: drag_hovered -->
+        <item>@dimen/size_26</item>   <!-- 10: long_click -->
+        <item>@dimen/size_26</item>   <!-- 11: select&press -->
+        <item>@dimen/size_26</item>   <!-- 12: active&press -->
+        <item>@dimen/size_26</item>    <!-- 13: select&disable -->
+        <item>@dimen/size_26</item>   <!-- 14: checked ⭐新增 -->
+        <item>@dimen/size_26</item>    <!-- 15: checked&disable ⭐新增 -->
+    </array>
+</resources>
