@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/activity_os_text_view"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
@@ -17,8 +18,17 @@
         android:layout_marginBottom="32dp"
         android:textColor="#333333"/>
 
+    <!-- 说明文本 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="初始：黑色\n点击后：蓝色"
+        android:textSize="14sp"
+        android:layout_marginTop="16dp"
+        android:textColor="#666666"/>
+
     <!-- 可点击的 TextView -->
-    <com.nexa.minicui.widget.SimpleOSTextView
+    <com.nexa.minicui.widget.OSTextView
         android:id="@+id/tv_click_me"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -29,13 +39,17 @@
         android:clickable="true"
         android:focusable="true" />
 
-    <!-- 说明文本 -->
-    <TextView
+
+
+    <com.nexa.minicui.widget.OSTextView
+        android:id="@+id/tv2"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="初始：黑色\n点击后：蓝色"
-        android:textSize="14sp"
-        android:layout_marginTop="16dp"
-        android:textColor="#666666"/>
+        android:text="按下蓝色，抬起黑色"
+        android:textSize="32sp"
+        android:padding="24dp"
+        android:background="@android:color/darker_gray"
+        android:clickable="true"
+        android:focusable="true" />
 
 </LinearLayout>

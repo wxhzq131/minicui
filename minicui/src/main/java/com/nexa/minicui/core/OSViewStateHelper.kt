@@ -1,8 +1,8 @@
 package com.nexa.minicui.core
 
+import android.R
 import android.content.Context
 import android.util.AttributeSet
-import android.util.Log
 import android.view.View
 
 /**
@@ -69,25 +69,25 @@ class OSViewStateHelper(helper: AtomicLevelHelper) : OSBaseHelper(helper) {
      * 检查是否处于 activated 状态
      */
     private fun isActivated(): Boolean =
-        mViewState.contains(android.R.attr.state_activated)
+        mViewState.contains(R.attr.state_activated)
 
     /**
      * 检查是否处于 selected 状态
      */
     private fun isSelected(): Boolean =
-        mViewState.contains(android.R.attr.state_selected)
+        mViewState.contains(R.attr.state_selected)
 
     /**
      * 检查是否处于 pressed 状态
      */
     private fun isPressed(): Boolean =
-        mViewState.contains(android.R.attr.state_pressed)
+        mViewState.contains(R.attr.state_pressed)
 
     /**
      * 检查是否处于 focused 状态
      */
     private fun isFocused(): Boolean =
-        mViewState.contains(android.R.attr.state_focused)
+        mViewState.contains(R.attr.state_focused)
 
     companion object {
         const val INDEX_NORMAL = 0

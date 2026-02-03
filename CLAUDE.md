@@ -47,35 +47,50 @@ MiniCUI 是一个 Android UI 框架/库，提供简化的、状态感知的组�
 
 - **`OSTextView.kt`** - 支持状态主题的自定义 AppCompatTextView (minicui/src/main/java/com/nexa/minicui/widget/OSTextView.kt)
 
-### 资源配置系统
+### 资源配置系统 (4层依赖架构)
 
-该库使用基于 XML 的复杂主题配置系统：
+```
+第1层 - 基础定义层
+├── colors.xml
+│   └── 定义: text_normal, text_selected, text_active, text_disable
+└── attrs.xml
+    └── 声明: core_text_attr (全局属性)
 
-- **`basic_colors.xml`** - 基础颜色定义 (color_normal, color_selected, color_disabled, color_pressed)
-- **`basic_dimens.xml`** - 尺寸定义
-- **`basic_alphas.xml`** - 透明度值
-- **`os_weight_view_state.xml`** - 16 个视图状态的优先级顺序（状态组合具有更高优先级）
-- **`os_weight_color.xml`** - 颜色状态优先级映射
-- **`os_weight_text_size.xml`** - 文字大小状态优先级
-- **`os_scheme_*.xml`** - 基于方案的主题配置
+第2层 - 状态方案层 (依赖第1层)
+├── core_color_scheme.xml
+│   └── 引用: colors.xml (@color/text_*)
+│   └── 输出: core_color_foreground[14] - 14态颜色数组
+└── core_alpha_scheme.xml
+    └── 输出: core_color_common_alpha_1[14] - 14态透明度数组
 
-16 个视图状态的优先级顺序（从高到低）：
-1. 选中 & 禁用 (13)
-2. 激活 & 按压 (12)
-3. 选中 & 按压 (11)
-4. 长按 (10)
-5. 长按 (15) - 备用
-6. 勾选 (14)
-7. 按压 (4)
-8. 选中 (1)
-9. 激活 (5)
-10. 禁用 (3)
-11. 焦点 (2)
-12. 加速 (6)
-13. 悬停 (7)
-14. 拖拽可接受 (8)
-15. 拖拽悬停 (9)
-16. 正常 (0) - 默认
+第3层 - 样式属性层 (依赖第2层)
+└── core_text_attrs.xml
+    └── 声明: CoreTextAttr (core_text_color, core_text_color_alpha)
+
+第4层 - 组件使用层
+└── OSTextView.kt
+    └── 读取: core_text_color → core_color_scheme.xml
+    └── 读取: core_text_color_alpha → core_alpha_scheme.xml
+```
+
+**14 个视图状态的数组索引顺序：**
+
+| 索引 | 状态 | 说明 |
+|-----|------|------|
+| 0 | normal | 正常 (默认) |
+| 1 | selected | 选中 |
+| 2 | focus | 焦点 |
+| 3 | disable | 禁用 |
+| 4 | press | 按压 |
+| 5 | active | 激活 |
+| 6 | accelerated | 加速 |
+| 7 | hovered | 悬停 |
+| 8 | drag_can_accept | 拖拽可接受 |
+| 9 | drag_hovered | 拖拽悬停 |
+| 10 | long_click | 长按 |
+| 11 | select&press | 选中 & 按压 (组合态) |
+| 12 | active&press | 激活 & 按压 (组合态) |
+| 13 | select&disable | 选中 & 禁用 (组合态) |
 
 ## 仓库配置
 

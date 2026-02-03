@@ -21,14 +21,8 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-        <activity android:name=".views.OSTextViewActivity"
-            android:allowEmbedded="true"
-            android:exported="true"
-            android:configChanges="touchscreen|fontScale|locale|layoutDirection|keyboard|keyboardHidden|uiMode"
-            android:launchMode="singleTask"
-            android:resizeableActivity="true"/>
         <activity
-            android:name=".SimpleColorClickActivity"
+            android:name=".OSTextViewActivity"
             android:exported="true"
             android:label="点击变色示例"
             android:configChanges="touchscreen|fontScale|locale|layoutDirection|keyboard|keyboardHidden|uiMode" />

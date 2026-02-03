@@ -2,8 +2,11 @@ package com.nexa.minicui.app
 
 import android.os.Bundle
 import android.util.Log
+import android.view.MotionEvent
 import androidx.appcompat.app.AppCompatActivity
-import com.nexa.minicui.widget.SimpleOSTextView
+import com.nexa.minicui.app.databinding.ActivityMainBinding
+import com.nexa.minicui.app.databinding.ActivityOsTextViewBinding
+import com.nexa.minicui.widget.OSTextView
 
 /**
  * 最简单的点击变色示例
@@ -11,13 +14,14 @@ import com.nexa.minicui.widget.SimpleOSTextView
  * 核心逻辑：只有 1 行代码
  * tv.isActivated = !tv.isActivated
  */
-class SimpleColorClickActivity : AppCompatActivity() {
+class OSTextViewActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContentView(R.layout.activity_simple_color_click)
+        val viewBinding = ActivityOsTextViewBinding.inflate(layoutInflater)
+        setContentView(viewBinding.activityOsTextView)
 
-        val tvClickMe = findViewById<SimpleOSTextView>(R.id.tv_click_me)
+        val tvClickMe = findViewById<OSTextView>(R.id.tv_click_me)
 
         // ========== 核心代码开始 ==========
         tvClickMe.setOnClickListener {
@@ -29,6 +33,14 @@ class SimpleColorClickActivity : AppCompatActivity() {
             it.isActivated = !it.isActivated
 
             Log.d("ColorDemo", "点击后: isActivated=${it.isActivated}")
+        }
+
+        viewBinding.tv2.setOnTouchListener { v, event ->
+            when(event.action) {
+                MotionEvent.ACTION_DOWN -> v.isActivated = true
+                MotionEvent.ACTION_UP -> v.isActivated = false
+            }
+            false
         }
         // ========== 核心代码结束 ==========
 
