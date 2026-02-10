@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <style name="core_style_text_size_heading">
-        <item name="core_text_size">@array/core_scheme_text_size_heading</item>
-    </style>
-    <style name="core_style_text_size_plaintext">
-        <item name="core_text_size">@array/core_scheme_text_size_plaintext</item>
-    </style>
-</resources>
