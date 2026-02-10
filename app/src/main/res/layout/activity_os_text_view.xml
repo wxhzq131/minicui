@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/activity_os_text_view"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -8,48 +9,114 @@
     android:padding="16dp"
     android:background="#F5F5F5">
 
-    <!-- 标题说明 -->
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="点击变色示例"
-        android:textSize="24sp"
-        android:textStyle="bold"
-        android:layout_marginBottom="32dp"
-        android:textColor="#333333"/>
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
 
-    <!-- 说明文本 -->
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="初始：黑色\n点击后：蓝色"
-        android:textSize="14sp"
-        android:layout_marginTop="16dp"
-        android:textColor="#666666"/>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
 
-    <!-- 可点击的 TextView -->
-    <com.nexa.minicui.widget.OSTextView
-        android:id="@+id/tv_click_me"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="点击我变色"
-        android:textSize="32sp"
-        android:padding="24dp"
-        android:background="@android:color/darker_gray"
-        android:clickable="true"
-        android:focusable="true" />
+            <com.nexa.minicui.widget.OSTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/size_14"
+                android:background="@drawable/text_border"
+                android:layout_marginBottom="@dimen/size_14"
+                android:text="品牌色-普通文本(通过style)"
+                style="@style/os_text_style_brand_plaintext"
+                />
+
+            <com.nexa.minicui.widget.OSTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/size_14"
+                android:background="@drawable/text_border"
+                android:layout_marginBottom="@dimen/size_14"
+                android:text="品牌色-普通文本(通过core_text_size和text_color组合)"
+                app:core_text_color="@style/core_style_text_color_brand"
+                app:core_text_size="@style/core_style_text_size_plaintext"
+                />
+
+            <com.nexa.minicui.widget.OSTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/size_14"
+                android:background="@drawable/text_border"
+                android:layout_marginBottom="@dimen/size_14"
+                android:text="普通色-正文（通过style）"
+                style="@style/os_text_style_normal_plaintext"
+                />
+
+            <com.nexa.minicui.widget.OSTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/size_14"
+                android:background="@drawable/text_border"
+                android:layout_marginBottom="@dimen/size_14"
+                android:text="普通色-正文-这个只用了style，与下面的view进行对比"
+                style="@style/os_text_style_normal_plaintext"
+                />
+
+            <com.nexa.minicui.widget.OSTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/size_14"
+                android:background="@drawable/text_border"
+                android:layout_marginBottom="@dimen/size_14"
+                android:text="普通色-正文-颜色覆盖为brand-字体大小覆盖为heading"
+                style="@style/os_text_style_normal_heading"
+                app:core_text_color="@style/core_style_text_color_brand"
+                app:core_text_size="@style/core_style_text_size_heading"
+                />
+
+            <com.nexa.minicui.widget.OSTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/size_14"
+                android:background="@drawable/text_border"
+                android:layout_marginBottom="@dimen/size_14"
+                android:text="style和app:core_text_*都没有使用"
+                />
+
+            <com.nexa.minicui.widget.OSTextView
+                android:id="@+id/tv1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/size_14"
+                android:background="@drawable/text_border"
+                android:layout_marginBottom="@dimen/size_14"
+                android:text="品牌色-标题heading-点击设置为disable"
+                style="@style/os_text_style_brand_heading"
+                />
+
+            <com.nexa.minicui.widget.OSTextView
+                android:id="@+id/tv1_reset"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/size_14"
+                android:background="@drawable/text_border"
+                android:layout_marginBottom="@dimen/size_14"
+                android:text="重置上面那个OSTextView"
+                style="@style/os_text_style_brand_heading"
+                />
+
+            <com.nexa.minicui.widget.OSTextView
+                android:id="@+id/tv2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/size_14"
+                android:background="@drawable/text_border"
+                android:layout_marginBottom="@dimen/size_14"
+                android:text="品牌色-标题heading-点击变化"
+                style="@style/os_text_style_brand_heading"
+                />
+
+        </LinearLayout>
+    </ScrollView>
 
 
-
-    <com.nexa.minicui.widget.OSTextView
-        android:id="@+id/tv2"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="按下蓝色，抬起黑色"
-        android:textSize="32sp"
-        android:padding="24dp"
-        android:background="@android:color/darker_gray"
-        android:clickable="true"
-        android:focusable="true" />
 
 </LinearLayout>

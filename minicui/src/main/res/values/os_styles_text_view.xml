@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--品牌色，普通文本-->
+    <style name="os_text_style_brand_plaintext">
+        <item name="core_text_color">@style/core_style_text_color_brand</item>
+        <item name="core_text_size">@style/core_style_text_size_plaintext</item>
+        <!--前面的两个属性在core_attrs_text提供了-->
+        <!--这里后面应该还有core_border、core_animation之类的-->
+    </style>
+    <!--品牌色，heading文本-->
+    <style name="os_text_style_brand_heading">
+        <item name="core_text_color">@style/core_style_text_color_brand</item>
+        <item name="core_text_size">@style/core_style_text_size_heading</item>
+        <!--前面的两个属性在core_attrs_text提供了-->
+        <!--这里后面应该还有core_border、core_animation之类的-->
+    </style>
+    <!--普通色，普通文本-->
+    <style name="os_text_style_normal_plaintext">
+        <item name="core_text_color">@style/core_style_text_color_normal</item>
+        <item name="core_text_size">@style/core_style_text_size_plaintext</item>
+        <!--前面的两个属性在core_attrs_text提供了-->
+        <!--这里后面应该还有core_border、core_animation之类的-->
+    </style>
+    <!--普通色，heading文本-->
+    <style name="os_text_style_normal_heading">
+        <item name="core_text_color">@style/core_style_text_color_normal</item>
+        <item name="core_text_size">@style/core_style_text_size_heading</item>
+        <!--前面的两个属性在core_attrs_text提供了-->
+        <!--这里后面应该还有core_border、core_animation之类的-->
+    </style>
+</resources>

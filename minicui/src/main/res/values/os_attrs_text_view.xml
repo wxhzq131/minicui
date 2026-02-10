@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="os_attrs_text_view">
+        <!--text的size、color在core_attrs_text中已经定义-->
+        <!--text view的其他属性可以在这里定义，例如填充色，动画，背景等-->
+        <!--因为text是大部分控件都存在的，所以text作为一个底层-->
+    </declare-styleable>
+</resources>

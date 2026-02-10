@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="core_style_text_color_normal">
+        <item name="core_text_color">@array/core_scheme_text_color_normal</item>
+        <item name="core_text_alpha">@array/core_scheme_text_alpha_normal</item>
+    </style>
+    <style name="core_style_text_color_brand">
+        <item name="core_text_color">@array/core_scheme_text_color_brand</item>
+        <item name="core_text_alpha">@array/core_scheme_text_alpha_brand</item>
+    </style>
+</resources>

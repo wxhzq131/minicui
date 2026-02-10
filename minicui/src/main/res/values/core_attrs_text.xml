@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="core_attrs_text">
+        <attr name="core_text_color" format="reference" />
+        <attr name="core_text_size" format="reference" />
+        <attr name="core_text_alpha" format="reference" />
+    </declare-styleable>
+</resources>
