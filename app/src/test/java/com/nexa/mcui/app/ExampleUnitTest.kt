@@ -1,4 +1,4 @@
-package com.nexa.minicui.app
+package com.nexa.mcui.app
 
 import org.junit.Test
 

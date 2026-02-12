@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="state_animation_weight_array_1">
+        <item>4</item>   <!--4 press-->
+        <item>1</item>   <!--1 selected-->
+        <item>5</item>   <!--5 active-->
+        <item>3</item>   <!--3 disable-->
+        <item>2</item>  <!--2 focus-->
+    </array>
+</resources>

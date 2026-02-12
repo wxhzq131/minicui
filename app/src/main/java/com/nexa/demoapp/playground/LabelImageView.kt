@@ -1,10 +1,12 @@
-package com.nexa.minicui.playground
+package com.nexa.demoapp.playground
 
 import android.content.Context
 import android.graphics.Canvas
 import android.graphics.Color
 import android.graphics.Paint
 import android.graphics.Path
+import android.graphics.PathMeasure
+import android.graphics.RectF
 import android.util.AttributeSet
 import android.util.Log
 import androidx.appcompat.widget.AppCompatImageView
@@ -62,7 +64,7 @@ class LabelImageView @JvmOverloads constructor(
         // 获取图片实际绘制的矩形区域
         val drawable = drawable
         val matrix = imageMatrix
-        val rect = android.graphics.RectF()
+        val rect = RectF()
 
         if (drawable != null) {
             // 获取drawable的边界
@@ -126,7 +128,7 @@ class LabelImageView @JvmOverloads constructor(
      */
     private fun calculateCenteredTextOffset(text: String, path: Path, paint: Paint): Pair<Float, Float> {
         // 获取路径长度
-        val pathLength = android.graphics.PathMeasure(path, false).length
+        val pathLength = PathMeasure(path, false).length
 
         // 测量文字宽度
         val textWidth = paint.measureText(text)

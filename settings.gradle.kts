@@ -26,6 +26,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "MiniCui"
+rootProject.name = "demoapp"
 include(":app")
-include(":MCUI")
+include(":mcui")

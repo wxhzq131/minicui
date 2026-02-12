@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "com.nexa.minicui.app"
+    namespace = "com.nexa.demoapp.app"
     compileSdk {
         version = release(36)
     }
 
     defaultConfig {
-        applicationId = "com.nexa.minicui.app"
+        applicationId = "com.nexa.demoapp.app"
         minSdk = 30
         targetSdk = 36
         versionCode = 1
@@ -41,6 +41,7 @@ android {
 }
 
 dependencies {
+    implementation(project(":mcui"))
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)
     implementation(libs.material)

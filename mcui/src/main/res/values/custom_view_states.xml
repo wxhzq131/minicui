@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 自定义视图状态 -->
+    <attr name="state_disabled" format="boolean" />
+    <attr name="state_long_click" format="boolean" />
+</resources>

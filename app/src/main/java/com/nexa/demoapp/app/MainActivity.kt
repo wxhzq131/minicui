@@ -1,13 +1,16 @@
-package com.nexa.minicui.app
+package com.nexa.demoapp.app
 
+import android.content.Context
 import android.content.Intent
 import android.os.Bundle
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
-import com.nexa.minicui.app.databinding.ActivityMainBinding
-import com.nexa.minicui.playground.LabelImageViewActivity
+import com.nexa.demoapp.app.databinding.ActivityMainBinding
+import com.nexa.demoapp.playground.CustomWeightDemoActivity
+import com.nexa.demoapp.playground.LabelImageViewActivity
+import com.nexa.demoapp.app.R
 
 class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -23,8 +26,14 @@ class MainActivity : AppCompatActivity() {
         }
 
         mainBinding.btToCustomDraw.setOnClickListener {
-            val intent = Intent(this, LabelImageViewActivity::class.java)
-            startActivity(intent)
+            goto(this, LabelImageViewActivity::class.java)
         }
+        mainBinding.btToCustomWeight.setOnClickListener {
+            goto(this, CustomWeightDemoActivity::class.java)
+        }
+    }
+    private fun goto(packageContext: Context, cls: Class<*>) {
+        val intent = Intent(packageContext, cls)
+        startActivity(intent)
     }
 }

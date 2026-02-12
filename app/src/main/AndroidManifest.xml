@@ -9,7 +9,7 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.MiniCui">
+        android:theme="@style/Theme.demoapp">
         <activity
             android:name=".MainActivity"
             android:exported="true">
@@ -20,7 +20,11 @@
             </intent-filter>
         </activity>
         <activity
-            android:name="com.nexa.minicui.playground.LabelImageViewActivity"
+            android:name="com.nexa.demoapp.playground.LabelImageViewActivity"
+            android:exported="true">
+        </activity>
+        <activity
+            android:name="com.nexa.demoapp.playground.CustomWeightDemoActivity"
             android:exported="true">
         </activity>
     </application>
