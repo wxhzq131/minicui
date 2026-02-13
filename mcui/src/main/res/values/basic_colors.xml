@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<!--===================================文字相关色系 start===================================-->
+    <!--normal色系-->
+    <color name="color_text_normal">#0A1532</color>
+    <!--对比色系-->
+    <color name="color_text_contrast">#ffffff</color>
+    <!--品牌色系-->
+    <color name="color_text_brand">#0078D4</color>
+    <!--error色系-->
+    <color name="color_text_error">#D93A31</color>
+    <!--error色系-->
+    <color name="color_text_tip">#E58F17</color>
+    <!--success色系-->
+    <color name="color_text_success">#27A161</color>
+<!--===================================文字相关色系 end===================================-->
+</resources>
