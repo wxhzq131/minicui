@@ -48,7 +48,7 @@ class OSViewStateHelper(helper: AtomicLevelHelper, private val target: WeakRefer
     private var mCustomizeStateWeightMap: LinkedHashMap<Int, MutableList<Int>>? = null
 
     /**
-     * @description: 状态缓存, key是helper类型，value是权重list
+     * @description: 状态缓存, key是helper类型，value是权重list的其中一个
      * {
      *      HELPER_TYPE_VIEW_STATE：[13,12,11,...,0]的其中一个元素
      *      HELPER_TYPE_COLOR：[13,12,11,...,0]的其中一个元素
@@ -211,7 +211,7 @@ class OSViewStateHelper(helper: AtomicLevelHelper, private val target: WeakRefer
 //                LONG_CLICK_STATE_ATTR_ID
 //            )
 //            needLongClick -> listOf(LONG_CLICK_STATE_ATTR_ID)
-            needDisable -> listOf(DISABLE_ATTR_ID)
+            needDisable -> listOf<Int>(DISABLE_ATTR_ID)
             else -> emptyList()
         }
         val extendDrawableState = drawableState + additionalStates.toIntArray()

@@ -10,8 +10,6 @@ import com.nexa.mcui.widget.OSButton
 
 class DemoOSButtonActivity: AppCompatActivity() {
 
-    private val TAG = "DemoOSButtonActivity"
-
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
@@ -27,5 +25,8 @@ class DemoOSButtonActivity: AppCompatActivity() {
 //        binding.osBtn.setOnViewDisableClickListener { view ->
 //             Toast.makeText(this@DemoOSButtonActivity, "该功能即将开放，敬请期待！", Toast.LENGTH_LONG).show()
 //        }
+    }
+    companion object {
+        private val TAG = "DemoOSButtonActivity"
     }
 }
