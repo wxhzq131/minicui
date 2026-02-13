@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <!-- 核心属性声明 -->
-    <attr name="core_text_attr" format="reference"/>
-</resources>
