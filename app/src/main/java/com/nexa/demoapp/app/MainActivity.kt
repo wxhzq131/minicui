@@ -31,6 +31,10 @@ class MainActivity : AppCompatActivity() {
         mainBinding.btToCustomWeight.setOnClickListener {
             goto(this, CustomWeightDemoActivity::class.java)
         }
+
+        mainBinding.btToOsBtn.setOnClickListener {
+            goto(this, DemoOSButtonActivity::class.java)
+        }
     }
     private fun goto(packageContext: Context, cls: Class<*>) {
         val intent = Intent(packageContext, cls)

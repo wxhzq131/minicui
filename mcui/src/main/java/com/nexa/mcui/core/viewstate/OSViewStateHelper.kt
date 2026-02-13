@@ -3,10 +3,12 @@ package com.nexa.mcui.core.viewstate
 import android.content.Context
 import android.graphics.Canvas
 import android.util.AttributeSet
+import android.util.Log
 import android.view.MotionEvent
 import android.view.View
 import android.view.ViewConfiguration
 import com.nexa.mcui.R
+import android.R as AR
 import com.nexa.mcui.core.AtomicLevelHelper
 import com.nexa.mcui.core.AtomicLevelHelper.Companion.HELPER_TYPE_ANIMATION
 import com.nexa.mcui.core.AtomicLevelHelper.Companion.HELPER_TYPE_BORDER
@@ -55,7 +57,7 @@ class OSViewStateHelper(helper: AtomicLevelHelper, private val target: WeakRefer
      * @author nexa1
      * @date 2026/2/12
     */
-    private var mHelperPreViewState = LinkedHashMap<Int, Int>()
+    private var helperPreViewStateMap = LinkedHashMap<Int, Int>()
 
     private var downX = 0f
     private var downY = 0f
@@ -69,22 +71,169 @@ class OSViewStateHelper(helper: AtomicLevelHelper, private val target: WeakRefer
         loadWeightConfig(context)
     }
 
-    override fun onSizeChanged(w: Int, h: Int, oldw: Int, oldh: Int) {
-
+    override fun getHelperType(): Int {
+        return HELPER_TYPE_VIEW_STATE
     }
 
-    override fun applyTheme() {
+    fun drawableStateChanged(drawableState: IntArray) {
+        mHelperContext.get()?.getHelperList()?.forEach { helper ->
+            val helperType = helper.getHelperType()
+            val weightList = HELPER_WEIGHT_LIST_MAP[helperType]
+            val extendDrawableState = preHandleExt(drawableState)
+            val stateBinary = getStateBinary(extendDrawableState)
+            val helperPreviewState = helperPreViewStateMap[helperType]
 
+            notifyStateExit(helperPreviewState, stateBinary, helper)
+
+            dispatchStateEnter(weightList, stateBinary, helper)
+        }
     }
 
-    override fun draw(canvas: Canvas) {
+    private fun notifyStateExit(helperPreviewState: Int?, stateBinary: Int, helper: OSBaseHelper) {
+        helperPreviewState?.let {
+            val preStateBinary = VIEW_STATE_BINARY_MAP[it]
+            if (preStateBinary != null && (preStateBinary and stateBinary) != preStateBinary) {
+                helper.onStateChange(it, 0)
+            }
+        }
+    }
 
+    /**
+     * @description:
+     * 权重列表示例
+     *
+     *   // [R.array.state_default_weight_array]
+     *   [13, 12, 11, 10, 4, 0]
+     *
+     *   每个数字对应一个状态索引：
+     *   13 → INDEX_VIEW_STATE_SELECT_DISABLE (选中+禁用)
+     *   12 → INDEX_VIEW_STATE_PRESS_ACTIVE  (按压+激活)
+     *   11 → INDEX_VIEW_STATE_PRESS_SELECT  (按压+选中)
+     *   10 → INDEX_VIEW_STATE_LONG_CLICK    (长按)
+     *   4  → INDEX_VIEW_STATE_PRESS        (按压)
+     *   0  → INDEX_VIEW_STATE_NORMAL       (正常)
+     *
+     *   二进制映射 ([VIEW_STATE_BINARY_MAP])
+     *
+     *   13 → 0b010100000000 (SELECT + DISABLE)
+     *   12 → 0b000011000000 (PRESS + ACTIVE)
+     *   11 → 0b010010000000 (PRESS + SELECT)
+     *   4  → 0b000010000000 (PRESS)
+     *   0  → 0b000000000000 (NORMAL)
+     * @param weightList 某一个helper类型对应的权重列表
+     * @param stateBinary 当前状态二进制
+     * @param helper
+     */
+    private fun dispatchStateEnter(weightList: MutableList<Int>?, stateBinary: Int, helper: OSBaseHelper) {
+        val helperType = helper.getHelperType()
+        val helperPreviewState = helperPreViewStateMap[helperType]
+
+        weightList?.forEach { weight ->
+            val binary = VIEW_STATE_BINARY_MAP[weight]?: return@forEach
+            if ((binary and stateBinary) == binary) {
+                if (helperPreviewState != weight) {
+                    helper.onStateChange(weight, 1)
+                    helperPreViewStateMap[helperType] = weight
+                }
+                return
+            }
+            if (helperPreViewStateMap[weight] != INDEX_VIEW_STATE_NORMAL) {
+                helper.onStateChange(INDEX_VIEW_STATE_NORMAL, 1)
+                helperPreViewStateMap[weight] = INDEX_VIEW_STATE_NORMAL
+            }
+        }
     }
 
     override fun onStateChange(state: Int, inOrOutStatus: Int) {
-
+        Log.d(TAG, "$state  $inOrOutStatus")
     }
 
+    /**
+     * @description: 循环drawableState，产出最终的二进制
+     * 例如：drawableState：[16842909, 16842910, 16842919, 16843547, 16843597]
+     * 最终：对应上[x,x,R.attr.state_pressed,x,x]
+     * @param drawableState
+     * @return combineBinary
+     * @author
+     * @date 2026/2/13
+     */
+    private fun getStateBinary(drawableState: IntArray): Int {
+        var combineBinary = BINARY_NORMAL
+        drawableState.forEach { state ->
+            when(state) {
+                AR.attr.state_selected -> combineBinary = combineBinary or BINARY_SELECT
+                DISABLE_ATTR_ID -> combineBinary = combineBinary or BINARY_DISABLE
+                AR.attr.state_focused -> combineBinary = combineBinary or BINARY_FOCUS
+                AR.attr.state_pressed -> combineBinary = combineBinary or BINARY_PRESS
+                AR.attr.state_activated -> combineBinary = combineBinary or BINARY_ACTIVE
+                AR.attr.state_accelerated -> combineBinary = combineBinary or BINARY_ACCELERATE
+                AR.attr.state_hovered -> combineBinary = combineBinary or BINARY_HOVER
+                AR.attr.state_drag_can_accept -> combineBinary = combineBinary or BINARY_DRAG_CAN_ACCEPT
+                AR.attr.state_drag_hovered -> combineBinary = combineBinary or BINARY_DRAG_HOVERED
+                LONG_CLICK_STATE_ATTR_ID -> combineBinary = combineBinary or BINARY_LONG_CLICK
+                AR.attr.state_checked -> combineBinary = combineBinary or BINARY_CHECKED
+            }
+        }
+        return combineBinary
+    }
+    
+    /** 
+     * @description: View原生disabled状态，如果没有enabled状态，就代表当前是disabled
+     * @param: drawableState
+     * @return: 
+     * @author 
+     * @date: 2026/2/13
+     */ 
+    private fun preHandleExt(drawableState: IntArray): IntArray {
+        var isNeedDisable = true
+        drawableState.forEach { state ->
+            when {
+                // TODO:  待实现isLongClickable 接口暴露
+                // !isNeedLongClick && state == android.R.attr.state_pressed && configList?.contains(
+                //     INDEX_LONG_CLICK
+                // ) == true && false/*view.isLongClickable*/ -> {
+                //     isNeedLongClick = true
+                // }
+
+                isNeedDisable && state == android.R.attr.state_enabled -> {
+                    isNeedDisable = false
+                }
+            }
+        }
+        return buildState(drawableState, isNeedDisable)
+    }
+
+    private fun buildState(drawableState: IntArray, needDisable: Boolean): IntArray {
+
+        val additionalStates = when {
+//            needLongClick && needDisable -> listOf(
+//                DISABLE_ATTR_ID,
+//                LONG_CLICK_STATE_ATTR_ID
+//            )
+//            needLongClick -> listOf(LONG_CLICK_STATE_ATTR_ID)
+            needDisable -> listOf(DISABLE_ATTR_ID)
+            else -> emptyList()
+        }
+        val extendDrawableState = drawableState + additionalStates.toIntArray()
+        return extendDrawableState
+    }
+
+
+    /**
+     * @description:
+     *  策略模式 + 责任链模式：
+     *  blendMode 决定处理策略
+     *       ↓
+     *  unit (外部逻辑) ←→ handleDisableClick (内部逻辑)
+     *       ↓
+     *  根据模式决定谁先谁后，或者只用其一
+     *       ↓
+     *  这个设计非常适合需要禁用状态交互的自定义 View 组件库！
+     * @param unit 外部逻辑
+     * @return:
+     * @author
+     * @date: 2026/2/13
+     */
     fun onTouchEvent(
         event: MotionEvent,
         unit: (() -> Boolean)? = null,
@@ -112,6 +261,8 @@ class OSViewStateHelper(helper: AtomicLevelHelper, private val target: WeakRefer
             else -> false
         }
     }
+
+
 
     private fun handleDisableClick(event: MotionEvent): Boolean {
         val targetView = target.get()
@@ -144,12 +295,10 @@ class OSViewStateHelper(helper: AtomicLevelHelper, private val target: WeakRefer
         return false
     }
 
-    override fun getHelperType(): Int {
-        return HELPER_TYPE_VIEW_STATE
-    }
+
 
     /**
-     * @description: 自定义权重更新到 [HELPER_WEIGHT_LIST_MAP],ctrl + 左键可以跳转至对应位置查看数据结构
+     * @description: 自定义权重更新到 [HELPER_WEIGHT_LIST_MAP]
      * @param helperType helper类型
      * @param weightArrayResID 权重数组的resID
      * @author nexa
@@ -164,8 +313,20 @@ class OSViewStateHelper(helper: AtomicLevelHelper, private val target: WeakRefer
 
     }
 
+    override fun onSizeChanged(w: Int, h: Int, oldw: Int, oldh: Int) {
+
+    }
+
+    override fun applyTheme() {
+
+    }
+
+    override fun draw(canvas: Canvas) {
+
+    }
+
     companion object {
-        private const val TAG = "ViewStateHelper"
+        private const val TAG = "OSViewStateHelper"
 
         // values/custom_view_states.xml中定义两个扩展状态,分别是DISABLED和LONG_CLICK
         private val DISABLE_ATTR_ID = R.attr.state_disabled

@@ -6,6 +6,7 @@ import android.view.MotionEvent
 import com.nexa.mcui.core.viewstate.OSViewStateHelper
 import java.lang.ref.WeakReference
 import androidx.annotation.StringDef
+import com.nexa.mcui.core.color.OSColorHelper
 
 class AtomicLevelHelper(target: OSTarget) {
     internal val target = WeakReference(target)
@@ -17,6 +18,11 @@ class AtomicLevelHelper(target: OSTarget) {
             initAttr(context, attrs, defStyle)
             helperList.add(this)
         }
+        OSColorHelper(this, target).apply {
+            initAttr(context, attrs, defStyle)
+            helperList.add(this)
+        }
+
     }
 
     fun onTouchEvent(
@@ -25,6 +31,12 @@ class AtomicLevelHelper(target: OSTarget) {
         @Mode blendMode: String? = MODE_BLEND_PRIORITY_ONESELF
     ): Boolean {
         return getHelper<OSViewStateHelper>(HELPER_TYPE_VIEW_STATE)?.onTouchEvent(event, unit, blendMode) ?: false
+    }
+
+    fun drawableStateChanged(drawableState: IntArray) {
+        getHelper<OSViewStateHelper>(HELPER_TYPE_VIEW_STATE)?.drawableStateChanged(
+            drawableState
+        )
     }
 
     fun getHelperList(): MutableList<OSBaseHelper> {
@@ -56,10 +68,10 @@ class AtomicLevelHelper(target: OSTarget) {
 
         /**
          * @description:
-         * MODE_ONLY_ONESELF 只执行 unit,只用自定义控件自己的触摸处理
-         * MODE_ONLY_DISABLE  只执行 handleDisableClick,只用框架的禁用状态处理
-         * MODE_BLEND_PRIORITY_ONESELF  优先 unit，失败则 handleDisableClick,自定义优先，框架兜底
-         * MODE_BLEND_PRIORITY_DISABLE  优先 handleDisableClick，失败则 unit,框架优先，自定义兜底
+         * MODE_ONLY_ONESELF 逻辑：完全忽略禁用状态处理，只执行外部逻辑
+         * MODE_ONLY_DISABLE  逻辑：只处理禁用状态，忽略外部逻辑
+         * MODE_BLEND_PRIORITY_ONESELF  逻辑：外部处理优先，失败时才处理禁用状态
+         * MODE_BLEND_PRIORITY_DISABLE  逻辑：禁用状态优先处理，处理不了才交给外部
          * @author nexa1
          * @date 2026/2/12
         */
@@ -69,6 +81,11 @@ class AtomicLevelHelper(target: OSTarget) {
         const val MODE_BLEND_PRIORITY_DISABLE = "blend_and_priority_disable"
     }
 
+    /**
+     * @description: 模式类型检查
+     * @author nexa1
+     * @date 2026/2/13
+    */
     @Retention(AnnotationRetention.SOURCE)
     @StringDef(
         MODE_ONLY_DISABLE,
