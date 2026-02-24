@@ -7,7 +7,7 @@ import androidx.appcompat.widget.AppCompatTextView
 import com.nexa.mcui.core.AtomicLevelHelper
 import com.nexa.mcui.core.OSTarget
 
-class OSTextView : AppCompatTextView, OSTarget  {
+open class OSTextView : AppCompatTextView, OSTarget  {
 
     private val mAtomicLevelHelper = AtomicLevelHelper(this)
 

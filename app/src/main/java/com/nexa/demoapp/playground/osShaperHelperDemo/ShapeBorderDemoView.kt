@@ -5,6 +5,7 @@ import android.graphics.Canvas
 import android.graphics.Color
 import android.util.AttributeSet
 import android.view.View
+import androidx.core.graphics.withTranslation
 
 /**
  * ShapeBorderDemoView - 自定义视图
@@ -12,7 +13,7 @@ import android.view.View
  * 核心职责：
  * 1. 组合 OSShapeHelper 和 OSBorderHelper
  * 2. 展示两个 Helper 的协作流程
- * 3. 响应用户配置的变化
+ * 3. 绘制固定的圆角矩形和边框
  *
  * 协作流程：
  * onSizeChanged() → OSShapeHelper.updatePath() → OSBorderHelper.setShapePath()
@@ -31,117 +32,16 @@ class ShapeBorderDemoView @JvmOverloads constructor(
     // 边框绘制器
     private val borderHelper = OSBorderHelper()
 
-    // ==================== 配置属性 ====================
-    // 当前形状类型
-    private var currentShapeType = OSShapeHelper.ShapeType.RECTANGLE
-
-    // 圆角半径
-    private var CornerRadius = 20f
-
-    // 自定义圆角
-    private var topLeft = 30f
-    private var topRight = 10f
-    private var bottomLeft = 10f
-    private var bottomRight = 30f
-
     // ==================== 初始化 ====================
     init {
-        // 启用绘图缓存（提升性能）
+        // 启用绘图
         setWillNotDraw(false)
-    }
 
-    // ==================== 公开方法 - 配置形状 ====================
-
-    /**
-     * 设置形状类型
-     */
-    fun setShapeType(type: OSShapeHelper.ShapeType) {
-        this.currentShapeType = type
-        shapeHelper.setShapeType(type)
-
-        // 更新路径并请求重新绘制
-        updateShapePath()
-        requestLayout()
-        invalidate()
-    }
-
-    /**
-     * 设置圆角半径（用于 ROUND_RECT）
-     */
-    fun setCornerRadius(radius: Float) {
-        this.CornerRadius = radius
-        shapeHelper.setCornerRadius(radius)
-
-        // 更新路径并请求重新绘制
-        updateShapePath()
-        invalidate()
-    }
-
-    /**
-     * 设置自定义圆角（用于 CUSTOM）
-     */
-    fun setCustomCorners(
-        topLeft: Float,
-        topRight: Float,
-        bottomLeft: Float,
-        bottomRight: Float
-    ) {
-        this.topLeft = topLeft
-        this.topRight = topRight
-        this.bottomLeft = bottomLeft
-        this.bottomRight = bottomRight
-
-        shapeHelper.setCustomCorners(topLeft, topRight, bottomLeft, bottomRight)
-
-        // 更新路径并请求重新绘制
-        updateShapePath()
-        invalidate()
-    }
-
-    /**
-     * 更新形状路径
-     * 当形状参数改变时需要调用此方法
-     */
-    private fun updateShapePath() {
-        if (width > 0 && height > 0) {
-            // 计算边框宽度的一半，用于内缩边界
-            val borderWidth = borderHelper.getBorderWidth()
-            val inset = borderWidth / 2f + 4f
-
-            // 计算内缩后的实际绘制区域
-            val insetLeft = (inset + paddingLeft).toInt()
-            val insetTop = (inset + paddingTop).toInt()
-            val insetRight = width - (inset + paddingRight).toInt()
-            val insetBottom = height - (inset + paddingBottom).toInt()
-
-            val actualWidth = insetRight - insetLeft
-            val actualHeight = insetBottom - insetTop
-
-            // 重新生成形状路径（使用内缩后的尺寸）
-            shapeHelper.updatePath(actualWidth, actualHeight)
-            // 将新路径传递给边框助手
-            borderHelper.setShapePath(shapeHelper.getShapePath())
-        }
-    }
-
-    // ==================== 公开方法 - 配置边框 ====================
-
-    /**
-     * 设置边框颜色
-     */
-    fun setBorderColor(color: Int) {
-        borderHelper.setBorderColor(color)
-        invalidate()
-    }
-
-    /**
-     * 设置边框宽度
-     */
-    fun setBorderWidth(width: Float) {
-        borderHelper.setBorderWidth(width)
-        // 边框宽度改变时需要重新计算路径（因为内缩量会改变）
-        updateShapePath()
-        invalidate()
+        // 固定配置：圆角矩形，蓝色边框
+        shapeHelper.setShapeType(OSShapeHelper.ShapeType.ROUND_RECT)
+        shapeHelper.setCornerRadius(40f)
+        borderHelper.setBorderWidth(8f)
+        borderHelper.setBorderColor(Color.parseColor("#2196F3"))
     }
 
     // ==================== View 生命周期方法 ====================
@@ -195,27 +95,13 @@ class ShapeBorderDemoView @JvmOverloads constructor(
         val offsetY = inset + paddingTop
 
         // 保存画布状态
-        val saveCount = canvas.save()
+        canvas.withTranslation(offsetX, offsetY) {
 
-        // 应用偏移量，确保边框完全在视图内
-        canvas.translate(offsetX, offsetY)
+            // 应用偏移量，确保边框完全在视图内
+            // 绘制边框
+            borderHelper.draw(canvas)
 
-        // 绘制边框
-        borderHelper.draw(canvas)
-
-        // 恢复画布状态
-        canvas.restoreToCount(saveCount)
-    }
-
-    // ==================== 调试信息 ====================
-
-    /**
-     * 获取当前配置的描述（用于在 UI 上显示）
-     */
-    fun getConfigDescription(): String {
-        return buildString {
-            append("形状: ${shapeHelper.getShapeDescription()}\n")
-            append(borderHelper.getBorderDescription())
+            // 恢复画布状态
         }
     }
 }
