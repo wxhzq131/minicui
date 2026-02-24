@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <declare-styleable name="OSAttrsText">
-        <attr name="os_text_color" format="reference" />
-        <attr name="os_text_alpha" format="reference" />
+        <attr name="os_style_text_color" format="reference" />
+        <attr name="os_style_text_alpha" format="reference" />
+        <attr name="os_style_text_size" format="reference" />
     </declare-styleable>
 </resources>

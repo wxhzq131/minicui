@@ -1,0 +1,2322 @@
+{
+  "metadata": {
+    "device": {
+      "physicalDevice": {
+        "serialNumber": "127.0.0.1:5555",
+        "isOnline": true,
+        "release": "12",
+        "apiLevel": {
+          "majorVersion": 32,
+          "minorVersion": 0
+        },
+        "featureLevel": 32,
+        "manufacturer": "vivo",
+        "model": "V2241A",
+        "type": "HANDHELD"
+      }
+    },
+    "filter": "package:mine ",
+    "projectApplicationIds": [
+      "com.nexa.demoapp.app",
+      "com.nexa.demoapp.app.test",
+      "com.nexa.mcui.test"
+    ]
+  },
+  "logcatMessages": [
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 1076,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899047,
+          "nanos": 240000000
+        }
+      },
+      "message": "start name: update_network_time, operation: , id: 0"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 1076,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899047,
+          "nanos": 242000000
+        }
+      },
+      "message": "start name: vapi, operation: {\"method\":\"POST\",\"params\":{\"action\":\"get_focus_task\"},\"uri\":\"/tabs/tab\"}, id: 156"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 1076,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899047,
+          "nanos": 243000000
+        }
+      },
+      "message": "start name: vapi, operation: {\"uri\":\"/tools/cmd\",\"method\":\"POST\",\"params\":{\"action\":\"switch_fps_mode\",\"packageName\":\"\"}}, id: 157"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3188,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899047,
+          "nanos": 243000000
+        }
+      },
+      "message": "Proxy: use callback: 1480, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/cmd\",\"method\":\"POST\",\"params\":{\"action\":\"switch_fps_mode\",\"packageName\":\"\"}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3188,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899047,
+          "nanos": 243000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 3186,
+        "tid": 3186,
+        "applicationId": "pid-3186",
+        "processName": "pid-3186",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899047,
+          "nanos": 240000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:5125): avc: denied { execute } for name\u003d\"sh\" dev\u003d\"sda6\" ino\u003d849 scontext\u003du:r:init:s0 tcontext\u003du:object_r:unlabeled:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 3186,
+        "tid": 3186,
+        "applicationId": "pid-3186",
+        "processName": "pid-3186",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899047,
+          "nanos": 240000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:5126): avc: denied { execute_no_trans } for path\u003d\"/system/bin/sh\" dev\u003d\"sda6\" ino\u003d849 scontext\u003du:r:init:s0 tcontext\u003du:object_r:unlabeled:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3188,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899047,
+          "nanos": 248000000
+        }
+      },
+      "message": "Proxy: use callback: 1302, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/cmd\",\"method\":\"POST\",\"params\":{\"action\":\"switch_fps_mode\",\"packageName\":\"\"}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3188,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899047,
+          "nanos": 248000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3188,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899047,
+          "nanos": 249000000
+        }
+      },
+      "message": "Proxy: use callback: 2086, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/cmd\",\"method\":\"POST\",\"params\":{\"action\":\"switch_fps_mode\",\"packageName\":\"\"}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3188,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899047,
+          "nanos": 249000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3187,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899047,
+          "nanos": 249000000
+        }
+      },
+      "message": "Proxy: use callback: 1480, handleNemuInitMessage, name: vapi, params: {\"method\":\"POST\",\"params\":{\"action\":\"get_focus_task\"},\"uri\":\"/tabs/tab\"}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3187,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899047,
+          "nanos": 249000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3187,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899047,
+          "nanos": 250000000
+        }
+      },
+      "message": "Proxy: use callback: 1302, handleNemuInitMessage, name: vapi, params: {\"method\":\"POST\",\"params\":{\"action\":\"get_focus_task\"},\"uri\":\"/tabs/tab\"}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3187,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899047,
+          "nanos": 250000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3188,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899047,
+          "nanos": 250000000
+        }
+      },
+      "message": "Proxy: use callback: 1453, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/cmd\",\"method\":\"POST\",\"params\":{\"action\":\"switch_fps_mode\",\"packageName\":\"\"}}, res: {\"errcode\":0,\"message\":\"OK\"}"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3188,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899047,
+          "nanos": 250000000
+        }
+      },
+      "message": "Proxy: finish handleNemuInitMessage"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3187,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899047,
+          "nanos": 251000000
+        }
+      },
+      "message": "Proxy: use callback: 2086, handleNemuInitMessage, name: vapi, params: {\"method\":\"POST\",\"params\":{\"action\":\"get_focus_task\"},\"uri\":\"/tabs/tab\"}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3187,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899047,
+          "nanos": 251000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3187,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899047,
+          "nanos": 251000000
+        }
+      },
+      "message": "Proxy: use callback: 1453, handleNemuInitMessage, name: vapi, params: {\"method\":\"POST\",\"params\":{\"action\":\"get_focus_task\"},\"uri\":\"/tabs/tab\"}, res: {\"errcode\":0,\"message\":\"OK\",\"return\":{\"id\":\"task:95\",\"taskId\":\"95\"}}"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3187,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899047,
+          "nanos": 252000000
+        }
+      },
+      "message": "Proxy: finish handleNemuInitMessage"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 1076,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899047,
+          "nanos": 257000000
+        }
+      },
+      "message": "start name: vapi, operation: {\"uri\":\"/svma\",\"method\":\"POST\",\"params\":{\"action\":\"request_display_framerate\",\"display_id\":\"0\",\"high_fps\":60,\"low_fps\":60}}, id: 158"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3189,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899047,
+          "nanos": 258000000
+        }
+      },
+      "message": "Proxy: use callback: 1480, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/svma\",\"method\":\"POST\",\"params\":{\"action\":\"request_display_framerate\",\"display_id\":\"0\",\"high_fps\":60,\"low_fps\":60}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3189,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899047,
+          "nanos": 259000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3189,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899047,
+          "nanos": 259000000
+        }
+      },
+      "message": "Proxy: use callback: 1302, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/svma\",\"method\":\"POST\",\"params\":{\"action\":\"request_display_framerate\",\"display_id\":\"0\",\"high_fps\":60,\"low_fps\":60}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3189,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899047,
+          "nanos": 259000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3189,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899047,
+          "nanos": 261000000
+        }
+      },
+      "message": "Proxy: use callback: 2086, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/svma\",\"method\":\"POST\",\"params\":{\"action\":\"request_display_framerate\",\"display_id\":\"0\",\"high_fps\":60,\"low_fps\":60}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3189,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899047,
+          "nanos": 261000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3189,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899047,
+          "nanos": 262000000
+        }
+      },
+      "message": "Proxy: use callback: 1453, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/svma\",\"method\":\"POST\",\"params\":{\"action\":\"request_display_framerate\",\"display_id\":\"0\",\"high_fps\":60,\"low_fps\":60}}, res: {\"errcode\":0,\"message\":\"OK\"}"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3189,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899047,
+          "nanos": 262000000
+        }
+      },
+      "message": "Proxy: finish handleNemuInitMessage"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3190,
+        "tid": 3190,
+        "applicationId": "pid-3190",
+        "processName": "pid-3190",
+        "tag": "ProcessState",
+        "timestamp": {
+          "seconds": 1771899047,
+          "nanos": 272000000
+        }
+      },
+      "message": "Binder ioctl to enable oneway spam detection failed: Invalid argument"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 3190,
+        "tid": 3190,
+        "applicationId": "pid-3190",
+        "processName": "pid-3190",
+        "tag": "cmd",
+        "timestamp": {
+          "seconds": 1771899047,
+          "nanos": 270000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:5127): avc: denied { use } for path\u003d\"/dev/null\" dev\u003d\"tmpfs\" ino\u003d108 scontext\u003du:r:system_server:s0 tcontext\u003du:r:kernel:s0 tclass\u003dfd permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1302,
+        "tid": 1554,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "NetworkTimeUpdateService",
+        "timestamp": {
+          "seconds": 1771899047,
+          "nanos": 276000000
+        }
+      },
+      "message": "Stale NTP fix; forcing refresh"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1130,
+        "tid": 1130,
+        "applicationId": "netd",
+        "processName": "netd",
+        "tag": "Binder:1130_2",
+        "timestamp": {
+          "seconds": 1771899047,
+          "nanos": 280000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:5128): avc: denied { use } for path\u003d\"socket:[28623]\" dev\u003d\"sockfs\" ino\u003d28623 scontext\u003du:r:init:s0 tcontext\u003du:r:system_server:s0 tclass\u003dfd permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1130,
+        "tid": 1130,
+        "applicationId": "netd",
+        "processName": "netd",
+        "tag": "Binder:1130_2",
+        "timestamp": {
+          "seconds": 1771899047,
+          "nanos": 280000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:5129): avc: denied { read write } for path\u003d\"socket:[28623]\" dev\u003d\"sockfs\" ino\u003d28623 scontext\u003du:r:init:s0 tcontext\u003du:r:system_server:s0 tclass\u003dudp_socket permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSViewStateHelper",
+        "timestamp": {
+          "seconds": 1771899048,
+          "nanos": 937000000
+        }
+      },
+      "message": "4  1"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899048,
+          "nanos": 937000000
+        }
+      },
+      "message": "\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d onStateChange START \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899048,
+          "nanos": 937000000
+        }
+      },
+      "message": "state\u003d4, status\u003dENTER, lastAppliedState\u003d0"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899048,
+          "nanos": 937000000
+        }
+      },
+      "message": "lastAppliedTextSize\u003d30.0, lastAppliedTextColor\u003d0xad93a31"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSColorHelper",
+        "timestamp": {
+          "seconds": 1771899048,
+          "nanos": 937000000
+        }
+      },
+      "message": "-16116430"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899048,
+          "nanos": 937000000
+        }
+      },
+      "message": "newTextSize\u003d30.0, newColor\u003d0xff0a1532"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899048,
+          "nanos": 937000000
+        }
+      },
+      "message": "【SKIP】textSize 未改变: 30.0"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899048,
+          "nanos": 937000000
+        }
+      },
+      "message": "【UPDATE】textColor: 0xad93a31 -\u003e 0xff0a1532"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899048,
+          "nanos": 938000000
+        }
+      },
+      "message": "更新 lastAppliedState \u003d 4"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899048,
+          "nanos": 938000000
+        }
+      },
+      "message": "\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d onStateChange END (SUCCESS) \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "RenderThread",
+        "timestamp": {
+          "seconds": 1771899048,
+          "nanos": 940000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:5132): avc: denied { ioctl } for path\u003d\"/dev/vaddress\" dev\u003d\"tmpfs\" ino\u003d10746 ioctlcmd\u003d0x4c19 scontext\u003du:r:untrusted_app:s0:c40,c256,c512,c768 tcontext\u003du:object_r:device:s0 tclass\u003dchr_file permissive\u003d1 app\u003dcom.nexa.demoapp.app"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1302,
+        "tid": 1315,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ServiceManager",
+        "timestamp": {
+          "seconds": 1771899050,
+          "nanos": 129000000
+        }
+      },
+      "message": "Permission failure: android.permission.HIGH_SAMPLING_RATE_SENSORS from uid\u003d10018 pid\u003d3041"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1302,
+        "tid": 3105,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ServiceManager",
+        "timestamp": {
+          "seconds": 1771899050,
+          "nanos": 132000000
+        }
+      },
+      "message": "Permission failure: android.permission.HIGH_SAMPLING_RATE_SENSORS from uid\u003d10018 pid\u003d3041"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSViewStateHelper",
+        "timestamp": {
+          "seconds": 1771899050,
+          "nanos": 383000000
+        }
+      },
+      "message": "12  1"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899050,
+          "nanos": 383000000
+        }
+      },
+      "message": "\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d onStateChange START \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899050,
+          "nanos": 383000000
+        }
+      },
+      "message": "state\u003d12, status\u003dENTER, lastAppliedState\u003d4"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899050,
+          "nanos": 383000000
+        }
+      },
+      "message": "lastAppliedTextSize\u003d30.0, lastAppliedTextColor\u003d0xff0a1532"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSColorHelper",
+        "timestamp": {
+          "seconds": 1771899050,
+          "nanos": 383000000
+        }
+      },
+      "message": "-16116430"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899050,
+          "nanos": 383000000
+        }
+      },
+      "message": "newTextSize\u003d30.0, newColor\u003d0xff0a1532"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899050,
+          "nanos": 383000000
+        }
+      },
+      "message": "【SKIP】textSize 未改变: 30.0"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899050,
+          "nanos": 383000000
+        }
+      },
+      "message": "【SKIP】textColor 未改变: 0xff0a1532"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899050,
+          "nanos": 383000000
+        }
+      },
+      "message": "更新 lastAppliedState \u003d 12"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899050,
+          "nanos": 383000000
+        }
+      },
+      "message": "\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d onStateChange END (SUCCESS) \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "DemoOSTextViewActivity",
+        "timestamp": {
+          "seconds": 1771899050,
+          "nanos": 383000000
+        }
+      },
+      "message": "true"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSViewStateHelper",
+        "timestamp": {
+          "seconds": 1771899050,
+          "nanos": 383000000
+        }
+      },
+      "message": "12  0"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSViewStateHelper",
+        "timestamp": {
+          "seconds": 1771899050,
+          "nanos": 383000000
+        }
+      },
+      "message": "0  1"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSViewStateHelper",
+        "timestamp": {
+          "seconds": 1771899050,
+          "nanos": 383000000
+        }
+      },
+      "message": "5  1"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899050,
+          "nanos": 383000000
+        }
+      },
+      "message": "\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d onStateChange START \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899050,
+          "nanos": 383000000
+        }
+      },
+      "message": "state\u003d12, status\u003dEXIT, lastAppliedState\u003d12"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899050,
+          "nanos": 383000000
+        }
+      },
+      "message": "lastAppliedTextSize\u003d30.0, lastAppliedTextColor\u003d0xff0a1532"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899050,
+          "nanos": 383000000
+        }
+      },
+      "message": "【EXIT】退出状态 12，清除所有缓存"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899050,
+          "nanos": 383000000
+        }
+      },
+      "message": "\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d onStateChange END (EXIT) \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899050,
+          "nanos": 383000000
+        }
+      },
+      "message": "\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d onStateChange START \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899050,
+          "nanos": 383000000
+        }
+      },
+      "message": "state\u003d5, status\u003dENTER, lastAppliedState\u003d-1"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899050,
+          "nanos": 383000000
+        }
+      },
+      "message": "lastAppliedTextSize\u003dnull, lastAppliedTextColor\u003dnull"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSColorHelper",
+        "timestamp": {
+          "seconds": 1771899050,
+          "nanos": 384000000
+        }
+      },
+      "message": "-16116430"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899050,
+          "nanos": 384000000
+        }
+      },
+      "message": "newTextSize\u003d21.0, newColor\u003d0xff0a1532"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899050,
+          "nanos": 384000000
+        }
+      },
+      "message": "【UPDATE】textSize: null -\u003e 21.0"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899050,
+          "nanos": 384000000
+        }
+      },
+      "message": "【UPDATE】textColor: null -\u003e 0xff0a1532"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899050,
+          "nanos": 384000000
+        }
+      },
+      "message": "更新 lastAppliedState \u003d 5"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899050,
+          "nanos": 384000000
+        }
+      },
+      "message": "\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d onStateChange END (SUCCESS) \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1134,
+        "tid": 2966,
+        "applicationId": "android.hardware.audio.service",
+        "processName": "android.hardware.audio.service",
+        "tag": "audio_hw_primary",
+        "timestamp": {
+          "seconds": 1771899050,
+          "nanos": 389000000
+        }
+      },
+      "message": "tunnel_pcm_open called!"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSViewStateHelper",
+        "timestamp": {
+          "seconds": 1771899051,
+          "nanos": 791000000
+        }
+      },
+      "message": "12  1"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899051,
+          "nanos": 792000000
+        }
+      },
+      "message": "\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d onStateChange START \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899051,
+          "nanos": 792000000
+        }
+      },
+      "message": "state\u003d12, status\u003dENTER, lastAppliedState\u003d5"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899051,
+          "nanos": 792000000
+        }
+      },
+      "message": "lastAppliedTextSize\u003d21.0, lastAppliedTextColor\u003d0xff0a1532"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSColorHelper",
+        "timestamp": {
+          "seconds": 1771899051,
+          "nanos": 792000000
+        }
+      },
+      "message": "-16116430"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899051,
+          "nanos": 792000000
+        }
+      },
+      "message": "newTextSize\u003d30.0, newColor\u003d0xff0a1532"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899051,
+          "nanos": 792000000
+        }
+      },
+      "message": "【UPDATE】textSize: 21.0 -\u003e 30.0"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899051,
+          "nanos": 792000000
+        }
+      },
+      "message": "【SKIP】textColor 未改变: 0xff0a1532"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899051,
+          "nanos": 792000000
+        }
+      },
+      "message": "更新 lastAppliedState \u003d 12"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899051,
+          "nanos": 792000000
+        }
+      },
+      "message": "\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d onStateChange END (SUCCESS) \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1302,
+        "tid": 1554,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "SntpClient",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 296000000
+        }
+      },
+      "message": "request time failed: java.net.SocketTimeoutException: Poll timed out"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSViewStateHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 627000000
+        }
+      },
+      "message": "12  0"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSViewStateHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 627000000
+        }
+      },
+      "message": "4  1"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 627000000
+        }
+      },
+      "message": "\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d onStateChange START \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 627000000
+        }
+      },
+      "message": "state\u003d12, status\u003dEXIT, lastAppliedState\u003d12"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 628000000
+        }
+      },
+      "message": "lastAppliedTextSize\u003d30.0, lastAppliedTextColor\u003d0xff0a1532"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 628000000
+        }
+      },
+      "message": "【EXIT】退出状态 12，清除所有缓存"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 628000000
+        }
+      },
+      "message": "\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d onStateChange END (EXIT) \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 628000000
+        }
+      },
+      "message": "\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d onStateChange START \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 628000000
+        }
+      },
+      "message": "state\u003d4, status\u003dENTER, lastAppliedState\u003d-1"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 628000000
+        }
+      },
+      "message": "lastAppliedTextSize\u003dnull, lastAppliedTextColor\u003dnull"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSColorHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 628000000
+        }
+      },
+      "message": "-16116430"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 628000000
+        }
+      },
+      "message": "newTextSize\u003d30.0, newColor\u003d0xff0a1532"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 628000000
+        }
+      },
+      "message": "【UPDATE】textSize: null -\u003e 30.0"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 628000000
+        }
+      },
+      "message": "【UPDATE】textColor: null -\u003e 0xff0a1532"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 628000000
+        }
+      },
+      "message": "更新 lastAppliedState \u003d 4"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 628000000
+        }
+      },
+      "message": "\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d onStateChange END (SUCCESS) \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "DemoOSTextViewActivity",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 628000000
+        }
+      },
+      "message": "false"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSViewStateHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 629000000
+        }
+      },
+      "message": "4  0"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSViewStateHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 629000000
+        }
+      },
+      "message": "0  1"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSViewStateHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 629000000
+        }
+      },
+      "message": "0  1"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSViewStateHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 629000000
+        }
+      },
+      "message": "6  1"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 629000000
+        }
+      },
+      "message": "\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d onStateChange START \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 629000000
+        }
+      },
+      "message": "state\u003d4, status\u003dEXIT, lastAppliedState\u003d4"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 629000000
+        }
+      },
+      "message": "lastAppliedTextSize\u003d30.0, lastAppliedTextColor\u003d0xff0a1532"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 629000000
+        }
+      },
+      "message": "【EXIT】退出状态 4，清除所有缓存"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 629000000
+        }
+      },
+      "message": "\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d onStateChange END (EXIT) \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 629000000
+        }
+      },
+      "message": "\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d onStateChange START \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 629000000
+        }
+      },
+      "message": "state\u003d0, status\u003dENTER, lastAppliedState\u003d-1"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 629000000
+        }
+      },
+      "message": "lastAppliedTextSize\u003dnull, lastAppliedTextColor\u003dnull"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSColorHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 630000000
+        }
+      },
+      "message": "182008369"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 630000000
+        }
+      },
+      "message": "newTextSize\u003d30.0, newColor\u003d0xad93a31"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 630000000
+        }
+      },
+      "message": "【UPDATE】textSize: null -\u003e 30.0"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 630000000
+        }
+      },
+      "message": "【UPDATE】textColor: null -\u003e 0xad93a31"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 630000000
+        }
+      },
+      "message": "更新 lastAppliedState \u003d 0"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 630000000
+        }
+      },
+      "message": "\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d onStateChange END (SUCCESS) \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 630000000
+        }
+      },
+      "message": "\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d onStateChange START \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 630000000
+        }
+      },
+      "message": "state\u003d6, status\u003dENTER, lastAppliedState\u003d0"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 630000000
+        }
+      },
+      "message": "lastAppliedTextSize\u003d30.0, lastAppliedTextColor\u003d0xad93a31"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSColorHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 630000000
+        }
+      },
+      "message": "-16116430"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 630000000
+        }
+      },
+      "message": "newTextSize\u003d30.0, newColor\u003d0xff0a1532"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 630000000
+        }
+      },
+      "message": "【SKIP】textSize 未改变: 30.0"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 631000000
+        }
+      },
+      "message": "【UPDATE】textColor: 0xad93a31 -\u003e 0xff0a1532"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 631000000
+        }
+      },
+      "message": "更新 lastAppliedState \u003d 6"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 3132,
+        "tid": 3132,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771899052,
+          "nanos": 631000000
+        }
+      },
+      "message": "\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d onStateChange END (SUCCESS) \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 1076,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899054,
+          "nanos": 469000000
+        }
+      },
+      "message": "start name: vapi, operation: {\"uri\":\"/tools/cmd\",\"method\":\"POST\",\"params\":{\"action\":\"switch_fps_mode\",\"packageName\":\"\"}}, id: 159"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 1076,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899054,
+          "nanos": 472000000
+        }
+      },
+      "message": "start name: vapi, operation: {\"uri\":\"/svma\",\"method\":\"POST\",\"params\":{\"action\":\"request_display_framerate\",\"display_id\":\"0\",\"high_fps\":60,\"low_fps\":60}}, id: 160"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3196,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899054,
+          "nanos": 473000000
+        }
+      },
+      "message": "Proxy: use callback: 1480, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/cmd\",\"method\":\"POST\",\"params\":{\"action\":\"switch_fps_mode\",\"packageName\":\"\"}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3197,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899054,
+          "nanos": 473000000
+        }
+      },
+      "message": "Proxy: use callback: 1480, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/svma\",\"method\":\"POST\",\"params\":{\"action\":\"request_display_framerate\",\"display_id\":\"0\",\"high_fps\":60,\"low_fps\":60}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3196,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899054,
+          "nanos": 473000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3197,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899054,
+          "nanos": 473000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3197,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899054,
+          "nanos": 474000000
+        }
+      },
+      "message": "Proxy: use callback: 1302, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/svma\",\"method\":\"POST\",\"params\":{\"action\":\"request_display_framerate\",\"display_id\":\"0\",\"high_fps\":60,\"low_fps\":60}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3197,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899054,
+          "nanos": 474000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3196,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899054,
+          "nanos": 474000000
+        }
+      },
+      "message": "Proxy: use callback: 1302, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/cmd\",\"method\":\"POST\",\"params\":{\"action\":\"switch_fps_mode\",\"packageName\":\"\"}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3196,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899054,
+          "nanos": 474000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3196,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899054,
+          "nanos": 474000000
+        }
+      },
+      "message": "Proxy: use callback: 2086, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/cmd\",\"method\":\"POST\",\"params\":{\"action\":\"switch_fps_mode\",\"packageName\":\"\"}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3197,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899054,
+          "nanos": 474000000
+        }
+      },
+      "message": "Proxy: use callback: 2086, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/svma\",\"method\":\"POST\",\"params\":{\"action\":\"request_display_framerate\",\"display_id\":\"0\",\"high_fps\":60,\"low_fps\":60}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3196,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899054,
+          "nanos": 475000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3197,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899054,
+          "nanos": 475000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3196,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899054,
+          "nanos": 476000000
+        }
+      },
+      "message": "Proxy: use callback: 1453, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/cmd\",\"method\":\"POST\",\"params\":{\"action\":\"switch_fps_mode\",\"packageName\":\"\"}}, res: {\"errcode\":0,\"message\":\"OK\"}"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3196,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899054,
+          "nanos": 476000000
+        }
+      },
+      "message": "Proxy: finish handleNemuInitMessage"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3197,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899054,
+          "nanos": 477000000
+        }
+      },
+      "message": "Proxy: use callback: 1453, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/svma\",\"method\":\"POST\",\"params\":{\"action\":\"request_display_framerate\",\"display_id\":\"0\",\"high_fps\":60,\"low_fps\":60}}, res: {\"errcode\":0,\"message\":\"OK\"}"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 3197,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771899054,
+          "nanos": 477000000
+        }
+      },
+      "message": "Proxy: finish handleNemuInitMessage"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1302,
+        "tid": 1554,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "SntpClient",
+        "timestamp": {
+          "seconds": 1771899057,
+          "nanos": 301000000
+        }
+      },
+      "message": "request time failed: java.net.SocketTimeoutException: Poll timed out"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1480,
+        "tid": 1480,
+        "applicationId": "com.android.systemui",
+        "processName": "com.android.systemui",
+        "tag": "RenderThread",
+        "timestamp": {
+          "seconds": 1771899060,
+          "nanos": 10000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:5133): avc: denied { ioctl } for path\u003d\"/dev/vaddress\" dev\u003d\"tmpfs\" ino\u003d10746 ioctlcmd\u003d0x4c19 scontext\u003du:r:platform_app:s0:c512,c768 tcontext\u003du:object_r:device:s0 tclass\u003dchr_file permissive\u003d1 app\u003dcom.android.systemui"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1302,
+        "tid": 1554,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "SntpClient",
+        "timestamp": {
+          "seconds": 1771899062,
+          "nanos": 306000000
+        }
+      },
+      "message": "request time failed: java.net.SocketTimeoutException: Poll timed out"
+    }
+  ]
+}

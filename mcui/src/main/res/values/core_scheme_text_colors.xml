@@ -5,7 +5,7 @@
         <item>@color/color_text_normal</item>   <!--1 selected-->
         <item>@color/color_text_normal</item>   <!--2 focus-->
         <item>@color/color_text_normal</item>   <!--3 disable-->
-        <item>@color/color_text_normal</item>   <!--4 press-->
+        <item>@color/color_text_error</item>   <!--4 press-->
         <item>@color/color_text_normal</item>   <!--5 active-->
         <item>@color/color_text_normal</item>   <!--6 accelerated-->
         <item>@color/color_text_normal</item>   <!--7 hovered-->

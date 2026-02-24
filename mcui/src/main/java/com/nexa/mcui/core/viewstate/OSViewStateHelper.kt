@@ -37,17 +37,6 @@ class OSViewStateHelper(helper: AtomicLevelHelper, private val target: WeakRefer
     OSBaseHelper(helper) {
 
     /**
-     * @description: 定制权重，通过mCustomizeStateWeightMap，修改HELPER_WEIGHT_LIST_MAP，达到覆盖或者新增的目的
-     * {
-     *      HELPER_TYPE_VIEW_STATE：[11,10,13,...,0]
-     *      ...
-     * }
-     * @author nexa1
-     * @date 2026/2/12
-    */
-    private var mCustomizeStateWeightMap: LinkedHashMap<Int, MutableList<Int>>? = null
-
-    /**
      * @description: 状态缓存, key是helper类型，value是权重list的其中一个
      * {
      *      HELPER_TYPE_VIEW_STATE：[13,12,11,...,0]的其中一个元素
@@ -125,23 +114,16 @@ class OSViewStateHelper(helper: AtomicLevelHelper, private val target: WeakRefer
      * @param helper
      */
     private fun dispatchStateEnter(weightList: MutableList<Int>?, stateBinary: Int, helper: OSBaseHelper) {
-        val helperType = helper.getHelperType()
-        val helperPreviewState = helperPreViewStateMap[helperType]
-
+        // 遍历权重列表，找到第一个匹配的状态
         weightList?.forEach { weight ->
             val binary = VIEW_STATE_BINARY_MAP[weight]?: return@forEach
             if ((binary and stateBinary) == binary) {
-                if (helperPreviewState != weight) {
-                    helper.onStateChange(weight, 1)
-                    helperPreViewStateMap[helperType] = weight
-                }
+                helper.onStateChange(weight, 1)
                 return
             }
-            if (helperPreViewStateMap[weight] != INDEX_VIEW_STATE_NORMAL) {
-                helper.onStateChange(INDEX_VIEW_STATE_NORMAL, 1)
-                helperPreViewStateMap[weight] = INDEX_VIEW_STATE_NORMAL
-            }
         }
+        // 如果权重列表中的所有状态都不匹配，默认进入 NORMAL 状态
+        helper.onStateChange(INDEX_VIEW_STATE_NORMAL, 1)
     }
 
     override fun onStateChange(state: Int, inOrOutStatus: Int) {
@@ -159,11 +141,25 @@ class OSViewStateHelper(helper: AtomicLevelHelper, private val target: WeakRefer
      */
     private fun getStateBinary(drawableState: IntArray): Int {
         var combineBinary = BINARY_NORMAL
+//        val stateResIds = StringBuilder().apply {
+//            append("state_selected=${AR.attr.state_selected}, ")
+//            append("state_focused=${AR.attr.state_focused}, ")
+//            append("state_disabled=$DISABLE_ATTR_ID, ")
+//            append("state_pressed=${AR.attr.state_pressed}, ")
+//            append("state_activated=${AR.attr.state_activated}, ")
+//            append("state_accelerated=${AR.attr.state_accelerated}, ")
+//            append("state_hovered=${AR.attr.state_hovered}, ")
+//            append("state_drag_can_accept=${AR.attr.state_drag_can_accept}, ")
+//            append("state_drag_hovered=${AR.attr.state_drag_hovered}, ")
+//            append("state_long_click=$LONG_CLICK_STATE_ATTR_ID, ")
+//            append("state_checked=${AR.attr.state_checked}")
+//        }
+//        Log.d(TAG, "All state resource IDs: [$stateResIds]")
         drawableState.forEach { state ->
             when(state) {
                 AR.attr.state_selected -> combineBinary = combineBinary or BINARY_SELECT
-                DISABLE_ATTR_ID -> combineBinary = combineBinary or BINARY_DISABLE
                 AR.attr.state_focused -> combineBinary = combineBinary or BINARY_FOCUS
+                DISABLE_ATTR_ID -> combineBinary = combineBinary or BINARY_DISABLE
                 AR.attr.state_pressed -> combineBinary = combineBinary or BINARY_PRESS
                 AR.attr.state_activated -> combineBinary = combineBinary or BINARY_ACTIVE
                 AR.attr.state_accelerated -> combineBinary = combineBinary or BINARY_ACCELERATE
@@ -323,6 +319,10 @@ class OSViewStateHelper(helper: AtomicLevelHelper, private val target: WeakRefer
 
     override fun draw(canvas: Canvas) {
 
+    }
+
+    fun getViewStateIndex(viewStateType: Int): Int {
+        return helperPreViewStateMap[viewStateType] ?: INDEX_VIEW_STATE_NORMAL
     }
 
     companion object {

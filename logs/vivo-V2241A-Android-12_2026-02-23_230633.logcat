@@ -1,0 +1,3252 @@
+{
+  "metadata": {
+    "device": {
+      "physicalDevice": {
+        "serialNumber": "127.0.0.1:5555",
+        "isOnline": true,
+        "release": "12",
+        "apiLevel": {
+          "majorVersion": 32,
+          "minorVersion": 0
+        },
+        "featureLevel": 32,
+        "manufacturer": "vivo",
+        "model": "V2241A",
+        "type": "HANDHELD"
+      }
+    },
+    "filter": "package:mine ",
+    "projectApplicationIds": [
+      "com.nexa.demoapp.app",
+      "com.nexa.demoapp.app.test",
+      "com.nexa.mcui.test"
+    ]
+  },
+  "logcatMessages": [
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1065,
+        "tid": 1078,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771859113,
+          "nanos": 602000000
+        }
+      },
+      "message": "start name: vapi, operation: {\"method\":\"POST\",\"params\":{\"action\":\"get_focus_task\"},\"uri\":\"/tabs/tab\"}, id: 1768"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1065,
+        "tid": 1078,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771859113,
+          "nanos": 603000000
+        }
+      },
+      "message": "start name: vapi, operation: {\"uri\":\"/tools/cmd\",\"method\":\"POST\",\"params\":{\"action\":\"switch_fps_mode\",\"packageName\":\"\"}}, id: 1769"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1065,
+        "tid": 10407,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771859113,
+          "nanos": 603000000
+        }
+      },
+      "message": "Proxy: use callback: 1482, handleNemuInitMessage, name: vapi, params: {\"method\":\"POST\",\"params\":{\"action\":\"get_focus_task\"},\"uri\":\"/tabs/tab\"}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1065,
+        "tid": 10407,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771859113,
+          "nanos": 603000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1065,
+        "tid": 10408,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771859113,
+          "nanos": 603000000
+        }
+      },
+      "message": "Proxy: use callback: 1482, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/cmd\",\"method\":\"POST\",\"params\":{\"action\":\"switch_fps_mode\",\"packageName\":\"\"}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1065,
+        "tid": 10407,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771859113,
+          "nanos": 603000000
+        }
+      },
+      "message": "Proxy: use callback: 1301, handleNemuInitMessage, name: vapi, params: {\"method\":\"POST\",\"params\":{\"action\":\"get_focus_task\"},\"uri\":\"/tabs/tab\"}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1065,
+        "tid": 10407,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771859113,
+          "nanos": 603000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1065,
+        "tid": 10408,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771859113,
+          "nanos": 603000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1065,
+        "tid": 10407,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771859113,
+          "nanos": 603000000
+        }
+      },
+      "message": "Proxy: use callback: 1456, handleNemuInitMessage, name: vapi, params: {\"method\":\"POST\",\"params\":{\"action\":\"get_focus_task\"},\"uri\":\"/tabs/tab\"}, res: {\"errcode\":0,\"message\":\"OK\",\"return\":{\"id\":\"task:93\",\"taskId\":\"93\"}}"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1065,
+        "tid": 10408,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771859113,
+          "nanos": 604000000
+        }
+      },
+      "message": "Proxy: use callback: 1301, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/cmd\",\"method\":\"POST\",\"params\":{\"action\":\"switch_fps_mode\",\"packageName\":\"\"}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1065,
+        "tid": 10408,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771859113,
+          "nanos": 604000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1065,
+        "tid": 10407,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771859113,
+          "nanos": 604000000
+        }
+      },
+      "message": "Proxy: finish handleNemuInitMessage"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1065,
+        "tid": 10408,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771859113,
+          "nanos": 604000000
+        }
+      },
+      "message": "Proxy: use callback: 1456, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/cmd\",\"method\":\"POST\",\"params\":{\"action\":\"switch_fps_mode\",\"packageName\":\"\"}}, res: {\"errcode\":0,\"message\":\"OK\"}"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1065,
+        "tid": 10408,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771859113,
+          "nanos": 604000000
+        }
+      },
+      "message": "Proxy: finish handleNemuInitMessage"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1065,
+        "tid": 1078,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771859113,
+          "nanos": 612000000
+        }
+      },
+      "message": "start name: vapi, operation: {\"uri\":\"/svma\",\"method\":\"POST\",\"params\":{\"action\":\"request_display_framerate\",\"display_id\":\"0\",\"high_fps\":60,\"low_fps\":60}}, id: 1770"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1065,
+        "tid": 10409,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771859113,
+          "nanos": 614000000
+        }
+      },
+      "message": "Proxy: use callback: 1482, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/svma\",\"method\":\"POST\",\"params\":{\"action\":\"request_display_framerate\",\"display_id\":\"0\",\"high_fps\":60,\"low_fps\":60}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1065,
+        "tid": 10409,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771859113,
+          "nanos": 614000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1065,
+        "tid": 10409,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771859113,
+          "nanos": 615000000
+        }
+      },
+      "message": "Proxy: use callback: 1301, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/svma\",\"method\":\"POST\",\"params\":{\"action\":\"request_display_framerate\",\"display_id\":\"0\",\"high_fps\":60,\"low_fps\":60}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1065,
+        "tid": 10409,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771859113,
+          "nanos": 615000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1065,
+        "tid": 10409,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771859113,
+          "nanos": 615000000
+        }
+      },
+      "message": "Proxy: use callback: 1456, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/svma\",\"method\":\"POST\",\"params\":{\"action\":\"request_display_framerate\",\"display_id\":\"0\",\"high_fps\":60,\"low_fps\":60}}, res: {\"errcode\":0,\"message\":\"OK\"}"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1065,
+        "tid": 10409,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771859113,
+          "nanos": 615000000
+        }
+      },
+      "message": "Proxy: finish handleNemuInitMessage"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSViewStateHelper",
+        "timestamp": {
+          "seconds": 1771859113,
+          "nanos": 617000000
+        }
+      },
+      "message": "4  1"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771859113,
+          "nanos": 617000000
+        }
+      },
+      "message": "onStateChange: state\u003d4, status\u003dENTER, lastAppliedState\u003d6"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSColorHelper",
+        "timestamp": {
+          "seconds": 1771859113,
+          "nanos": 617000000
+        }
+      },
+      "message": "-16116430"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771859113,
+          "nanos": 618000000
+        }
+      },
+      "message": "newTextSize\u003d30.0, newColor\u003d0xff0a1532"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771859113,
+          "nanos": 618000000
+        }
+      },
+      "message": "更新 lastAppliedState \u003d 4"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSViewStateHelper",
+        "timestamp": {
+          "seconds": 1771859114,
+          "nanos": 776000000
+        }
+      },
+      "message": "12  1"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771859114,
+          "nanos": 777000000
+        }
+      },
+      "message": "onStateChange: state\u003d12, status\u003dENTER, lastAppliedState\u003d4"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSColorHelper",
+        "timestamp": {
+          "seconds": 1771859114,
+          "nanos": 777000000
+        }
+      },
+      "message": "-16116430"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771859114,
+          "nanos": 777000000
+        }
+      },
+      "message": "newTextSize\u003d30.0, newColor\u003d0xff0a1532"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771859114,
+          "nanos": 777000000
+        }
+      },
+      "message": "更新 lastAppliedState \u003d 12"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "DemoOSTextViewActivity",
+        "timestamp": {
+          "seconds": 1771859114,
+          "nanos": 777000000
+        }
+      },
+      "message": "true"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSViewStateHelper",
+        "timestamp": {
+          "seconds": 1771859114,
+          "nanos": 778000000
+        }
+      },
+      "message": "12  0"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSViewStateHelper",
+        "timestamp": {
+          "seconds": 1771859114,
+          "nanos": 778000000
+        }
+      },
+      "message": "0  1"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSViewStateHelper",
+        "timestamp": {
+          "seconds": 1771859114,
+          "nanos": 778000000
+        }
+      },
+      "message": "5  1"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771859114,
+          "nanos": 778000000
+        }
+      },
+      "message": "onStateChange: state\u003d12, status\u003dEXIT, lastAppliedState\u003d12"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSColorHelper",
+        "timestamp": {
+          "seconds": 1771859114,
+          "nanos": 779000000
+        }
+      },
+      "message": "-16116430"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771859114,
+          "nanos": 779000000
+        }
+      },
+      "message": "newTextSize\u003d30.0, newColor\u003d0xff0a1532"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771859114,
+          "nanos": 779000000
+        }
+      },
+      "message": "退出状态 12，保持 lastAppliedState 不变"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771859114,
+          "nanos": 779000000
+        }
+      },
+      "message": "onStateChange: state\u003d5, status\u003dENTER, lastAppliedState\u003d12"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSColorHelper",
+        "timestamp": {
+          "seconds": 1771859114,
+          "nanos": 779000000
+        }
+      },
+      "message": "-16116430"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771859114,
+          "nanos": 780000000
+        }
+      },
+      "message": "newTextSize\u003d21.0, newColor\u003d0xff0a1532"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771859114,
+          "nanos": 780000000
+        }
+      },
+      "message": "更新 textSize"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771859114,
+          "nanos": 780000000
+        }
+      },
+      "message": "更新 lastAppliedState \u003d 5"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1134,
+        "tid": 3183,
+        "applicationId": "android.hardware.audio.service",
+        "processName": "android.hardware.audio.service",
+        "tag": "audio_hw_primary",
+        "timestamp": {
+          "seconds": 1771859114,
+          "nanos": 782000000
+        }
+      },
+      "message": "tunnel_pcm_open called!"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "exa.demoapp.app",
+        "timestamp": {
+          "seconds": 1771859114,
+          "nanos": 773000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44297): avc: denied { read } for scontext\u003du:r:untrusted_app:s0:c40,c256,c512,c768 tcontext\u003du:r:init:s0 tclass\u003dunix_stream_socket permissive\u003d1 app\u003dcom.nexa.demoapp.app"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSViewStateHelper",
+        "timestamp": {
+          "seconds": 1771859120,
+          "nanos": 473000000
+        }
+      },
+      "message": "12  1"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771859120,
+          "nanos": 473000000
+        }
+      },
+      "message": "onStateChange: state\u003d12, status\u003dENTER, lastAppliedState\u003d5"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSColorHelper",
+        "timestamp": {
+          "seconds": 1771859120,
+          "nanos": 473000000
+        }
+      },
+      "message": "-16116430"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771859120,
+          "nanos": 473000000
+        }
+      },
+      "message": "newTextSize\u003d30.0, newColor\u003d0xff0a1532"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771859120,
+          "nanos": 474000000
+        }
+      },
+      "message": "更新 textSize"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771859120,
+          "nanos": 474000000
+        }
+      },
+      "message": "更新 lastAppliedState \u003d 12"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSViewStateHelper",
+        "timestamp": {
+          "seconds": 1771859121,
+          "nanos": 324000000
+        }
+      },
+      "message": "12  0"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSViewStateHelper",
+        "timestamp": {
+          "seconds": 1771859121,
+          "nanos": 324000000
+        }
+      },
+      "message": "4  1"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771859121,
+          "nanos": 324000000
+        }
+      },
+      "message": "onStateChange: state\u003d12, status\u003dEXIT, lastAppliedState\u003d12"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSColorHelper",
+        "timestamp": {
+          "seconds": 1771859121,
+          "nanos": 324000000
+        }
+      },
+      "message": "-16116430"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771859121,
+          "nanos": 324000000
+        }
+      },
+      "message": "newTextSize\u003d30.0, newColor\u003d0xff0a1532"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771859121,
+          "nanos": 324000000
+        }
+      },
+      "message": "退出状态 12，保持 lastAppliedState 不变"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771859121,
+          "nanos": 324000000
+        }
+      },
+      "message": "onStateChange: state\u003d4, status\u003dENTER, lastAppliedState\u003d12"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSColorHelper",
+        "timestamp": {
+          "seconds": 1771859121,
+          "nanos": 325000000
+        }
+      },
+      "message": "-16116430"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771859121,
+          "nanos": 325000000
+        }
+      },
+      "message": "newTextSize\u003d30.0, newColor\u003d0xff0a1532"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771859121,
+          "nanos": 325000000
+        }
+      },
+      "message": "更新 lastAppliedState \u003d 4"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "DemoOSTextViewActivity",
+        "timestamp": {
+          "seconds": 1771859121,
+          "nanos": 325000000
+        }
+      },
+      "message": "false"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSViewStateHelper",
+        "timestamp": {
+          "seconds": 1771859121,
+          "nanos": 325000000
+        }
+      },
+      "message": "4  0"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSViewStateHelper",
+        "timestamp": {
+          "seconds": 1771859121,
+          "nanos": 325000000
+        }
+      },
+      "message": "0  1"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSViewStateHelper",
+        "timestamp": {
+          "seconds": 1771859121,
+          "nanos": 326000000
+        }
+      },
+      "message": "0  1"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSViewStateHelper",
+        "timestamp": {
+          "seconds": 1771859121,
+          "nanos": 326000000
+        }
+      },
+      "message": "6  1"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771859121,
+          "nanos": 326000000
+        }
+      },
+      "message": "onStateChange: state\u003d4, status\u003dEXIT, lastAppliedState\u003d4"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSColorHelper",
+        "timestamp": {
+          "seconds": 1771859121,
+          "nanos": 326000000
+        }
+      },
+      "message": "-16116430"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771859121,
+          "nanos": 326000000
+        }
+      },
+      "message": "newTextSize\u003d30.0, newColor\u003d0xff0a1532"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771859121,
+          "nanos": 326000000
+        }
+      },
+      "message": "退出状态 4，保持 lastAppliedState 不变"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771859121,
+          "nanos": 326000000
+        }
+      },
+      "message": "onStateChange: state\u003d0, status\u003dENTER, lastAppliedState\u003d4"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSColorHelper",
+        "timestamp": {
+          "seconds": 1771859121,
+          "nanos": 326000000
+        }
+      },
+      "message": "182008369"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771859121,
+          "nanos": 327000000
+        }
+      },
+      "message": "newTextSize\u003d30.0, newColor\u003d0xad93a31"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1134,
+        "tid": 3183,
+        "applicationId": "android.hardware.audio.service",
+        "processName": "android.hardware.audio.service",
+        "tag": "audio_hw_primary",
+        "timestamp": {
+          "seconds": 1771859121,
+          "nanos": 327000000
+        }
+      },
+      "message": "tunnel_pcm_open called!"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771859121,
+          "nanos": 327000000
+        }
+      },
+      "message": "更新 textColor"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771859121,
+          "nanos": 327000000
+        }
+      },
+      "message": "更新 lastAppliedState \u003d 0"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771859121,
+          "nanos": 327000000
+        }
+      },
+      "message": "onStateChange: state\u003d6, status\u003dENTER, lastAppliedState\u003d0"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSColorHelper",
+        "timestamp": {
+          "seconds": 1771859121,
+          "nanos": 327000000
+        }
+      },
+      "message": "-16116430"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771859121,
+          "nanos": 328000000
+        }
+      },
+      "message": "newTextSize\u003d30.0, newColor\u003d0xff0a1532"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771859121,
+          "nanos": 328000000
+        }
+      },
+      "message": "更新 textColor"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 10328,
+        "tid": 10328,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1771859121,
+          "nanos": 328000000
+        }
+      },
+      "message": "更新 lastAppliedState \u003d 6"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1142,
+        "tid": 1142,
+        "applicationId": "android.hardware.health@2.0-service",
+        "processName": "android.hardware.health@2.0-service",
+        "tag": "health@2.0-serv",
+        "timestamp": {
+          "seconds": 1771859129,
+          "nanos": 90000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44298): avc: denied { read } for name\u003d\"present\" dev\u003d\"sysfs\" ino\u003d9084 scontext\u003du:r:init:s0 tcontext\u003du:object_r:sysfs:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1142,
+        "tid": 1142,
+        "applicationId": "android.hardware.health@2.0-service",
+        "processName": "android.hardware.health@2.0-service",
+        "tag": "health@2.0-serv",
+        "timestamp": {
+          "seconds": 1771859129,
+          "nanos": 90000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44299): avc: denied { open } for path\u003d\"/sys/devices/virtual/power_supply/battery/present\" dev\u003d\"sysfs\" ino\u003d9084 scontext\u003du:r:init:s0 tcontext\u003du:object_r:sysfs:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1301,
+        "tid": 3775,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "TelephonyManager",
+        "timestamp": {
+          "seconds": 1771859129,
+          "nanos": 112000000
+        }
+      },
+      "message": "requestModemActivityInfo: Received an invalid ModemActivityInfo"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1301,
+        "tid": 3775,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "BatteryExternalStatsWorker",
+        "timestamp": {
+          "seconds": 1771859129,
+          "nanos": 112000000
+        }
+      },
+      "message": "error reading modem stats:ERROR_INVALID_INFO_RECEIVED"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1336,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "system_server",
+        "timestamp": {
+          "seconds": 1771859129,
+          "nanos": 113000000
+        }
+      },
+      "message": "Cannot read thread CPU times for PID 1301"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1068,
+        "tid": 1068,
+        "applicationId": "android.system.suspend@1.0-service",
+        "processName": "android.system.suspend@1.0-service",
+        "tag": "Binder:1068_2",
+        "timestamp": {
+          "seconds": 1771859129,
+          "nanos": 110000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44300): avc: denied { read } for name\u003d\"event_count\" dev\u003d\"sysfs\" ino\u003d10368 scontext\u003du:r:init:s0 tcontext\u003du:object_r:sysfs_wakeup:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1068,
+        "tid": 1068,
+        "applicationId": "android.system.suspend@1.0-service",
+        "processName": "android.system.suspend@1.0-service",
+        "tag": "Binder:1068_2",
+        "timestamp": {
+          "seconds": 1771859129,
+          "nanos": 110000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44301): avc: denied { open } for path\u003d\"/sys/devices/virtual/wakeup/wakeup18/event_count\" dev\u003d\"sysfs\" ino\u003d10368 scontext\u003du:r:init:s0 tcontext\u003du:object_r:sysfs_wakeup:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1067,
+        "tid": 1067,
+        "applicationId": "nemu_sys_opt",
+        "processName": "nemu_sys_opt",
+        "tag": "compat_ram_d",
+        "timestamp": {
+          "seconds": 1771859130,
+          "nanos": 693000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44302): avc: denied { read } for name\u003d\"cpu\" dev\u003d\"proc\" ino\u003d4026532064 scontext\u003du:r:init:s0 tcontext\u003du:object_r:proc_pressure_cpu:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1067,
+        "tid": 1067,
+        "applicationId": "nemu_sys_opt",
+        "processName": "nemu_sys_opt",
+        "tag": "compat_ram_d",
+        "timestamp": {
+          "seconds": 1771859130,
+          "nanos": 693000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44303): avc: denied { open } for path\u003d\"/proc/pressure/cpu\" dev\u003d\"proc\" ino\u003d4026532064 scontext\u003du:r:init:s0 tcontext\u003du:object_r:proc_pressure_cpu:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1067,
+        "tid": 1067,
+        "applicationId": "nemu_sys_opt",
+        "processName": "nemu_sys_opt",
+        "tag": "compat_ram_d",
+        "timestamp": {
+          "seconds": 1771859130,
+          "nanos": 693000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44304): avc: denied { getattr } for path\u003d\"/proc/pressure/cpu\" dev\u003d\"proc\" ino\u003d4026532064 scontext\u003du:r:init:s0 tcontext\u003du:object_r:proc_pressure_cpu:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1067,
+        "tid": 1067,
+        "applicationId": "nemu_sys_opt",
+        "processName": "nemu_sys_opt",
+        "tag": "compat_ram_d",
+        "timestamp": {
+          "seconds": 1771859130,
+          "nanos": 693000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44305): avc: denied { read } for name\u003d\"io\" dev\u003d\"proc\" ino\u003d4026532062 scontext\u003du:r:init:s0 tcontext\u003du:object_r:proc_pressure_io:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1067,
+        "tid": 1067,
+        "applicationId": "nemu_sys_opt",
+        "processName": "nemu_sys_opt",
+        "tag": "compat_ram_d",
+        "timestamp": {
+          "seconds": 1771859130,
+          "nanos": 693000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44306): avc: denied { open } for path\u003d\"/proc/pressure/io\" dev\u003d\"proc\" ino\u003d4026532062 scontext\u003du:r:init:s0 tcontext\u003du:object_r:proc_pressure_io:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1067,
+        "tid": 1067,
+        "applicationId": "nemu_sys_opt",
+        "processName": "nemu_sys_opt",
+        "tag": "compat_ram_d",
+        "timestamp": {
+          "seconds": 1771859130,
+          "nanos": 693000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44307): avc: denied { getattr } for path\u003d\"/proc/pressure/io\" dev\u003d\"proc\" ino\u003d4026532062 scontext\u003du:r:init:s0 tcontext\u003du:object_r:proc_pressure_io:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 10411,
+        "tid": 10411,
+        "applicationId": "pid-10411",
+        "processName": "pid-10411",
+        "tag": "getprop",
+        "timestamp": {
+          "seconds": 1771859142,
+          "nanos": 326000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44308): avc: denied { open } for path\u003d\"/dev/__properties__/u:object_r:aac_drc_prop:s0\" dev\u003d\"tmpfs\" ino\u003d1151 scontext\u003du:r:adbd:s0 tcontext\u003du:object_r:aac_drc_prop:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 10411,
+        "tid": 10411,
+        "applicationId": "pid-10411",
+        "processName": "pid-10411",
+        "tag": "getprop",
+        "timestamp": {
+          "seconds": 1771859142,
+          "nanos": 333000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44309): avc: denied { getattr } for path\u003d\"/dev/__properties__/u:object_r:aac_drc_prop:s0\" dev\u003d\"tmpfs\" ino\u003d1151 scontext\u003du:r:adbd:s0 tcontext\u003du:object_r:aac_drc_prop:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 10411,
+        "tid": 10411,
+        "applicationId": "pid-10411",
+        "processName": "pid-10411",
+        "tag": "getprop",
+        "timestamp": {
+          "seconds": 1771859142,
+          "nanos": 333000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44310): avc: denied { map } for path\u003d\"/dev/__properties__/u:object_r:aac_drc_prop:s0\" dev\u003d\"tmpfs\" ino\u003d1151 scontext\u003du:r:adbd:s0 tcontext\u003du:object_r:aac_drc_prop:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 10411,
+        "tid": 10411,
+        "applicationId": "pid-10411",
+        "processName": "pid-10411",
+        "tag": "getprop",
+        "timestamp": {
+          "seconds": 1771859142,
+          "nanos": 333000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44311): avc: denied { open } for path\u003d\"/dev/__properties__/u:object_r:ab_update_gki_prop:s0\" dev\u003d\"tmpfs\" ino\u003d1153 scontext\u003du:r:adbd:s0 tcontext\u003du:object_r:ab_update_gki_prop:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 10411,
+        "tid": 10411,
+        "applicationId": "pid-10411",
+        "processName": "pid-10411",
+        "tag": "getprop",
+        "timestamp": {
+          "seconds": 1771859142,
+          "nanos": 333000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44312): avc: denied { getattr } for path\u003d\"/dev/__properties__/u:object_r:ab_update_gki_prop:s0\" dev\u003d\"tmpfs\" ino\u003d1153 scontext\u003du:r:adbd:s0 tcontext\u003du:object_r:ab_update_gki_prop:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2371,
+        "tid": 2371,
+        "applicationId": "com.android.phone",
+        "processName": "com.android.phone",
+        "tag": "m.android.phone",
+        "timestamp": {
+          "seconds": 1771859147,
+          "nanos": 410000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44476): avc: denied { sendto } for path\u003d\"/dev/socket/logdw\" scontext\u003du:r:radio:s0 tcontext\u003du:r:init:s0 tclass\u003dunix_dgram_socket permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2371,
+        "tid": 2371,
+        "applicationId": "com.android.phone",
+        "processName": "com.android.phone",
+        "tag": "m.android.phone",
+        "timestamp": {
+          "seconds": 1771859147,
+          "nanos": 410000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44477): avc: denied { call } for scontext\u003du:r:radio:s0 tcontext\u003du:r:init:s0 tclass\u003dbinder permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1165,
+        "tid": 1165,
+        "applicationId": "rild",
+        "processName": "rild",
+        "tag": "rild",
+        "timestamp": {
+          "seconds": 1771859147,
+          "nanos": 410000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44478): avc: denied { call } for scontext\u003du:r:init:s0 tcontext\u003du:r:radio:s0 tclass\u003dbinder permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1050,
+        "tid": 1050,
+        "applicationId": "servicemanager",
+        "processName": "servicemanager",
+        "tag": "servicemanager",
+        "timestamp": {
+          "seconds": 1771859147,
+          "nanos": 410000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44479): avc: denied { transfer } for scontext\u003du:r:init:s0 tcontext\u003du:r:radio:s0 tclass\u003dbinder permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1065,
+        "tid": 1078,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771859150,
+          "nanos": 119000000
+        }
+      },
+      "message": "start name: vapi, operation: {\"uri\":\"/tools/cmd\",\"method\":\"POST\",\"params\":{\"action\":\"switch_fps_mode\",\"packageName\":\"\"}}, id: 1771"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1065,
+        "tid": 10413,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771859150,
+          "nanos": 120000000
+        }
+      },
+      "message": "Proxy: use callback: 1482, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/cmd\",\"method\":\"POST\",\"params\":{\"action\":\"switch_fps_mode\",\"packageName\":\"\"}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1065,
+        "tid": 10413,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771859150,
+          "nanos": 120000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1065,
+        "tid": 10413,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771859150,
+          "nanos": 120000000
+        }
+      },
+      "message": "Proxy: use callback: 1301, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/cmd\",\"method\":\"POST\",\"params\":{\"action\":\"switch_fps_mode\",\"packageName\":\"\"}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1065,
+        "tid": 10413,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771859150,
+          "nanos": 120000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1065,
+        "tid": 1078,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771859150,
+          "nanos": 120000000
+        }
+      },
+      "message": "start name: vapi, operation: {\"uri\":\"/svma\",\"method\":\"POST\",\"params\":{\"action\":\"request_display_framerate\",\"display_id\":\"0\",\"high_fps\":60,\"low_fps\":60}}, id: 1772"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1065,
+        "tid": 10414,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771859150,
+          "nanos": 120000000
+        }
+      },
+      "message": "Proxy: use callback: 1482, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/svma\",\"method\":\"POST\",\"params\":{\"action\":\"request_display_framerate\",\"display_id\":\"0\",\"high_fps\":60,\"low_fps\":60}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1065,
+        "tid": 10414,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771859150,
+          "nanos": 120000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1065,
+        "tid": 10414,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771859150,
+          "nanos": 120000000
+        }
+      },
+      "message": "Proxy: use callback: 1301, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/svma\",\"method\":\"POST\",\"params\":{\"action\":\"request_display_framerate\",\"display_id\":\"0\",\"high_fps\":60,\"low_fps\":60}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1065,
+        "tid": 10414,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771859150,
+          "nanos": 120000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1065,
+        "tid": 10413,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771859150,
+          "nanos": 121000000
+        }
+      },
+      "message": "Proxy: use callback: 1456, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/cmd\",\"method\":\"POST\",\"params\":{\"action\":\"switch_fps_mode\",\"packageName\":\"\"}}, res: {\"errcode\":0,\"message\":\"OK\"}"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1065,
+        "tid": 10413,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771859150,
+          "nanos": 121000000
+        }
+      },
+      "message": "Proxy: finish handleNemuInitMessage"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1065,
+        "tid": 10414,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771859150,
+          "nanos": 121000000
+        }
+      },
+      "message": "Proxy: use callback: 1456, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/svma\",\"method\":\"POST\",\"params\":{\"action\":\"request_display_framerate\",\"display_id\":\"0\",\"high_fps\":60,\"low_fps\":60}}, res: {\"errcode\":0,\"message\":\"OK\"}"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1065,
+        "tid": 10414,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1771859150,
+          "nanos": 122000000
+        }
+      },
+      "message": "Proxy: finish handleNemuInitMessage"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1482,
+        "tid": 1482,
+        "applicationId": "com.android.systemui",
+        "processName": "com.android.systemui",
+        "tag": "ndroid.systemui",
+        "timestamp": {
+          "seconds": 1771859160,
+          "nanos": 0
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44480): avc: denied { read } for scontext\u003du:r:platform_app:s0:c512,c768 tcontext\u003du:r:init:s0 tclass\u003dunix_stream_socket permissive\u003d1 app\u003dcom.android.systemui"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1482,
+        "tid": 1482,
+        "applicationId": "com.android.systemui",
+        "processName": "com.android.systemui",
+        "tag": "ndroid.systemui",
+        "timestamp": {
+          "seconds": 1771859160,
+          "nanos": 0
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44481): avc: denied { call } for scontext\u003du:r:platform_app:s0:c512,c768 tcontext\u003du:r:init:s0 tclass\u003dbinder permissive\u003d1 app\u003dcom.android.systemui"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1482,
+        "tid": 1482,
+        "applicationId": "com.android.systemui",
+        "processName": "com.android.systemui",
+        "tag": "RenderThread",
+        "timestamp": {
+          "seconds": 1771859160,
+          "nanos": 16000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44482): avc: denied { transfer } for scontext\u003du:r:platform_app:s0:c512,c768 tcontext\u003du:r:init:s0 tclass\u003dbinder permissive\u003d1 app\u003dcom.android.systemui"
+    },
+    {
+      "header": {
+        "logLevel": "VERBOSE",
+        "pid": 1301,
+        "tid": 1343,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DisplayPowerController[0]",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 329000000
+        }
+      },
+      "message": "Brightness [0.05] reason changing to: \u0027manual [ dim ]\u0027, previous reason: \u0027manual\u0027."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DisplayDeviceConfig",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 334000000
+        }
+      },
+      "message": "requesting nits when no mapping exists."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DisplayDeviceConfig",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 334000000
+        }
+      },
+      "message": "requesting nits when no mapping exists."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1152,
+        "tid": 2860,
+        "applicationId": "surfaceflinger",
+        "processName": "surfaceflinger",
+        "tag": "HWComposer",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 334000000
+        }
+      },
+      "message": "operator(): operator() failed for display 4619827820427265280: Unsupported (8)"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "SurfaceFlinger",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 335000000
+        }
+      },
+      "message": "setDisplayBrightness: failed to transact: -38"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1301,
+        "tid": 1329,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DropBoxManagerService",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 335000000
+        }
+      },
+      "message": "add tag\u003dsystem_server_wtf isTagEnabled\u003dtrue flags\u003d0x2"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1301,
+        "tid": 1329,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DropBoxManagerService",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 337000000
+        }
+      },
+      "message": "add tag\u003dsystem_server_wtf isTagEnabled\u003dtrue flags\u003d0x2"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DisplayDeviceConfig",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 351000000
+        }
+      },
+      "message": "requesting nits when no mapping exists."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DisplayDeviceConfig",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 351000000
+        }
+      },
+      "message": "requesting nits when no mapping exists."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1152,
+        "tid": 2860,
+        "applicationId": "surfaceflinger",
+        "processName": "surfaceflinger",
+        "tag": "HWComposer",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 351000000
+        }
+      },
+      "message": "operator(): operator() failed for display 4619827820427265280: Unsupported (8)"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "SurfaceFlinger",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 352000000
+        }
+      },
+      "message": "setDisplayBrightness: failed to transact: -38"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1301,
+        "tid": 1329,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DropBoxManagerService",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 352000000
+        }
+      },
+      "message": "add tag\u003dsystem_server_wtf isTagEnabled\u003dtrue flags\u003d0x2"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1301,
+        "tid": 1329,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DropBoxManagerService",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 353000000
+        }
+      },
+      "message": "add tag\u003dsystem_server_wtf isTagEnabled\u003dtrue flags\u003d0x2"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DisplayDeviceConfig",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 367000000
+        }
+      },
+      "message": "requesting nits when no mapping exists."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DisplayDeviceConfig",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 368000000
+        }
+      },
+      "message": "requesting nits when no mapping exists."
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1301,
+        "tid": 1329,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DropBoxManagerService",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 368000000
+        }
+      },
+      "message": "add tag\u003dsystem_server_wtf isTagEnabled\u003dtrue flags\u003d0x2"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1152,
+        "tid": 2860,
+        "applicationId": "surfaceflinger",
+        "processName": "surfaceflinger",
+        "tag": "HWComposer",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 368000000
+        }
+      },
+      "message": "operator(): operator() failed for display 4619827820427265280: Unsupported (8)"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "SurfaceFlinger",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 369000000
+        }
+      },
+      "message": "setDisplayBrightness: failed to transact: -38"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DisplayDeviceConfig",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 384000000
+        }
+      },
+      "message": "requesting nits when no mapping exists."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DisplayDeviceConfig",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 385000000
+        }
+      },
+      "message": "requesting nits when no mapping exists."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1152,
+        "tid": 2860,
+        "applicationId": "surfaceflinger",
+        "processName": "surfaceflinger",
+        "tag": "HWComposer",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 385000000
+        }
+      },
+      "message": "operator(): operator() failed for display 4619827820427265280: Unsupported (8)"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "SurfaceFlinger",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 386000000
+        }
+      },
+      "message": "setDisplayBrightness: failed to transact: -38"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DisplayDeviceConfig",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 401000000
+        }
+      },
+      "message": "requesting nits when no mapping exists."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DisplayDeviceConfig",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 401000000
+        }
+      },
+      "message": "requesting nits when no mapping exists."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1152,
+        "tid": 2860,
+        "applicationId": "surfaceflinger",
+        "processName": "surfaceflinger",
+        "tag": "HWComposer",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 402000000
+        }
+      },
+      "message": "operator(): operator() failed for display 4619827820427265280: Unsupported (8)"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "SurfaceFlinger",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 402000000
+        }
+      },
+      "message": "setDisplayBrightness: failed to transact: -38"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DisplayDeviceConfig",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 418000000
+        }
+      },
+      "message": "requesting nits when no mapping exists."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DisplayDeviceConfig",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 418000000
+        }
+      },
+      "message": "requesting nits when no mapping exists."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1152,
+        "tid": 2860,
+        "applicationId": "surfaceflinger",
+        "processName": "surfaceflinger",
+        "tag": "HWComposer",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 419000000
+        }
+      },
+      "message": "operator(): operator() failed for display 4619827820427265280: Unsupported (8)"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "SurfaceFlinger",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 419000000
+        }
+      },
+      "message": "setDisplayBrightness: failed to transact: -38"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DisplayDeviceConfig",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 434000000
+        }
+      },
+      "message": "requesting nits when no mapping exists."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DisplayDeviceConfig",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 435000000
+        }
+      },
+      "message": "requesting nits when no mapping exists."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1152,
+        "tid": 2860,
+        "applicationId": "surfaceflinger",
+        "processName": "surfaceflinger",
+        "tag": "HWComposer",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 435000000
+        }
+      },
+      "message": "operator(): operator() failed for display 4619827820427265280: Unsupported (8)"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "SurfaceFlinger",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 436000000
+        }
+      },
+      "message": "setDisplayBrightness: failed to transact: -38"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DisplayDeviceConfig",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 451000000
+        }
+      },
+      "message": "requesting nits when no mapping exists."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DisplayDeviceConfig",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 451000000
+        }
+      },
+      "message": "requesting nits when no mapping exists."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1152,
+        "tid": 2860,
+        "applicationId": "surfaceflinger",
+        "processName": "surfaceflinger",
+        "tag": "HWComposer",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 451000000
+        }
+      },
+      "message": "operator(): operator() failed for display 4619827820427265280: Unsupported (8)"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "SurfaceFlinger",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 452000000
+        }
+      },
+      "message": "setDisplayBrightness: failed to transact: -38"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DisplayDeviceConfig",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 468000000
+        }
+      },
+      "message": "requesting nits when no mapping exists."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DisplayDeviceConfig",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 468000000
+        }
+      },
+      "message": "requesting nits when no mapping exists."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1152,
+        "tid": 2860,
+        "applicationId": "surfaceflinger",
+        "processName": "surfaceflinger",
+        "tag": "HWComposer",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 470000000
+        }
+      },
+      "message": "operator(): operator() failed for display 4619827820427265280: Unsupported (8)"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "SurfaceFlinger",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 471000000
+        }
+      },
+      "message": "setDisplayBrightness: failed to transact: -38"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DisplayDeviceConfig",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 484000000
+        }
+      },
+      "message": "requesting nits when no mapping exists."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DisplayDeviceConfig",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 485000000
+        }
+      },
+      "message": "requesting nits when no mapping exists."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1152,
+        "tid": 2860,
+        "applicationId": "surfaceflinger",
+        "processName": "surfaceflinger",
+        "tag": "HWComposer",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 487000000
+        }
+      },
+      "message": "operator(): operator() failed for display 4619827820427265280: Unsupported (8)"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "SurfaceFlinger",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 487000000
+        }
+      },
+      "message": "setDisplayBrightness: failed to transact: -38"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DisplayDeviceConfig",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 503000000
+        }
+      },
+      "message": "requesting nits when no mapping exists."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DisplayDeviceConfig",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 504000000
+        }
+      },
+      "message": "requesting nits when no mapping exists."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1152,
+        "tid": 2860,
+        "applicationId": "surfaceflinger",
+        "processName": "surfaceflinger",
+        "tag": "HWComposer",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 505000000
+        }
+      },
+      "message": "operator(): operator() failed for display 4619827820427265280: Unsupported (8)"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "SurfaceFlinger",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 506000000
+        }
+      },
+      "message": "setDisplayBrightness: failed to transact: -38"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DisplayDeviceConfig",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 518000000
+        }
+      },
+      "message": "requesting nits when no mapping exists."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DisplayDeviceConfig",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 518000000
+        }
+      },
+      "message": "requesting nits when no mapping exists."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1152,
+        "tid": 2860,
+        "applicationId": "surfaceflinger",
+        "processName": "surfaceflinger",
+        "tag": "HWComposer",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 519000000
+        }
+      },
+      "message": "operator(): operator() failed for display 4619827820427265280: Unsupported (8)"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "SurfaceFlinger",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 520000000
+        }
+      },
+      "message": "setDisplayBrightness: failed to transact: -38"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DisplayDeviceConfig",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 534000000
+        }
+      },
+      "message": "requesting nits when no mapping exists."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DisplayDeviceConfig",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 535000000
+        }
+      },
+      "message": "requesting nits when no mapping exists."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1152,
+        "tid": 2860,
+        "applicationId": "surfaceflinger",
+        "processName": "surfaceflinger",
+        "tag": "HWComposer",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 535000000
+        }
+      },
+      "message": "operator(): operator() failed for display 4619827820427265280: Unsupported (8)"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "SurfaceFlinger",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 535000000
+        }
+      },
+      "message": "setDisplayBrightness: failed to transact: -38"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DisplayDeviceConfig",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 551000000
+        }
+      },
+      "message": "requesting nits when no mapping exists."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DisplayDeviceConfig",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 551000000
+        }
+      },
+      "message": "requesting nits when no mapping exists."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1152,
+        "tid": 2860,
+        "applicationId": "surfaceflinger",
+        "processName": "surfaceflinger",
+        "tag": "HWComposer",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 552000000
+        }
+      },
+      "message": "operator(): operator() failed for display 4619827820427265280: Unsupported (8)"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "SurfaceFlinger",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 552000000
+        }
+      },
+      "message": "setDisplayBrightness: failed to transact: -38"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DisplayDeviceConfig",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 568000000
+        }
+      },
+      "message": "requesting nits when no mapping exists."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DisplayDeviceConfig",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 568000000
+        }
+      },
+      "message": "requesting nits when no mapping exists."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1152,
+        "tid": 2860,
+        "applicationId": "surfaceflinger",
+        "processName": "surfaceflinger",
+        "tag": "HWComposer",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 568000000
+        }
+      },
+      "message": "operator(): operator() failed for display 4619827820427265280: Unsupported (8)"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "SurfaceFlinger",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 569000000
+        }
+      },
+      "message": "setDisplayBrightness: failed to transact: -38"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DisplayDeviceConfig",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 584000000
+        }
+      },
+      "message": "requesting nits when no mapping exists."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DisplayDeviceConfig",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 585000000
+        }
+      },
+      "message": "requesting nits when no mapping exists."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1152,
+        "tid": 2860,
+        "applicationId": "surfaceflinger",
+        "processName": "surfaceflinger",
+        "tag": "HWComposer",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 585000000
+        }
+      },
+      "message": "operator(): operator() failed for display 4619827820427265280: Unsupported (8)"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1459,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "SurfaceFlinger",
+        "timestamp": {
+          "seconds": 1771859174,
+          "nanos": 586000000
+        }
+      },
+      "message": "setDisplayBrightness: failed to transact: -38"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1456,
+        "tid": 1456,
+        "applicationId": "com.netease.nemu_vapi_android.nemu",
+        "processName": "com.netease.nemu_vapi_android.nemu",
+        "tag": "DropboxReceiver",
+        "timestamp": {
+          "seconds": 1771859176,
+          "nanos": 339000000
+        }
+      },
+      "message": "dropbox tag: system_server_wtf"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1456,
+        "tid": 1456,
+        "applicationId": "com.netease.nemu_vapi_android.nemu",
+        "processName": "com.netease.nemu_vapi_android.nemu",
+        "tag": "DropboxReceiver",
+        "timestamp": {
+          "seconds": 1771859176,
+          "nanos": 339000000
+        }
+      },
+      "message": "dropbox time: 1771859174369"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1456,
+        "tid": 1456,
+        "applicationId": "com.netease.nemu_vapi_android.nemu",
+        "processName": "com.netease.nemu_vapi_android.nemu",
+        "tag": "DropboxReceiver",
+        "timestamp": {
+          "seconds": 1771859176,
+          "nanos": 339000000
+        }
+      },
+      "message": "dropbox file is not to be trackd"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1456,
+        "tid": 1456,
+        "applicationId": "com.netease.nemu_vapi_android.nemu",
+        "processName": "com.netease.nemu_vapi_android.nemu",
+        "tag": "pi_android.nemu",
+        "timestamp": {
+          "seconds": 1771859176,
+          "nanos": 336000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44483): avc: denied { sendto } for path\u003d\"/dev/socket/logdw\" scontext\u003du:r:system_app:s0 tcontext\u003du:r:init:s0 tclass\u003dunix_dgram_socket permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1147,
+        "tid": 1147,
+        "applicationId": "android.hardware.wifi@1.0-service",
+        "processName": "android.hardware.wifi@1.0-service",
+        "tag": "wifi@1.0-servic",
+        "timestamp": {
+          "seconds": 1771859176,
+          "nanos": 603000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44484): avc: denied { write } for scontext\u003du:r:init:s0 tcontext\u003du:r:init:s0 tclass\u003dnetlink_route_socket permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1147,
+        "tid": 1147,
+        "applicationId": "android.hardware.wifi@1.0-service",
+        "processName": "android.hardware.wifi@1.0-service",
+        "tag": "wifi@1.0-servic",
+        "timestamp": {
+          "seconds": 1771859176,
+          "nanos": 603000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44485): avc: denied { nlmsg_readpriv } for scontext\u003du:r:init:s0 tcontext\u003du:r:init:s0 tclass\u003dnetlink_route_socket permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1147,
+        "tid": 1147,
+        "applicationId": "android.hardware.wifi@1.0-service",
+        "processName": "android.hardware.wifi@1.0-service",
+        "tag": "wifi@1.0-servic",
+        "timestamp": {
+          "seconds": 1771859176,
+          "nanos": 603000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44486): avc: denied { read } for scontext\u003du:r:init:s0 tcontext\u003du:r:init:s0 tclass\u003dnetlink_route_socket permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1579,
+        "tid": 1579,
+        "applicationId": "com.android.networkstack.process",
+        "processName": "com.android.networkstack.process",
+        "tag": "IpClient.wlan0",
+        "timestamp": {
+          "seconds": 1771859179,
+          "nanos": 466000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44487): avc: denied { call } for scontext\u003du:r:network_stack:s0 tcontext\u003du:r:init:s0 tclass\u003dbinder permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1301,
+        "tid": 1336,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "system_server",
+        "timestamp": {
+          "seconds": 1771859189,
+          "nanos": 101000000
+        }
+      },
+      "message": "Cannot read thread CPU times for PID 1301"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1067,
+        "tid": 1071,
+        "applicationId": "nemu_sys_opt",
+        "processName": "nemu_sys_opt",
+        "tag": "NemuSysOpt",
+        "timestamp": {
+          "seconds": 1771859190,
+          "nanos": 696000000
+        }
+      },
+      "message": "Start compat memory"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1067,
+        "tid": 1067,
+        "applicationId": "nemu_sys_opt",
+        "processName": "nemu_sys_opt",
+        "tag": "compat_ram_d",
+        "timestamp": {
+          "seconds": 1771859190,
+          "nanos": 693000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44488): avc: denied { write } for name\u003d\"compact_memory\" dev\u003d\"proc\" ino\u003d20439 scontext\u003du:r:init:s0 tcontext\u003du:object_r:proc:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1067,
+        "tid": 1071,
+        "applicationId": "nemu_sys_opt",
+        "processName": "nemu_sys_opt",
+        "tag": "NemuSysOpt",
+        "timestamp": {
+          "seconds": 1771859190,
+          "nanos": 703000000
+        }
+      },
+      "message": "Compat memory done"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1143,
+        "tid": 1143,
+        "applicationId": "android.hardware.power.stats@1.0-service.mock",
+        "processName": "android.hardware.power.stats@1.0-service.mock",
+        "tag": "android.hardware.power.stats@1.0-service-mock",
+        "timestamp": {
+          "seconds": 1771859197,
+          "nanos": 275000000
+        }
+      },
+      "message": "Failed to getEnergyData"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 10415,
+        "tid": 10415,
+        "applicationId": "pid-10415",
+        "processName": "pid-10415",
+        "tag": "getprop",
+        "timestamp": {
+          "seconds": 1771859202,
+          "nanos": 366000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44489): avc: denied { open } for path\u003d\"/dev/__properties__/u:object_r:ctl_console_prop:s0\" dev\u003d\"tmpfs\" ino\u003d1198 scontext\u003du:r:adbd:s0 tcontext\u003du:object_r:ctl_console_prop:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 10415,
+        "tid": 10415,
+        "applicationId": "pid-10415",
+        "processName": "pid-10415",
+        "tag": "getprop",
+        "timestamp": {
+          "seconds": 1771859202,
+          "nanos": 373000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44490): avc: denied { getattr } for path\u003d\"/dev/__properties__/u:object_r:ctl_console_prop:s0\" dev\u003d\"tmpfs\" ino\u003d1198 scontext\u003du:r:adbd:s0 tcontext\u003du:object_r:ctl_console_prop:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 10415,
+        "tid": 10415,
+        "applicationId": "pid-10415",
+        "processName": "pid-10415",
+        "tag": "getprop",
+        "timestamp": {
+          "seconds": 1771859202,
+          "nanos": 373000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44491): avc: denied { map } for path\u003d\"/dev/__properties__/u:object_r:ctl_console_prop:s0\" dev\u003d\"tmpfs\" ino\u003d1198 scontext\u003du:r:adbd:s0 tcontext\u003du:object_r:ctl_console_prop:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 10415,
+        "tid": 10415,
+        "applicationId": "pid-10415",
+        "processName": "pid-10415",
+        "tag": "getprop",
+        "timestamp": {
+          "seconds": 1771859202,
+          "nanos": 373000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44492): avc: denied { open } for path\u003d\"/dev/__properties__/u:object_r:ctl_fuse_prop:s0\" dev\u003d\"tmpfs\" ino\u003d1201 scontext\u003du:r:adbd:s0 tcontext\u003du:object_r:ctl_fuse_prop:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 10415,
+        "tid": 10415,
+        "applicationId": "pid-10415",
+        "processName": "pid-10415",
+        "tag": "getprop",
+        "timestamp": {
+          "seconds": 1771859202,
+          "nanos": 373000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44493): avc: denied { getattr } for path\u003d\"/dev/__properties__/u:object_r:ctl_fuse_prop:s0\" dev\u003d\"tmpfs\" ino\u003d1201 scontext\u003du:r:adbd:s0 tcontext\u003du:object_r:ctl_fuse_prop:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 10415,
+        "tid": 10415,
+        "applicationId": "pid-10415",
+        "processName": "pid-10415",
+        "tag": "getprop",
+        "timestamp": {
+          "seconds": 1771859202,
+          "nanos": 373000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44494): avc: denied { map } for path\u003d\"/dev/__properties__/u:object_r:ctl_fuse_prop:s0\" dev\u003d\"tmpfs\" ino\u003d1201 scontext\u003du:r:adbd:s0 tcontext\u003du:object_r:ctl_fuse_prop:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 10415,
+        "tid": 10415,
+        "applicationId": "pid-10415",
+        "processName": "pid-10415",
+        "tag": "getprop",
+        "timestamp": {
+          "seconds": 1771859202,
+          "nanos": 373000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44495): avc: denied { open } for path\u003d\"/dev/__properties__/u:object_r:ctl_gsid_prop:s0\" dev\u003d\"tmpfs\" ino\u003d1202 scontext\u003du:r:adbd:s0 tcontext\u003du:object_r:ctl_gsid_prop:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1301,
+        "tid": 1569,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "NetworkTimeUpdateService",
+        "timestamp": {
+          "seconds": 1771859209,
+          "nanos": 547000000
+        }
+      },
+      "message": "Stale NTP fix; forcing refresh"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1130,
+        "tid": 1130,
+        "applicationId": "netd",
+        "processName": "netd",
+        "tag": "Binder:1130_2",
+        "timestamp": {
+          "seconds": 1771859209,
+          "nanos": 546000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44561): avc: denied { read write } for path\u003d\"socket:[65556]\" dev\u003d\"sockfs\" ino\u003d65556 scontext\u003du:r:init:s0 tcontext\u003du:r:system_server:s0 tclass\u003dudp_socket permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1130,
+        "tid": 1130,
+        "applicationId": "netd",
+        "processName": "netd",
+        "tag": "Binder:1130_2",
+        "timestamp": {
+          "seconds": 1771859209,
+          "nanos": 546000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44562): avc: denied { getopt } for scontext\u003du:r:init:s0 tcontext\u003du:r:system_server:s0 tclass\u003dudp_socket permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1130,
+        "tid": 1130,
+        "applicationId": "netd",
+        "processName": "netd",
+        "tag": "Binder:1130_2",
+        "timestamp": {
+          "seconds": 1771859209,
+          "nanos": 546000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:44563): avc: denied { setopt } for lport\u003d34350 scontext\u003du:r:init:s0 tcontext\u003du:r:system_server:s0 tclass\u003dudp_socket permissive\u003d1"
+    }
+  ]
+}

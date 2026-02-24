@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="core_scheme_text_size_plaintext">
+        <item>@dimen/dimen_20_sp</item>   <!--0 normal-->
+        <item>@dimen/dimen_20_sp</item>   <!--1 selected-->
+        <item>@dimen/dimen_20_sp</item>   <!--2 focus-->
+        <item>@dimen/dimen_20_sp</item>   <!--3 disable-->
+        <item>@dimen/dimen_28_sp</item>   <!--4 press-->
+        <item>@dimen/dimen_20_sp</item>   <!--5 active-->
+        <item>@dimen/dimen_20_sp</item>   <!--6 accelerated-->
+        <item>@dimen/dimen_20_sp</item>   <!--7 hovered-->
+        <item>@dimen/dimen_20_sp</item>   <!--8 drag_can_accept-->
+        <item>@dimen/dimen_20_sp</item>   <!--9 drag_hovered-->
+        <item>@dimen/dimen_20_sp</item>   <!--10 long_click-->
+        <item>@dimen/dimen_20_sp</item>   <!--11 select&press-->
+        <item>@dimen/dimen_20_sp</item>   <!--12 active&press -->
+        <item>@dimen/dimen_20_sp</item>   <!--13 select&disable -->
+    </array>
+    <array name="core_scheme_text_size_heading">
+        <item>@dimen/dimen_32_sp</item>   <!--0 normal-->
+        <item>@dimen/dimen_32_sp</item>   <!--1 selected-->
+        <item>@dimen/dimen_32_sp</item>   <!--2 focus-->
+        <item>@dimen/dimen_32_sp</item>   <!--3 disable-->
+        <item>@dimen/dimen_32_sp</item>   <!--4 press-->
+        <item>@dimen/dimen_32_sp</item>   <!--5 active-->
+        <item>@dimen/dimen_32_sp</item>   <!--6 accelerated-->
+        <item>@dimen/dimen_32_sp</item>   <!--7 hovered-->
+        <item>@dimen/dimen_32_sp</item>   <!--8 drag_can_accept-->
+        <item>@dimen/dimen_32_sp</item>   <!--9 drag_hovered-->
+        <item>@dimen/dimen_32_sp</item>   <!--10 long_click-->
+        <item>@dimen/dimen_32_sp</item>   <!--11 select&press-->
+        <item>@dimen/dimen_32_sp</item>   <!--12 active&press -->
+        <item>@dimen/dimen_32_sp</item>   <!--13 select&disable -->
+    </array>
+</resources>

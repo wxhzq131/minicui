@@ -7,6 +7,7 @@ import com.nexa.mcui.core.viewstate.OSViewStateHelper
 import java.lang.ref.WeakReference
 import androidx.annotation.StringDef
 import com.nexa.mcui.core.color.OSColorHelper
+import com.nexa.mcui.core.text.OSTextHelper
 
 class AtomicLevelHelper(target: OSTarget) {
     internal val target = WeakReference(target)
@@ -18,7 +19,11 @@ class AtomicLevelHelper(target: OSTarget) {
             initAttr(context, attrs, defStyle)
             helperList.add(this)
         }
-        OSColorHelper(this, target).apply {
+        OSColorHelper(this).apply {
+            initAttr(context, attrs, defStyle)
+            helperList.add(this)
+        }
+        OSTextHelper(this).apply {
             initAttr(context, attrs, defStyle)
             helperList.add(this)
         }

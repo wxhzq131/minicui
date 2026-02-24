@@ -35,6 +35,9 @@ class MainActivity : AppCompatActivity() {
         mainBinding.btToOsBtn.setOnClickListener {
             goto(this, DemoOSButtonActivity::class.java)
         }
+        mainBinding.btToOsTextView.setOnClickListener {
+            goto(this, DemoOSTextViewActivity::class.java)
+        }
     }
     private fun goto(packageContext: Context, cls: Class<*>) {
         val intent = Intent(packageContext, cls)

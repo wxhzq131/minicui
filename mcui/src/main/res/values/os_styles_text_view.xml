@@ -1,2 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources></resources>
+<resources>
+    <style name="os_style_text_view_default">
+        <item name="os_style_text_color">@style/os_style_text_color_default</item>
+        <item name="os_style_text_size">@style/os_style_text_size_default</item>
+    </style>
+    <style name="os_style_text_view_plaintext">
+        <item name="os_style_text_color">@style/os_style_text_color_normal</item>
+        <item name="os_style_text_size">@style/os_style_text_size_plaintext</item>
+    </style>
+    <style name="os_style_text_view_heading">
+        <item name="os_style_text_color">@style/os_style_text_color_normal</item>
+        <item name="os_style_text_size">@style/os_style_text_size_heading</item>
+    </style>
+    <style name="os_style_text_view_heading_brand">
+        <item name="os_style_text_color">@style/os_style_text_color_brand</item>
+        <item name="os_style_text_size">@style/os_style_text_size_heading</item>
+    </style>
+</resources>
