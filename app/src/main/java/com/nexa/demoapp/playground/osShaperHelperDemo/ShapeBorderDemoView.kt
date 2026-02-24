@@ -59,7 +59,8 @@ class ShapeBorderDemoView @JvmOverloads constructor(
         this.currentShapeType = type
         shapeHelper.setShapeType(type)
 
-        // 请求重新绘制
+        // 更新路径并请求重新绘制
+        updateShapePath()
         requestLayout()
         invalidate()
     }
@@ -71,7 +72,8 @@ class ShapeBorderDemoView @JvmOverloads constructor(
         this.CornerRadius = radius
         shapeHelper.setCornerRadius(radius)
 
-        // 请求重新绘制
+        // 更新路径并请求重新绘制
+        updateShapePath()
         invalidate()
     }
 
@@ -91,8 +93,35 @@ class ShapeBorderDemoView @JvmOverloads constructor(
 
         shapeHelper.setCustomCorners(topLeft, topRight, bottomLeft, bottomRight)
 
-        // 请求重新绘制
+        // 更新路径并请求重新绘制
+        updateShapePath()
         invalidate()
+    }
+
+    /**
+     * 更新形状路径
+     * 当形状参数改变时需要调用此方法
+     */
+    private fun updateShapePath() {
+        if (width > 0 && height > 0) {
+            // 计算边框宽度的一半，用于内缩边界
+            val borderWidth = borderHelper.getBorderWidth()
+            val inset = borderWidth / 2f + 4f
+
+            // 计算内缩后的实际绘制区域
+            val insetLeft = (inset + paddingLeft).toInt()
+            val insetTop = (inset + paddingTop).toInt()
+            val insetRight = width - (inset + paddingRight).toInt()
+            val insetBottom = height - (inset + paddingBottom).toInt()
+
+            val actualWidth = insetRight - insetLeft
+            val actualHeight = insetBottom - insetTop
+
+            // 重新生成形状路径（使用内缩后的尺寸）
+            shapeHelper.updatePath(actualWidth, actualHeight)
+            // 将新路径传递给边框助手
+            borderHelper.setShapePath(shapeHelper.getShapePath())
+        }
     }
 
     // ==================== 公开方法 - 配置边框 ====================
@@ -110,6 +139,8 @@ class ShapeBorderDemoView @JvmOverloads constructor(
      */
     fun setBorderWidth(width: Float) {
         borderHelper.setBorderWidth(width)
+        // 边框宽度改变时需要重新计算路径（因为内缩量会改变）
+        updateShapePath()
         invalidate()
     }
 
@@ -127,12 +158,23 @@ class ShapeBorderDemoView @JvmOverloads constructor(
     override fun onSizeChanged(w: Int, h: Int, oldw: Int, oldh: Int) {
         super.onSizeChanged(w, h, oldw, oldh)
 
-        // 步骤1：生成形状路径
-        // OSShapeHelper 根据当前的宽高和形状类型，生成对应的 Path
-        shapeHelper.updatePath(w, h)
+        // 计算边框宽度的一半，用于内缩边界
+        val borderWidth = borderHelper.getBorderWidth()
+        val inset = borderWidth / 2f + 4f // 额外加4px确保安全边距
+
+        // 计算内缩后的实际绘制区域
+        val insetLeft = (inset + paddingLeft).toInt()
+        val insetTop = (inset + paddingTop).toInt()
+        val insetRight = w - (inset + paddingRight).toInt()
+        val insetBottom = h - (inset + paddingBottom).toInt()
+
+        val actualWidth = insetRight - insetLeft
+        val actualHeight = insetBottom - insetTop
+
+        // 步骤1：生成形状路径（使用内缩后的尺寸）
+        shapeHelper.updatePath(actualWidth, actualHeight)
 
         // 步骤2：传递路径给边框助手
-        // OSBorderHelper 接收 Path，用于后续绘制
         borderHelper.setShapePath(shapeHelper.getShapePath())
     }
 
@@ -145,9 +187,24 @@ class ShapeBorderDemoView @JvmOverloads constructor(
     override fun onDraw(canvas: Canvas) {
         super.onDraw(canvas)
 
+        // 计算绘制偏移量
+        val borderWidth = borderHelper.getBorderWidth()
+        val inset = borderWidth / 2f + 4f
+
+        val offsetX = inset + paddingLeft
+        val offsetY = inset + paddingTop
+
+        // 保存画布状态
+        val saveCount = canvas.save()
+
+        // 应用偏移量，确保边框完全在视图内
+        canvas.translate(offsetX, offsetY)
+
         // 绘制边框
-        // OSBorderHelper 内部会调用 canvas.drawPath(path, paint)
         borderHelper.draw(canvas)
+
+        // 恢复画布状态
+        canvas.restoreToCount(saveCount)
     }
 
     // ==================== 调试信息 ====================

@@ -10,6 +10,7 @@ import androidx.core.view.WindowInsetsCompat
 import com.nexa.demoapp.app.databinding.ActivityMainBinding
 import com.nexa.demoapp.playground.CustomWeightDemoActivity
 import com.nexa.demoapp.playground.LabelImageViewActivity
+import com.nexa.demoapp.playground.osShaperHelperDemo.ShapeBorderDemoActivity
 import com.nexa.demoapp.app.R
 
 class MainActivity : AppCompatActivity() {
@@ -37,6 +38,9 @@ class MainActivity : AppCompatActivity() {
         }
         mainBinding.btToOsTextView.setOnClickListener {
             goto(this, DemoOSTextViewActivity::class.java)
+        }
+        mainBinding.btToShapeBorderDemo.setOnClickListener {
+            goto(this, ShapeBorderDemoActivity::class.java)
         }
     }
     private fun goto(packageContext: Context, cls: Class<*>) {

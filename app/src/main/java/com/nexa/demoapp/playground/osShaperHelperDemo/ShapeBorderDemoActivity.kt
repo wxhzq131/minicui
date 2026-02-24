@@ -5,7 +5,7 @@ import android.os.Bundle
 import android.widget.ArrayAdapter
 import android.widget.SeekBar
 import androidx.appcompat.app.AppCompatActivity
-import com.nexa.demoapp.app.R
+import com.nexa.demoapp.app.databinding.ActivityShapeBorderDemoBinding
 
 /**
  * ShapeBorderDemoActivity - Path 使用演示
@@ -23,6 +23,8 @@ import com.nexa.demoapp.app.R
  */
 class ShapeBorderDemoActivity : AppCompatActivity() {
 
+    private lateinit var binding: ActivityShapeBorderDemoBinding
+
     // 形状选项列表
     private val shapeOptions = arrayOf(
         "矩形",
@@ -33,7 +35,8 @@ class ShapeBorderDemoActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContentView(R.layout.activity_shape_border_demo)
+        binding = ActivityShapeBorderDemoBinding.inflate(layoutInflater)
+        setContentView(binding.root)
 
         setupShapeSelector()
         setupRadiusSeekBar()
@@ -47,9 +50,9 @@ class ShapeBorderDemoActivity : AppCompatActivity() {
     private fun setupShapeSelector() {
         val adapter = ArrayAdapter(this, android.R.layout.simple_spinner_item, shapeOptions)
         adapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item)
-        spinnerShape.adapter = adapter
+        binding.spinnerShape.adapter = adapter
 
-        spinnerShape.onItemSelectedListener = object : android.widget.AdapterView.OnItemSelectedListener {
+        binding.spinnerShape.onItemSelectedListener = object : android.widget.AdapterView.OnItemSelectedListener {
             override fun onItemSelected(
                 parent: android.widget.AdapterView<*>?,
                 view: android.view.View?,
@@ -64,7 +67,7 @@ class ShapeBorderDemoActivity : AppCompatActivity() {
                     else -> OSShapeHelper.ShapeType.RECTANGLE
                 }
 
-                demoView.setShapeType(shapeType)
+                binding.demoView.setShapeType(shapeType)
                 updateInfoText()
             }
 
@@ -76,18 +79,18 @@ class ShapeBorderDemoActivity : AppCompatActivity() {
      * 设置圆角半径滑块
      */
     private fun setupRadiusSeekBar() {
-        seekBarRadius.max = 100
-        seekBarRadius.progress = 20
+        binding.seekBarRadius.max = 100
+        binding.seekBarRadius.progress = 20
 
-        seekBarRadius.setOnSeekBarChangeListener(object : SeekBar.OnSeekBarChangeListener {
+        binding.seekBarRadius.setOnSeekBarChangeListener(object : SeekBar.OnSeekBarChangeListener {
             override fun onProgressChanged(seekBar: SeekBar?, progress: Int, fromUser: Boolean) {
                 val radius = progress.toFloat()
-                demoView.setCornerRadius(radius)
+                binding.demoView.setCornerRadius(radius)
 
                 // 同时更新自定义圆角（保持四个角一致）
-                demoView.setCustomCorners(radius, radius, radius, radius)
+                binding.demoView.setCustomCorners(radius, radius, radius, radius)
 
-                textRadius.text = "圆角半径: ${progress}px"
+                binding.textRadius.text = "圆角半径: ${progress}px"
                 updateInfoText()
             }
 
@@ -100,13 +103,13 @@ class ShapeBorderDemoActivity : AppCompatActivity() {
      * 设置边框宽度滑块
      */
     private fun setupBorderWidthSeekBar() {
-        seekBarBorderWidth.max = 50
-        seekBarBorderWidth.progress = 8
+        binding.seekBarBorderWidth.max = 50
+        binding.seekBarBorderWidth.progress = 8
 
-        seekBarBorderWidth.setOnSeekBarChangeListener(object : SeekBar.OnSeekBarChangeListener {
+        binding.seekBarBorderWidth.setOnSeekBarChangeListener(object : SeekBar.OnSeekBarChangeListener {
             override fun onProgressChanged(seekBar: SeekBar?, progress: Int, fromUser: Boolean) {
-                demoView.setBorderWidth(progress.toFloat())
-                textBorderWidth.text = "边框宽度: ${progress}px"
+                binding.demoView.setBorderWidth(progress.toFloat())
+                binding.textBorderWidth.text = "边框宽度: ${progress}px"
                 updateInfoText()
             }
 
@@ -119,23 +122,23 @@ class ShapeBorderDemoActivity : AppCompatActivity() {
      * 设置颜色按钮
      */
     private fun setupColorButtons() {
-        buttonRed.setOnClickListener {
-            demoView.setBorderColor(Color.RED)
+        binding.buttonRed.setOnClickListener {
+            binding.demoView.setBorderColor(Color.RED)
             updateInfoText()
         }
 
-        buttonGreen.setOnClickListener {
-            demoView.setBorderColor(Color.GREEN)
+        binding.buttonGreen.setOnClickListener {
+            binding.demoView.setBorderColor(Color.GREEN)
             updateInfoText()
         }
 
-        buttonBlue.setOnClickListener {
-            demoView.setBorderColor(Color.BLUE)
+        binding.buttonBlue.setOnClickListener {
+            binding.demoView.setBorderColor(Color.BLUE)
             updateInfoText()
         }
 
-        buttonBlack.setOnClickListener {
-            demoView.setBorderColor(Color.BLACK)
+        binding.buttonBlack.setOnClickListener {
+            binding.demoView.setBorderColor(Color.BLACK)
             updateInfoText()
         }
     }
@@ -144,6 +147,6 @@ class ShapeBorderDemoActivity : AppCompatActivity() {
      * 更新信息显示
      */
     private fun updateInfoText() {
-        textInfo.text = demoView.getConfigDescription()
+        binding.textInfo.text = binding.demoView.getConfigDescription()
     }
 }
