@@ -1,12 +1,9 @@
-package com.nexa.demoapp.app
+package com.nexa.demoapp.widgetdemo
 
 import android.os.Bundle
-import android.util.Log
-import android.view.View
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import com.nexa.demoapp.app.databinding.ActivityDemoOsButtonBinding
-import com.nexa.mcui.widget.OSButton
 
 class DemoOSButtonActivity: AppCompatActivity() {
 

@@ -8,10 +8,8 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import com.nexa.demoapp.app.databinding.ActivityMainBinding
-import com.nexa.demoapp.playground.CustomWeightDemoActivity
-import com.nexa.demoapp.playground.LabelImageViewActivity
-import com.nexa.demoapp.playground.osShaperHelperDemo.ShapeBorderDemoActivity
-import com.nexa.demoapp.app.R
+import com.nexa.demoapp.widgetdemo.DemoOSButtonActivity
+import com.nexa.demoapp.widgetdemo.DemoOSTextViewActivity
 
 class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -25,22 +23,11 @@ class MainActivity : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
-
-        mainBinding.btToCustomDraw.setOnClickListener {
-            goto(this, LabelImageViewActivity::class.java)
-        }
-        mainBinding.btToCustomWeight.setOnClickListener {
-            goto(this, CustomWeightDemoActivity::class.java)
-        }
-
         mainBinding.btToOsBtn.setOnClickListener {
             goto(this, DemoOSButtonActivity::class.java)
         }
         mainBinding.btToOsTextView.setOnClickListener {
             goto(this, DemoOSTextViewActivity::class.java)
-        }
-        mainBinding.btToShapeBorderDemo.setOnClickListener {
-            goto(this, ShapeBorderDemoActivity::class.java)
         }
     }
     private fun goto(packageContext: Context, cls: Class<*>) {

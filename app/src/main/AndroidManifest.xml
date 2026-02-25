@@ -20,23 +20,23 @@
             </intent-filter>
         </activity>
         <activity
-            android:name="com.nexa.demoapp.playground.LabelImageViewActivity"
+            android:name="com.nexa.demoapp.playground.labelimagedemo.LabelImageViewActivity"
             android:exported="true">
         </activity>
         <activity
-            android:name="com.nexa.demoapp.playground.CustomWeightDemoActivity"
+            android:name="com.nexa.demoapp.playground.customweightdemo.CustomWeightDemoActivity"
             android:exported="true">
         </activity>
         <activity
-            android:name="com.nexa.demoapp.app.DemoOSButtonActivity"
+            android:name="com.nexa.demoapp.widgetdemo.DemoOSButtonActivity"
             android:exported="true">
         </activity>
         <activity
-            android:name="com.nexa.demoapp.app.DemoOSTextViewActivity"
+            android:name="com.nexa.demoapp.widgetdemo.DemoOSTextViewActivity"
             android:exported="true">
         </activity>
         <activity
-            android:name="com.nexa.demoapp.playground.osShaperHelperDemo.ShapeBorderDemoActivity"
+            android:name="com.nexa.demoapp.playground.drawdemo.ShapeBorderDemoActivity"
             android:exported="true">
         </activity>
     </application>

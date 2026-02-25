@@ -1,4 +1,4 @@
-package com.nexa.demoapp.playground.osShaperHelperDemo
+package com.nexa.demoapp.playground.drawdemo
 
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity

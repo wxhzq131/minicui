@@ -3,6 +3,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
+    android:background="@color/white"
     android:padding="16dp">
 
     <!-- 标题 -->
@@ -16,12 +17,14 @@
         android:layout_marginBottom="16dp"/>
 
     <!-- 自定义 View -->
-    <com.nexa.demoapp.playground.osShaperHelperDemo.ShapeBorderDemoView
+    <com.nexa.demoapp.playground.drawdemo.OSDemoTextView
         android:id="@+id/demoView"
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
         android:padding="16dp"
-        android:background="#FFF0F0F0"/>
+        android:background="#FFF0F0F0"
+        android:gravity="center"
+        android:text="单独文件测试" />
 
 </LinearLayout>

@@ -1,4 +1,4 @@
-package com.nexa.demoapp.playground
+package com.nexa.demoapp.playground.labelimagedemo
 
 import android.content.Context
 import android.graphics.Canvas

@@ -1,7 +1,6 @@
-package com.nexa.demoapp.app
+package com.nexa.demoapp.widgetdemo
 
 import android.os.Bundle
-import android.util.Log
 import androidx.appcompat.app.AppCompatActivity
 import com.nexa.demoapp.app.databinding.ActivityDemoOsTextViewBinding
 

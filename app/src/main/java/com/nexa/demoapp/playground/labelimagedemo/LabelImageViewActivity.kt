@@ -1,4 +1,4 @@
-package com.nexa.demoapp.playground
+package com.nexa.demoapp.playground.labelimagedemo
 
 import android.os.Bundle
 import androidx.activity.enableEdgeToEdge
