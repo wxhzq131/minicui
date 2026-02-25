@@ -9,6 +9,7 @@ import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import com.nexa.demoapp.app.databinding.ActivityMainBinding
 import com.nexa.demoapp.widgetdemo.DemoOSButtonActivity
+import com.nexa.demoapp.widgetdemo.DemoOSLinearLayoutActivity
 import com.nexa.demoapp.widgetdemo.DemoOSTextViewActivity
 
 class MainActivity : AppCompatActivity() {
@@ -28,6 +29,9 @@ class MainActivity : AppCompatActivity() {
         }
         mainBinding.btToOsTextView.setOnClickListener {
             goto(this, DemoOSTextViewActivity::class.java)
+        }
+        mainBinding.btToOsLinearLayout.setOnClickListener { v ->
+            goto(this, DemoOSLinearLayoutActivity::class.java)
         }
     }
     private fun goto(packageContext: Context, cls: Class<*>) {

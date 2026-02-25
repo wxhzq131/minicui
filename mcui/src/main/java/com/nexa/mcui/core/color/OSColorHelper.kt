@@ -98,7 +98,6 @@ class OSColorHelper(helper: AtomicLevelHelper) : OSBaseHelper(helper) {
         if (colorValue != INVALID_COLOR) {
             rgbaColorValue = (alphaValue shl 24) or (colorValue and 0x00FFFFFF)
         }
-        Log.d(TAG, rgbaColorValue.toString())
         return rgbaColorValue
 
     }

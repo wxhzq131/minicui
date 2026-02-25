@@ -127,7 +127,6 @@ class OSViewStateHelper(helper: AtomicLevelHelper, private val target: WeakRefer
     }
 
     override fun onStateChange(state: Int, inOrOutStatus: Int) {
-        Log.d(TAG, "$state  $inOrOutStatus")
     }
 
     /**

@@ -2,11 +2,13 @@ package com.nexa.mcui.core
 
 import android.content.Context
 import android.util.AttributeSet
+import android.util.Log
 import android.view.MotionEvent
 import com.nexa.mcui.core.viewstate.OSViewStateHelper
 import java.lang.ref.WeakReference
 import androidx.annotation.StringDef
 import com.nexa.mcui.core.color.OSColorHelper
+import com.nexa.mcui.core.shape.OSShapeHelper
 import com.nexa.mcui.core.text.OSTextHelper
 
 class AtomicLevelHelper(target: OSTarget) {
@@ -20,6 +22,10 @@ class AtomicLevelHelper(target: OSTarget) {
             helperList.add(this)
         }
         OSColorHelper(this).apply {
+            initAttr(context, attrs, defStyle)
+            helperList.add(this)
+        }
+        OSShapeHelper(this).apply {
             initAttr(context, attrs, defStyle)
             helperList.add(this)
         }
@@ -54,7 +60,20 @@ class AtomicLevelHelper(target: OSTarget) {
         } as? T
     }
 
+    fun onSizeChanged(w: Int, h: Int, oldw: Int, oldh: Int) {
+        debugLog("onSizeChanged")
+        helperList.forEach { helper ->
+            helper.onSizeChanged(w, h, oldw, oldh)
+        }
+    }
+
     companion object {
+
+        private const val TAG = "AtomicLevelHelper"
+        private fun debugLog(str: String) {
+            Log.d(TAG, str)
+        }
+
         /**
          * @description: 提供HELPER类型的索引，
          * OSViewStateHelper可以用于helper类型-权重数组资源id映射, [OSViewStateHelper.HELPER_WEIGHT_RES_ID_MAP]

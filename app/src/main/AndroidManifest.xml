@@ -39,6 +39,10 @@
             android:name="com.nexa.demoapp.playground.drawdemo.ShapeBorderDemoActivity"
             android:exported="true">
         </activity>
+        <activity
+            android:name="com.nexa.demoapp.widgetdemo.DemoOSLinearLayoutActivity"
+            android:exported="true">
+        </activity>
     </application>
 
 </manifest>
