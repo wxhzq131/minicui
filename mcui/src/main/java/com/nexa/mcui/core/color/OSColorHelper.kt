@@ -3,7 +3,6 @@ package com.nexa.mcui.core.color
 import android.content.Context
 import android.graphics.Canvas
 import android.util.AttributeSet
-import android.util.Log
 import android.view.View
 import androidx.core.content.ContextCompat
 import com.nexa.mcui.core.AtomicLevelHelper
@@ -23,9 +22,7 @@ class OSColorHelper(helper: AtomicLevelHelper) : OSBaseHelper(helper) {
         loadColorAlphaConfigs(context)
     }
 
-    override fun onSizeChanged(w: Int, h: Int, oldw: Int, oldh: Int) {
-
-    }
+    override fun onSizeChanged(w: Int, h: Int, oldw: Int, oldh: Int) {}
 
     override fun applyTheme() {
 
@@ -156,18 +153,35 @@ class OSColorHelper(helper: AtomicLevelHelper) : OSBaseHelper(helper) {
         val COLOR_CONFIG_MAP = LinkedHashMap<Int, Map<Int,Int>>()
         val ALPHA_CONFIG_MAP = LinkedHashMap<Int, Map<Int,Int>>()
 
+        @Volatile
+        private var initialized = false
+
         private fun loadColorAlphaConfigs(context: Context) {
-            COLOR_CONFIG_MAP.takeIf { it.isEmpty() }.apply {
+            if (initialized) return
+
+            synchronized(this) {
+                if (initialized) return
+
+                // 使用 ApplicationContext 避免 Activity 泄漏
+                val appContext = context.applicationContext
+
                 ColorsAlphasConfig.getTextColorArrayResList().forEach { colorArrayResID ->
-                    this!![colorArrayResID] = LoadResUtils.loadResIDArrayToMap(context, colorArrayResID,
-                        LinkedHashMap())
+                    COLOR_CONFIG_MAP[colorArrayResID] = LoadResUtils.loadResIDArrayToMap(
+                        appContext,
+                        colorArrayResID,
+                        LinkedHashMap()
+                    )
                 }
-            }
-            ALPHA_CONFIG_MAP.takeIf { it.isEmpty() }.apply {
+
                 ColorsAlphasConfig.getTextAlphaArrayResList().forEach { alphaArrayResID ->
-                    this!![alphaArrayResID] = LoadResUtils.loadResIDArrayToMap(context, alphaArrayResID,
-                        LinkedHashMap())
+                    ALPHA_CONFIG_MAP[alphaArrayResID] = LoadResUtils.loadResIDArrayToMap(
+                        appContext,
+                        alphaArrayResID,
+                        LinkedHashMap()
+                    )
                 }
+
+                initialized = true
             }
         }
     }

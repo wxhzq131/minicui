@@ -25,10 +25,10 @@ class AtomicLevelHelper(target: OSTarget) {
             initAttr(context, attrs, defStyle)
             helperList.add(this)
         }
-        OSShapeHelper(this).apply {
-            initAttr(context, attrs, defStyle)
-            helperList.add(this)
-        }
+//        OSShapeHelper(this).apply {
+//            initAttr(context, attrs, defStyle)
+//            helperList.add(this)
+//        }
         OSTextHelper(this).apply {
             initAttr(context, attrs, defStyle)
             helperList.add(this)

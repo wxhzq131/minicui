@@ -1,0 +1,4872 @@
+{
+  "metadata": {
+    "device": {
+      "physicalDevice": {
+        "serialNumber": "127.0.0.1:5555",
+        "isOnline": true,
+        "release": "12",
+        "apiLevel": {
+          "majorVersion": 32,
+          "minorVersion": 0
+        },
+        "featureLevel": 32,
+        "manufacturer": "vivo",
+        "model": "V2241A",
+        "type": "HANDHELD"
+      }
+    },
+    "filter": "package:mine ",
+    "projectApplicationIds": [
+      "com.nexa.demoapp.app",
+      "com.nexa.demoapp.app.test",
+      "com.nexa.mcui.test"
+    ]
+  },
+  "logcatMessages": [
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1068,
+        "tid": 1068,
+        "applicationId": "nemu_sys_opt",
+        "processName": "nemu_sys_opt",
+        "tag": "compat_ram_d",
+        "timestamp": {
+          "seconds": 1772089901,
+          "nanos": 433000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11708): avc: denied { read } for name\u003d\"io\" dev\u003d\"proc\" ino\u003d4026532062 scontext\u003du:r:init:s0 tcontext\u003du:object_r:proc_pressure_io:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1068,
+        "tid": 1068,
+        "applicationId": "nemu_sys_opt",
+        "processName": "nemu_sys_opt",
+        "tag": "compat_ram_d",
+        "timestamp": {
+          "seconds": 1772089901,
+          "nanos": 433000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11709): avc: denied { open } for path\u003d\"/proc/pressure/io\" dev\u003d\"proc\" ino\u003d4026532062 scontext\u003du:r:init:s0 tcontext\u003du:object_r:proc_pressure_io:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1068,
+        "tid": 1068,
+        "applicationId": "nemu_sys_opt",
+        "processName": "nemu_sys_opt",
+        "tag": "compat_ram_d",
+        "timestamp": {
+          "seconds": 1772089901,
+          "nanos": 433000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11710): avc: denied { getattr } for path\u003d\"/proc/pressure/io\" dev\u003d\"proc\" ino\u003d4026532062 scontext\u003du:r:init:s0 tcontext\u003du:object_r:proc_pressure_io:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1149,
+        "tid": 1149,
+        "applicationId": "android.hardware.health@2.0-service",
+        "processName": "android.hardware.health@2.0-service",
+        "tag": "health@2.0-serv",
+        "timestamp": {
+          "seconds": 1772089901,
+          "nanos": 700000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11711): avc: denied { read } for name\u003d\"present\" dev\u003d\"sysfs\" ino\u003d9084 scontext\u003du:r:init:s0 tcontext\u003du:object_r:sysfs:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1304,
+        "tid": 3798,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "TelephonyManager",
+        "timestamp": {
+          "seconds": 1772089901,
+          "nanos": 713000000
+        }
+      },
+      "message": "requestModemActivityInfo: Received an invalid ModemActivityInfo"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1304,
+        "tid": 3798,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "BatteryExternalStatsWorker",
+        "timestamp": {
+          "seconds": 1772089901,
+          "nanos": 713000000
+        }
+      },
+      "message": "error reading modem stats:ERROR_INVALID_INFO_RECEIVED"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1304,
+        "tid": 1340,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "system_server",
+        "timestamp": {
+          "seconds": 1772089901,
+          "nanos": 715000000
+        }
+      },
+      "message": "Cannot read thread CPU times for PID 1304"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1149,
+        "tid": 1149,
+        "applicationId": "android.hardware.health@2.0-service",
+        "processName": "android.hardware.health@2.0-service",
+        "tag": "health@2.0-serv",
+        "timestamp": {
+          "seconds": 1772089901,
+          "nanos": 700000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11712): avc: denied { open } for path\u003d\"/sys/devices/virtual/power_supply/battery/present\" dev\u003d\"sysfs\" ino\u003d9084 scontext\u003du:r:init:s0 tcontext\u003du:object_r:sysfs:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 1078,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089902,
+          "nanos": 774000000
+        }
+      },
+      "message": "start name: update_network_time, operation: , id: 0"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 1078,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089902,
+          "nanos": 776000000
+        }
+      },
+      "message": "start name: vapi, operation: {\"method\":\"POST\",\"params\":{\"action\":\"get_focus_task\"},\"uri\":\"/tabs/tab\"}, id: 413"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 1078,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089902,
+          "nanos": 776000000
+        }
+      },
+      "message": "start name: vapi, operation: {\"uri\":\"/tools/cmd\",\"method\":\"POST\",\"params\":{\"action\":\"switch_fps_mode\",\"packageName\":\"\"}}, id: 414"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4461,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089902,
+          "nanos": 776000000
+        }
+      },
+      "message": "Proxy: use callback: 2081, handleNemuInitMessage, name: vapi, params: {\"method\":\"POST\",\"params\":{\"action\":\"get_focus_task\"},\"uri\":\"/tabs/tab\"}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4461,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089902,
+          "nanos": 776000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4461,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089902,
+          "nanos": 777000000
+        }
+      },
+      "message": "Proxy: use callback: 1457, handleNemuInitMessage, name: vapi, params: {\"method\":\"POST\",\"params\":{\"action\":\"get_focus_task\"},\"uri\":\"/tabs/tab\"}, res: {\"errcode\":0,\"message\":\"OK\",\"return\":{\"id\":\"task:148\",\"taskId\":\"148\"}}"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4461,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089902,
+          "nanos": 777000000
+        }
+      },
+      "message": "Proxy: finish handleNemuInitMessage"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4462,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089902,
+          "nanos": 777000000
+        }
+      },
+      "message": "Proxy: use callback: 2081, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/cmd\",\"method\":\"POST\",\"params\":{\"action\":\"switch_fps_mode\",\"packageName\":\"\"}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4462,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089902,
+          "nanos": 777000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 1078,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089902,
+          "nanos": 782000000
+        }
+      },
+      "message": "start name: vapi, operation: {\"uri\":\"/svma\",\"method\":\"POST\",\"params\":{\"action\":\"request_display_framerate\",\"display_id\":\"0\",\"high_fps\":60,\"low_fps\":60}}, id: 415"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 4460,
+        "tid": 4460,
+        "applicationId": "pid-4460",
+        "processName": "pid-4460",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089902,
+          "nanos": 773000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11720): avc: denied { execute } for name\u003d\"sh\" dev\u003d\"sda6\" ino\u003d847 scontext\u003du:r:init:s0 tcontext\u003du:object_r:unlabeled:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4462,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089902,
+          "nanos": 782000000
+        }
+      },
+      "message": "Proxy: use callback: 1457, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/cmd\",\"method\":\"POST\",\"params\":{\"action\":\"switch_fps_mode\",\"packageName\":\"\"}}, res: {\"errcode\":0,\"message\":\"OK\"}"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4462,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089902,
+          "nanos": 782000000
+        }
+      },
+      "message": "Proxy: finish handleNemuInitMessage"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 4460,
+        "tid": 4460,
+        "applicationId": "pid-4460",
+        "processName": "pid-4460",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089902,
+          "nanos": 773000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11721): avc: denied { execute_no_trans } for path\u003d\"/system/bin/sh\" dev\u003d\"sda6\" ino\u003d847 scontext\u003du:r:init:s0 tcontext\u003du:object_r:unlabeled:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4464,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089902,
+          "nanos": 789000000
+        }
+      },
+      "message": "Proxy: use callback: 2081, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/svma\",\"method\":\"POST\",\"params\":{\"action\":\"request_display_framerate\",\"display_id\":\"0\",\"high_fps\":60,\"low_fps\":60}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4464,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089902,
+          "nanos": 789000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 4463,
+        "tid": 4463,
+        "applicationId": "pid-4463",
+        "processName": "pid-4463",
+        "tag": "ProcessState",
+        "timestamp": {
+          "seconds": 1772089902,
+          "nanos": 789000000
+        }
+      },
+      "message": "Binder ioctl to enable oneway spam detection failed: Invalid argument"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1304,
+        "tid": 1555,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "NetworkTimeUpdateService",
+        "timestamp": {
+          "seconds": 1772089902,
+          "nanos": 792000000
+        }
+      },
+      "message": "Stale NTP fix; forcing refresh"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1050,
+        "tid": 1050,
+        "applicationId": "servicemanager",
+        "processName": "servicemanager",
+        "tag": "servicemanager",
+        "timestamp": {
+          "seconds": 1772089902,
+          "nanos": 790000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11722): avc: denied { transfer } for scontext\u003du:r:init:s0 tcontext\u003du:r:init:s0 tclass\u003dbinder permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4464,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089902,
+          "nanos": 796000000
+        }
+      },
+      "message": "Proxy: use callback: 1457, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/svma\",\"method\":\"POST\",\"params\":{\"action\":\"request_display_framerate\",\"display_id\":\"0\",\"high_fps\":60,\"low_fps\":60}}, res: {\"errcode\":0,\"message\":\"OK\"}"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4464,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089902,
+          "nanos": 796000000
+        }
+      },
+      "message": "Proxy: finish handleNemuInitMessage"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 4463,
+        "tid": 4463,
+        "applicationId": "pid-4463",
+        "processName": "pid-4463",
+        "tag": "cmd",
+        "timestamp": {
+          "seconds": 1772089902,
+          "nanos": 790000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11723): avc: denied { use } for path\u003d\"/dev/null\" dev\u003d\"tmpfs\" ino\u003d9109 scontext\u003du:r:system_server:s0 tcontext\u003du:r:kernel:s0 tclass\u003dfd permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1132,
+        "tid": 1132,
+        "applicationId": "netd",
+        "processName": "netd",
+        "tag": "Dns_100_1000",
+        "timestamp": {
+          "seconds": 1772089902,
+          "nanos": 790000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11724): avc: denied { setopt } for scontext\u003du:r:init:s0 tcontext\u003du:r:init:s0 tclass\u003dudp_socket permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1304,
+        "tid": 3798,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityTaskManager",
+        "timestamp": {
+          "seconds": 1772089903,
+          "nanos": 985000000
+        }
+      },
+      "message": "START u0 {cmp\u003dcom.nexa.demoapp.app/com.nexa.demoapp.widgetdemo.DemoOSButtonActivity} from uid 10040, pid 4408"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1304,
+        "tid": 3798,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityTaskManager",
+        "timestamp": {
+          "seconds": 1772089903,
+          "nanos": 986000000
+        }
+      },
+      "message": "[KeepAlive] disabled for com.nexa.demoapp.app"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1304,
+        "tid": 3798,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "CompatibilityChangeReporter",
+        "timestamp": {
+          "seconds": 1772089903,
+          "nanos": 987000000
+        }
+      },
+      "message": "Compat change id reported: 174042980; UID 10040; state: DISABLED"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1304,
+        "tid": 3798,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "CompatibilityChangeReporter",
+        "timestamp": {
+          "seconds": 1772089903,
+          "nanos": 987000000
+        }
+      },
+      "message": "Compat change id reported: 184838306; UID 10040; state: DISABLED"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1304,
+        "tid": 3798,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "CompatibilityChangeReporter",
+        "timestamp": {
+          "seconds": 1772089903,
+          "nanos": 989000000
+        }
+      },
+      "message": "Compat change id reported: 185004937; UID 10040; state: DISABLED"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1136,
+        "tid": 2934,
+        "applicationId": "android.hardware.audio.service",
+        "processName": "android.hardware.audio.service",
+        "tag": "audio_hw_primary",
+        "timestamp": {
+          "seconds": 1772089903,
+          "nanos": 990000000
+        }
+      },
+      "message": "tunnel_pcm_open called!"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1304,
+        "tid": 3798,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "CompatibilityChangeReporter",
+        "timestamp": {
+          "seconds": 1772089903,
+          "nanos": 990000000
+        }
+      },
+      "message": "Compat change id reported: 181136395; UID 10040; state: DISABLED"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1304,
+        "tid": 3798,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "CompatibilityChangeReporter",
+        "timestamp": {
+          "seconds": 1772089903,
+          "nanos": 990000000
+        }
+      },
+      "message": "Compat change id reported: 174042936; UID 10040; state: DISABLED"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1304,
+        "tid": 3798,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "CompatibilityChangeReporter",
+        "timestamp": {
+          "seconds": 1772089903,
+          "nanos": 991000000
+        }
+      },
+      "message": "Compat change id reported: 197654537; UID 10040; state: ENABLED"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1304,
+        "tid": 3798,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "CompatibilityChangeReporter",
+        "timestamp": {
+          "seconds": 1772089903,
+          "nanos": 992000000
+        }
+      },
+      "message": "Compat change id reported: 168419799; UID 10040; state: DISABLED"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1136,
+        "tid": 1136,
+        "applicationId": "android.hardware.audio.service",
+        "processName": "android.hardware.audio.service",
+        "tag": "writer",
+        "timestamp": {
+          "seconds": 1772089903,
+          "nanos": 983000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11732): avc: denied { read write } for name\u003d\"vaddress\" dev\u003d\"tmpfs\" ino\u003d10763 scontext\u003du:r:init:s0 tcontext\u003du:object_r:device:s0 tclass\u003dchr_file permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1304,
+        "tid": 4237,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityTaskManager",
+        "timestamp": {
+          "seconds": 1772089904,
+          "nanos": 1000000
+        }
+      },
+      "message": "Tried to set launchTime (0) \u003c mLastActivityLaunchTime (2512318)"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1136,
+        "tid": 1136,
+        "applicationId": "android.hardware.audio.service",
+        "processName": "android.hardware.audio.service",
+        "tag": "writer",
+        "timestamp": {
+          "seconds": 1772089903,
+          "nanos": 983000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11733): avc: denied { open } for path\u003d\"/dev/vaddress\" dev\u003d\"tmpfs\" ino\u003d10763 scontext\u003du:r:init:s0 tcontext\u003du:object_r:device:s0 tclass\u003dchr_file permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1136,
+        "tid": 1136,
+        "applicationId": "android.hardware.audio.service",
+        "processName": "android.hardware.audio.service",
+        "tag": "writer",
+        "timestamp": {
+          "seconds": 1772089903,
+          "nanos": 986000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11734): avc: denied { map } for path\u003d\"/dev/vaddress\" dev\u003d\"tmpfs\" ino\u003d10763 scontext\u003du:r:init:s0 tcontext\u003du:object_r:device:s0 tclass\u003dchr_file permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 4408,
+        "tid": 4408,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1772089904,
+          "nanos": 47000000
+        }
+      },
+      "message": "\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d onStateChange START \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 4408,
+        "tid": 4408,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1772089904,
+          "nanos": 47000000
+        }
+      },
+      "message": "state\u003d6, status\u003dENTER"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 4408,
+        "tid": 4408,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1772089904,
+          "nanos": 47000000
+        }
+      },
+      "message": "\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d onStateChange END (SUCCESS) \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 4408,
+        "tid": 4438,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "gralloc_x86",
+        "timestamp": {
+          "seconds": 1772089904,
+          "nanos": 56000000
+        }
+      },
+      "message": "gralloc_alloc: Creating ashmem region of size 5763072"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 4408,
+        "tid": 4470,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "exa.demoapp.ap",
+        "timestamp": {
+          "seconds": 1772089904,
+          "nanos": 70000000
+        }
+      },
+      "message": "Features: 0 0 0"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 4408,
+        "tid": 4470,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "exa.demoapp.ap",
+        "timestamp": {
+          "seconds": 1772089904,
+          "nanos": 70000000
+        }
+      },
+      "message": "vulkan version is 4211011"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 4408,
+        "tid": 4470,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "gralloc_x86",
+        "timestamp": {
+          "seconds": 1772089904,
+          "nanos": 71000000
+        }
+      },
+      "message": "gralloc_alloc: Creating ashmem region of size 5763072"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 4408,
+        "tid": 4470,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "gralloc_x86",
+        "timestamp": {
+          "seconds": 1772089904,
+          "nanos": 73000000
+        }
+      },
+      "message": "gralloc_alloc: Creating ashmem region of size 5763072"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 4408,
+        "tid": 4408,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "RenderThread",
+        "timestamp": {
+          "seconds": 1772089904,
+          "nanos": 66000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11735): avc: denied { read } for scontext\u003du:r:untrusted_app:s0:c40,c256,c512,c768 tcontext\u003du:r:init:s0 tclass\u003dunix_stream_socket permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1304,
+        "tid": 1321,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityTaskManager",
+        "timestamp": {
+          "seconds": 1772089904,
+          "nanos": 86000000
+        }
+      },
+      "message": "Displayed com.nexa.demoapp.app/com.nexa.demoapp.widgetdemo.DemoOSButtonActivity: +95ms"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 4408,
+        "tid": 4408,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1772089904,
+          "nanos": 96000000
+        }
+      },
+      "message": "\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d onStateChange START \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 4408,
+        "tid": 4408,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1772089904,
+          "nanos": 96000000
+        }
+      },
+      "message": "state\u003d6, status\u003dENTER"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 4408,
+        "tid": 4408,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1772089904,
+          "nanos": 96000000
+        }
+      },
+      "message": "\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d onStateChange END (SUCCESS) \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 4408,
+        "tid": 4438,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OpenGLRenderer",
+        "timestamp": {
+          "seconds": 1772089904,
+          "nanos": 295000000
+        }
+      },
+      "message": "endAllActiveAnimators on 0x7dac8f5ad890 (RippleDrawable) with handle 0x7dab9f66efe0"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 4408,
+        "tid": 4408,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "exa.demoapp.ap",
+        "timestamp": {
+          "seconds": 1772089904,
+          "nanos": 301000000
+        }
+      },
+      "message": "Features: 0 0 0"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 4408,
+        "tid": 4408,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "exa.demoapp.ap",
+        "timestamp": {
+          "seconds": 1772089904,
+          "nanos": 301000000
+        }
+      },
+      "message": "vulkan version is 4211011"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1304,
+        "tid": 4237,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiNl80211Manager",
+        "timestamp": {
+          "seconds": 1772089905,
+          "nanos": 30000000
+        }
+      },
+      "message": "Scan result ready event"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1304,
+        "tid": 4237,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiNative",
+        "timestamp": {
+          "seconds": 1772089905,
+          "nanos": 30000000
+        }
+      },
+      "message": "Scan result ready event"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 4408,
+        "tid": 4408,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1772089905,
+          "nanos": 321000000
+        }
+      },
+      "message": "\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d onStateChange START \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 4408,
+        "tid": 4408,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1772089905,
+          "nanos": 322000000
+        }
+      },
+      "message": "state\u003d4, status\u003dENTER"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 4408,
+        "tid": 4408,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1772089905,
+          "nanos": 322000000
+        }
+      },
+      "message": "\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d onStateChange END (SUCCESS) \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 4408,
+        "tid": 4408,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "CompatibilityChangeReporter",
+        "timestamp": {
+          "seconds": 1772089905,
+          "nanos": 691000000
+        }
+      },
+      "message": "Compat change id reported: 147798919; UID 10040; state: ENABLED"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 4408,
+        "tid": 4408,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1772089905,
+          "nanos": 694000000
+        }
+      },
+      "message": "\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d onStateChange START \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 4408,
+        "tid": 4408,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1772089905,
+          "nanos": 694000000
+        }
+      },
+      "message": "state\u003d6, status\u003dENTER"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 4408,
+        "tid": 4408,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1772089905,
+          "nanos": 695000000
+        }
+      },
+      "message": "\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d onStateChange END (SUCCESS) \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1485,
+        "tid": 1485,
+        "applicationId": "com.android.systemui",
+        "processName": "com.android.systemui",
+        "tag": "ziparchive",
+        "timestamp": {
+          "seconds": 1772089905,
+          "nanos": 703000000
+        }
+      },
+      "message": "Unable to open \u0027/data/app/~~oONzST9j0Gi3UcY18tEgCA\u003d\u003d/com.nexa.demoapp.app-Lf3FPmYehbPGC_WQfoM5nw\u003d\u003d/base.apk\u0027: No such file or directory"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1485,
+        "tid": 1485,
+        "applicationId": "com.android.systemui",
+        "processName": "com.android.systemui",
+        "tag": "ndroid.systemui",
+        "timestamp": {
+          "seconds": 1772089905,
+          "nanos": 693000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11736): avc: denied { getattr } for path\u003d\"/system/system_ext/priv-app/SystemUI/SystemUI.apk\" dev\u003d\"sda6\" ino\u003d4407 scontext\u003du:r:platform_app:s0:c512,c768 tcontext\u003du:object_r:unlabeled:s0 tclass\u003dfile permissive\u003d1 app\u003dcom.android.systemui"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1485,
+        "tid": 1485,
+        "applicationId": "com.android.systemui",
+        "processName": "com.android.systemui",
+        "tag": "ndroid.systemu",
+        "timestamp": {
+          "seconds": 1772089905,
+          "nanos": 704000000
+        }
+      },
+      "message": "Failed to open APK \u0027/data/app/~~oONzST9j0Gi3UcY18tEgCA\u003d\u003d/com.nexa.demoapp.app-Lf3FPmYehbPGC_WQfoM5nw\u003d\u003d/base.apk\u0027: I/O error"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1485,
+        "tid": 1485,
+        "applicationId": "com.android.systemui",
+        "processName": "com.android.systemui",
+        "tag": "ResourcesManager",
+        "timestamp": {
+          "seconds": 1772089905,
+          "nanos": 709000000
+        }
+      },
+      "message": "failed to preload asset path \u0027/data/app/~~oONzST9j0Gi3UcY18tEgCA\u003d\u003d/com.nexa.demoapp.app-Lf3FPmYehbPGC_WQfoM5nw\u003d\u003d/base.apk\u0027\njava.io.IOException: Failed to load asset path /data/app/~~oONzST9j0Gi3UcY18tEgCA\u003d\u003d/com.nexa.demoapp.app-Lf3FPmYehbPGC_WQfoM5nw\u003d\u003d/base.apk\n\tat android.content.res.ApkAssets.nativeLoad(Native Method)\n\tat android.content.res.ApkAssets.\u003cinit\u003e(ApkAssets.java:295)\n\tat android.content.res.ApkAssets.loadFromPath(ApkAssets.java:144)\n\tat android.app.ResourcesManager.loadApkAssets(ResourcesManager.java:469)\n\tat android.app.ResourcesManager.access$000(ResourcesManager.java:72)\n\tat android.app.ResourcesManager$ApkAssetsSupplier.load(ResourcesManager.java:183)\n\tat android.app.ResourcesManager.createApkAssetsSupplierNotLocked(ResourcesManager.java:1007)\n\tat android.app.ResourcesManager.getResources(ResourcesManager.java:1128)\n\tat android.app.ActivityThread.getTopLevelResources(ActivityThread.java:2471)\n\tat android.app.ApplicationPackageManager.getResourcesForApplication(ApplicationPackageManager.java:1758)\n\tat android.app.ApplicationPackageManager.getResourcesForApplication(ApplicationPackageManager.java:1744)\n\tat android.app.ApplicationPackageManager.getDrawable(ApplicationPackageManager.java:1510)\n\tat android.app.ApplicationPackageManager.loadUnbadgedItemIcon(ApplicationPackageManager.java:3040)\n\tat android.content.pm.PackageItemInfo.loadUnbadgedIcon(PackageItemInfo.java:326)\n\tat com.android.systemui.toast.SystemUIToast.getBadgedIcon(SystemUIToast.java:286)\n\tat com.android.systemui.toast.SystemUIToast.inflateToastView(SystemUIToast.java:198)\n\tat com.android.systemui.toast.SystemUIToast.\u003cinit\u003e(SystemUIToast.java:90)\n\tat com.android.systemui.toast.SystemUIToast.\u003cinit\u003e(SystemUIToast.java:77)\n\tat com.android.systemui.toast.ToastFactory.createToast(ToastFactory.java:78)\n\tat com.android.systemui.toast.ToastUI.lambda$showToast$0(ToastUI.java:113)\n\tat com.android.systemui.toast.ToastUI.$r8$lambda$w_gPCh3F8Xxn1jN4lkQZoUci71c(Unknown Source:0)\n\tat com.android.systemui.toast.ToastUI$$ExternalSyntheticLambda0.run(Unknown Source:16)\n\tat com.android.systemui.toast.ToastUI.showToast(ToastUI.java:140)\n\tat com.android.systemui.statusbar.CommandQueue$H.handleMessage(CommandQueue.java:1451)\n\tat android.os.Handler.dispatchMessage(Handler.java:106)\n\tat android.os.Looper.loopOnce(Looper.java:201)\n\tat android.os.Looper.loop(Looper.java:288)\n\tat android.app.ActivityThread.main(ActivityThread.java:8079)\n\tat java.lang.reflect.Method.invoke(Native Method)\n\tat com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:571)\n\tat com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1091)"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1485,
+        "tid": 1485,
+        "applicationId": "com.android.systemui",
+        "processName": "com.android.systemui",
+        "tag": "ziparchive",
+        "timestamp": {
+          "seconds": 1772089905,
+          "nanos": 709000000
+        }
+      },
+      "message": "Unable to open \u0027/data/app/~~oONzST9j0Gi3UcY18tEgCA\u003d\u003d/com.nexa.demoapp.app-Lf3FPmYehbPGC_WQfoM5nw\u003d\u003d/base.apk\u0027: No such file or directory"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1485,
+        "tid": 1485,
+        "applicationId": "com.android.systemui",
+        "processName": "com.android.systemui",
+        "tag": "ndroid.systemu",
+        "timestamp": {
+          "seconds": 1772089905,
+          "nanos": 709000000
+        }
+      },
+      "message": "Failed to open APK \u0027/data/app/~~oONzST9j0Gi3UcY18tEgCA\u003d\u003d/com.nexa.demoapp.app-Lf3FPmYehbPGC_WQfoM5nw\u003d\u003d/base.apk\u0027: I/O error"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1485,
+        "tid": 1485,
+        "applicationId": "com.android.systemui",
+        "processName": "com.android.systemui",
+        "tag": "ResourcesManager",
+        "timestamp": {
+          "seconds": 1772089905,
+          "nanos": 709000000
+        }
+      },
+      "message": "failed to add asset path \u0027/data/app/~~oONzST9j0Gi3UcY18tEgCA\u003d\u003d/com.nexa.demoapp.app-Lf3FPmYehbPGC_WQfoM5nw\u003d\u003d/base.apk\u0027\njava.io.IOException: Failed to load asset path /data/app/~~oONzST9j0Gi3UcY18tEgCA\u003d\u003d/com.nexa.demoapp.app-Lf3FPmYehbPGC_WQfoM5nw\u003d\u003d/base.apk\n\tat android.content.res.ApkAssets.nativeLoad(Native Method)\n\tat android.content.res.ApkAssets.\u003cinit\u003e(ApkAssets.java:295)\n\tat android.content.res.ApkAssets.loadFromPath(ApkAssets.java:144)\n\tat android.app.ResourcesManager.loadApkAssets(ResourcesManager.java:469)\n\tat android.app.ResourcesManager.access$000(ResourcesManager.java:72)\n\tat android.app.ResourcesManager$ApkAssetsSupplier.load(ResourcesManager.java:183)\n\tat android.app.ResourcesManager.createAssetManager(ResourcesManager.java:551)\n\tat android.app.ResourcesManager.createResourcesImpl(ResourcesManager.java:633)\n\tat android.app.ResourcesManager.findOrCreateResourcesImplForKeyLocked(ResourcesManager.java:685)\n\tat android.app.ResourcesManager.createResources(ResourcesManager.java:1038)\n\tat android.app.ResourcesManager.getResources(ResourcesManager.java:1141)\n\tat android.app.ActivityThread.getTopLevelResources(ActivityThread.java:2471)\n\tat android.app.ApplicationPackageManager.getResourcesForApplication(ApplicationPackageManager.java:1758)\n\tat android.app.ApplicationPackageManager.getResourcesForApplication(ApplicationPackageManager.java:1744)\n\tat android.app.ApplicationPackageManager.getDrawable(ApplicationPackageManager.java:1510)\n\tat android.app.ApplicationPackageManager.loadUnbadgedItemIcon(ApplicationPackageManager.java:3040)\n\tat android.content.pm.PackageItemInfo.loadUnbadgedIcon(PackageItemInfo.java:326)\n\tat com.android.systemui.toast.SystemUIToast.getBadgedIcon(SystemUIToast.java:286)\n\tat com.android.systemui.toast.SystemUIToast.inflateToastView(SystemUIToast.java:198)\n\tat com.android.systemui.toast.SystemUIToast.\u003cinit\u003e(SystemUIToast.java:90)\n\tat com.android.systemui.toast.SystemUIToast.\u003cinit\u003e(SystemUIToast.java:77)\n\tat com.android.systemui.toast.ToastFactory.createToast(ToastFactory.java:78)\n\tat com.android.systemui.toast.ToastUI.lambda$showToast$0(ToastUI.java:113)\n\tat com.android.systemui.toast.ToastUI.$r8$lambda$w_gPCh3F8Xxn1jN4lkQZoUci71c(Unknown Source:0)\n\tat com.android.systemui.toast.ToastUI$$ExternalSyntheticLambda0.run(Unknown Source:16)\n\tat com.android.systemui.toast.ToastUI.showToast(ToastUI.java:140)\n\tat com.android.systemui.statusbar.CommandQueue$H.handleMessage(CommandQueue.java:1451)\n\tat android.os.Handler.dispatchMessage(Handler.java:106)\n\tat android.os.Looper.loopOnce(Looper.java:201)\n\tat android.os.Looper.loop(Looper.java:288)\n\tat android.app.ActivityThread.main(ActivityThread.java:8079)\n\tat java.lang.reflect.Method.invoke(Native Method)\n\tat com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:571)\n\tat com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1091)"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1485,
+        "tid": 1485,
+        "applicationId": "com.android.systemui",
+        "processName": "com.android.systemui",
+        "tag": "PackageManager",
+        "timestamp": {
+          "seconds": 1772089905,
+          "nanos": 709000000
+        }
+      },
+      "message": "Failure retrieving resources for com.nexa.demoapp.app"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1485,
+        "tid": 1485,
+        "applicationId": "com.android.systemui",
+        "processName": "com.android.systemui",
+        "tag": "ndroid.systemui",
+        "timestamp": {
+          "seconds": 1772089905,
+          "nanos": 700000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11737): avc: denied { map } for path\u003d\"/system/framework/framework-res.apk\" dev\u003d\"sda6\" ino\u003d2324 scontext\u003du:r:platform_app:s0:c512,c768 tcontext\u003du:object_r:unlabeled:s0 tclass\u003dfile permissive\u003d1 app\u003dcom.android.systemui"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1485,
+        "tid": 1485,
+        "applicationId": "com.android.systemui",
+        "processName": "com.android.systemui",
+        "tag": "ndroid.systemui",
+        "timestamp": {
+          "seconds": 1772089905,
+          "nanos": 700000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11738): avc: denied { read } for path\u003d\"/system/framework/framework-res.apk\" dev\u003d\"sda6\" ino\u003d2324 scontext\u003du:r:platform_app:s0:c512,c768 tcontext\u003du:object_r:unlabeled:s0 tclass\u003dfile permissive\u003d1 app\u003dcom.android.systemui"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1485,
+        "tid": 1653,
+        "applicationId": "com.android.systemui",
+        "processName": "com.android.systemui",
+        "tag": "gralloc_x86",
+        "timestamp": {
+          "seconds": 1772089905,
+          "nanos": 730000000
+        }
+      },
+      "message": "gralloc_alloc: Creating ashmem region of size 61440"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1485,
+        "tid": 1485,
+        "applicationId": "com.android.systemui",
+        "processName": "com.android.systemui",
+        "tag": "RenderThread",
+        "timestamp": {
+          "seconds": 1772089905,
+          "nanos": 730000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11739): avc: denied { search } for name\u003d\"/\" dev\u003d\"sda6\" ino\u003d2 scontext\u003du:r:platform_app:s0:c512,c768 tcontext\u003du:object_r:unlabeled:s0 tclass\u003ddir permissive\u003d1 app\u003dcom.android.systemui"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1485,
+        "tid": 1485,
+        "applicationId": "com.android.systemui",
+        "processName": "com.android.systemui",
+        "tag": "RenderThread",
+        "timestamp": {
+          "seconds": 1772089905,
+          "nanos": 730000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11740): avc: denied { open } for path\u003d\"/system/etc/mumu-configs/currentApp\" dev\u003d\"sdc3\" ino\u003d4849865 scontext\u003du:r:platform_app:s0:c512,c768 tcontext\u003du:object_r:system_data_file:s0 tclass\u003dfile permissive\u003d1 app\u003dcom.android.systemui"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1485,
+        "tid": 1485,
+        "applicationId": "com.android.systemui",
+        "processName": "com.android.systemui",
+        "tag": "RenderThread",
+        "timestamp": {
+          "seconds": 1772089905,
+          "nanos": 730000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11741): avc: denied { read write } for name\u003d\"vaddress\" dev\u003d\"tmpfs\" ino\u003d10763 scontext\u003du:r:platform_app:s0:c512,c768 tcontext\u003du:object_r:device:s0 tclass\u003dchr_file permissive\u003d1 app\u003dcom.android.systemui"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1485,
+        "tid": 4473,
+        "applicationId": "com.android.systemui",
+        "processName": "com.android.systemui",
+        "tag": "ndroid.systemu",
+        "timestamp": {
+          "seconds": 1772089905,
+          "nanos": 757000000
+        }
+      },
+      "message": "Features: 0 0 0"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1485,
+        "tid": 4473,
+        "applicationId": "com.android.systemui",
+        "processName": "com.android.systemui",
+        "tag": "ndroid.systemu",
+        "timestamp": {
+          "seconds": 1772089905,
+          "nanos": 757000000
+        }
+      },
+      "message": "vulkan version is 4211011"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1485,
+        "tid": 4473,
+        "applicationId": "com.android.systemui",
+        "processName": "com.android.systemui",
+        "tag": "gralloc_x86",
+        "timestamp": {
+          "seconds": 1772089905,
+          "nanos": 758000000
+        }
+      },
+      "message": "gralloc_alloc: Creating ashmem region of size 61440"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1485,
+        "tid": 4473,
+        "applicationId": "com.android.systemui",
+        "processName": "com.android.systemui",
+        "tag": "gralloc_x86",
+        "timestamp": {
+          "seconds": 1772089905,
+          "nanos": 759000000
+        }
+      },
+      "message": "gralloc_alloc: Creating ashmem region of size 61440"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1150,
+        "tid": 1150,
+        "applicationId": "android.hardware.power.stats@1.0-service.mock",
+        "processName": "android.hardware.power.stats@1.0-service.mock",
+        "tag": "android.hardware.power.stats@1.0-service-mock",
+        "timestamp": {
+          "seconds": 1772089906,
+          "nanos": 888000000
+        }
+      },
+      "message": "Failed to getEnergyData"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1304,
+        "tid": 1978,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "TaskPersister",
+        "timestamp": {
+          "seconds": 1772089906,
+          "nanos": 993000000
+        }
+      },
+      "message": "File error accessing recents directory (directory doesn\u0027t exist?)."
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1162,
+        "tid": 1226,
+        "applicationId": "surfaceflinger",
+        "processName": "surfaceflinger",
+        "tag": "gralloc_x86",
+        "timestamp": {
+          "seconds": 1772089907,
+          "nanos": 469000000
+        }
+      },
+      "message": "gralloc_alloc: Creating ashmem region of size 5763072"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1304,
+        "tid": 1304,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "Binder:1304_4",
+        "timestamp": {
+          "seconds": 1772089907,
+          "nanos": 470000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11748): avc: denied { ioctl } for path\u003d\"/dev/vaddress\" dev\u003d\"tmpfs\" ino\u003d10763 ioctlcmd\u003d0x4c19 scontext\u003du:r:system_server:s0 tcontext\u003du:object_r:device:s0 tclass\u003dchr_file permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1485,
+        "tid": 1507,
+        "applicationId": "com.android.systemui",
+        "processName": "com.android.systemui",
+        "tag": "System",
+        "timestamp": {
+          "seconds": 1772089907,
+          "nanos": 494000000
+        }
+      },
+      "message": "A resource failed to call close. "
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1485,
+        "tid": 1507,
+        "applicationId": "com.android.systemui",
+        "processName": "com.android.systemui",
+        "tag": "System",
+        "timestamp": {
+          "seconds": 1772089907,
+          "nanos": 495000000
+        }
+      },
+      "message": "A resource failed to call close. "
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1485,
+        "tid": 1507,
+        "applicationId": "com.android.systemui",
+        "processName": "com.android.systemui",
+        "tag": "System",
+        "timestamp": {
+          "seconds": 1772089907,
+          "nanos": 495000000
+        }
+      },
+      "message": "A resource failed to call close. "
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1485,
+        "tid": 1507,
+        "applicationId": "com.android.systemui",
+        "processName": "com.android.systemui",
+        "tag": "System",
+        "timestamp": {
+          "seconds": 1772089907,
+          "nanos": 495000000
+        }
+      },
+      "message": "A resource failed to call release. "
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1485,
+        "tid": 1507,
+        "applicationId": "com.android.systemui",
+        "processName": "com.android.systemui",
+        "tag": "System",
+        "timestamp": {
+          "seconds": 1772089907,
+          "nanos": 495000000
+        }
+      },
+      "message": "A resource failed to call close. "
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1485,
+        "tid": 1507,
+        "applicationId": "com.android.systemui",
+        "processName": "com.android.systemui",
+        "tag": "System",
+        "timestamp": {
+          "seconds": 1772089907,
+          "nanos": 496000000
+        }
+      },
+      "message": "A resource failed to call release. "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 4408,
+        "tid": 4438,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "gralloc_x86",
+        "timestamp": {
+          "seconds": 1772089907,
+          "nanos": 499000000
+        }
+      },
+      "message": "gralloc_alloc: Creating ashmem region of size 5763072"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 4408,
+        "tid": 4474,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "exa.demoapp.ap",
+        "timestamp": {
+          "seconds": 1772089907,
+          "nanos": 506000000
+        }
+      },
+      "message": "Features: 0 0 0"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 4408,
+        "tid": 4474,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "exa.demoapp.ap",
+        "timestamp": {
+          "seconds": 1772089907,
+          "nanos": 507000000
+        }
+      },
+      "message": "vulkan version is 4211011"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 4408,
+        "tid": 4474,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "gralloc_x86",
+        "timestamp": {
+          "seconds": 1772089907,
+          "nanos": 507000000
+        }
+      },
+      "message": "gralloc_alloc: Creating ashmem region of size 5763072"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 4408,
+        "tid": 4474,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "gralloc_x86",
+        "timestamp": {
+          "seconds": 1772089907,
+          "nanos": 509000000
+        }
+      },
+      "message": "gralloc_alloc: Creating ashmem region of size 5763072"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 4408,
+        "tid": 4408,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1772089907,
+          "nanos": 510000000
+        }
+      },
+      "message": "\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d onStateChange START \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 4408,
+        "tid": 4408,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1772089907,
+          "nanos": 510000000
+        }
+      },
+      "message": "state\u003d6, status\u003dENTER"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 4408,
+        "tid": 4408,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "OSTextHelper",
+        "timestamp": {
+          "seconds": 1772089907,
+          "nanos": 510000000
+        }
+      },
+      "message": "\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d onStateChange END (SUCCESS) \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1304,
+        "tid": 3798,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "InputManager-JNI",
+        "timestamp": {
+          "seconds": 1772089907,
+          "nanos": 752000000
+        }
+      },
+      "message": "Input channel object \u0027b688f8e com.nexa.demoapp.app/com.nexa.demoapp.widgetdemo.DemoOSButtonActivity (client)\u0027 was disposed without first being removed with the input manager!"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1304,
+        "tid": 1555,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "SntpClient",
+        "timestamp": {
+          "seconds": 1772089907,
+          "nanos": 804000000
+        }
+      },
+      "message": "request time failed: java.net.SocketTimeoutException: Poll timed out"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1304,
+        "tid": 3798,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "InputManager-JNI",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 180000000
+        }
+      },
+      "message": "Input channel object \u00277b7ea97 Toast (client)\u0027 was disposed without first being removed with the input manager!"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1304,
+        "tid": 3798,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "NotificationService",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 182000000
+        }
+      },
+      "message": "Toast already killed. pkg\u003dcom.nexa.demoapp.app token\u003dandroid.os.BinderProxy@19b24e4"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1304,
+        "tid": 1363,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityTaskManager",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 812000000
+        }
+      },
+      "message": "START u0 {cmp\u003dcom.nexa.demoapp.app/com.nexa.demoapp.widgetdemo.DemoOSButtonActivity} from uid 10040, pid 4408"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1304,
+        "tid": 1363,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityTaskManager",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 813000000
+        }
+      },
+      "message": "[KeepAlive] disabled for com.nexa.demoapp.app"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1304,
+        "tid": 1363,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityTaskManager",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 822000000
+        }
+      },
+      "message": "Tried to set launchTime (0) \u003c mLastActivityLaunchTime (2526010)"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 4408,
+        "tid": 4408,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "AndroidRuntime",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 855000000
+        }
+      },
+      "message": "Shutting down VM"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 4408,
+        "tid": 4408,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "AndroidRuntime",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 858000000
+        }
+      },
+      "message": "FATAL EXCEPTION: main\nProcess: com.nexa.demoapp.app, PID: 4408\njava.lang.RuntimeException: Unable to start activity ComponentInfo{com.nexa.demoapp.app/com.nexa.demoapp.widgetdemo.DemoOSButtonActivity}: android.view.InflateException: Binary XML file line #15 in com.nexa.demoapp.app:layout/activity_demo_os_button: Binary XML file line #15 in com.nexa.demoapp.app:layout/activity_demo_os_button: Error inflating class \u003cunknown\u003e\n\tat android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3777)\n\tat android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:3950)\n\tat android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:103)\n\tat android.app.servertransaction.TransactionExecutor.executeCallbacks(TransactionExecutor.java:135)\n\tat android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:95)\n\tat android.app.ActivityThread$H.handleMessage(ActivityThread.java:2302)\n\tat android.os.Handler.dispatchMessage(Handler.java:106)\n\tat android.os.Looper.loopOnce(Looper.java:201)\n\tat android.os.Looper.loop(Looper.java:288)\n\tat android.app.ActivityThread.main(ActivityThread.java:8079)\n\tat java.lang.reflect.Method.invoke(Native Method)\n\tat com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:571)\n\tat com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1091)\nCaused by: android.view.InflateException: Binary XML file line #15 in com.nexa.demoapp.app:layout/activity_demo_os_button: Binary XML file line #15 in com.nexa.demoapp.app:layout/activity_demo_os_button: Error inflating class \u003cunknown\u003e\nCaused by: android.view.InflateException: Binary XML file line #15 in com.nexa.demoapp.app:layout/activity_demo_os_button: Error inflating class \u003cunknown\u003e\nCaused by: java.lang.reflect.InvocationTargetException\n\tat java.lang.reflect.Constructor.newInstance0(Native Method)\n\tat java.lang.reflect.Constructor.newInstance(Constructor.java:343)\n\tat android.view.LayoutInflater.createView(LayoutInflater.java:858)\n\tat android.view.LayoutInflater.createViewFromTag(LayoutInflater.java:1010)\n\tat android.view.LayoutInflater.createViewFromTag(LayoutInflater.java:965)\n\tat android.view.LayoutInflater.rInflate(LayoutInflater.java:1127)\n\tat android.view.LayoutInflater.rInflateChildren(LayoutInflater.java:1088)\n\tat android.view.LayoutInflater.inflate(LayoutInflater.java:686)\n\tat android.view.LayoutInflater.inflate(LayoutInflater.java:538)\n\tat com.nexa.demoapp.app.databinding.ActivityDemoOsButtonBinding.inflate(ActivityDemoOsButtonBinding.java:44)\n\tat com.nexa.demoapp.app.databinding.ActivityDemoOsButtonBinding.inflate(ActivityDemoOsButtonBinding.java:38)\n\tat com.nexa.demoapp.widgetdemo.DemoOSButtonActivity.onCreate(DemoOSButtonActivity.kt:13)\n\tat android.app.Activity.performCreate(Activity.java:8058)\n\tat android.app.Activity.performCreate(Activity.java:8038)\n\tat android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1345)\n\tat android.app.ActivityThread.performLaunchActivity(ActivityThread.java:3744)\n\tat android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:3950)\n\tat android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:103)\n\tat android.app.servertransaction.TransactionExecutor.executeCallbacks(TransactionExecutor.java:135)\n\tat android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:95)\n\tat android.app.ActivityThread$H.handleMessage(ActivityThread.java:2302)\n\tat android.os.Handler.dispatchMessage(Handler.java:106)\n\tat android.os.Looper.loopOnce(Looper.java:201)\n\tat android.os.Looper.loop(Looper.java:288)\n\tat android.app.ActivityThread.main(ActivityThread.java:8079)\n\tat java.lang.reflect.Method.invoke(Native Method)\n\tat com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:571)\n\tat com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1091)\nCaused by: java.lang.NullPointerException\n\tat com.nexa.mcui.core.color.OSColorHelper$Companion.loadColorAlphaConfigs(OSColorHelper.kt:162)"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 4408,
+        "tid": 4408,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "AndroidRuntime",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 858000000
+        }
+      },
+      "message": "\tat com.nexa.mcui.core.color.OSColorHelper$Companion.access$loadColorAlphaConfigs(OSColorHelper.kt:128)\n\tat com.nexa.mcui.core.color.OSColorHelper.initAttr(OSColorHelper.kt:23)\n\tat com.nexa.mcui.core.AtomicLevelHelper.initAttrs(AtomicLevelHelper.kt:25)\n\tat com.nexa.mcui.widget.OSButton.initAttrs(OSButton.kt:34)\n\tat com.nexa.mcui.widget.OSButton.\u003cinit\u003e(OSButton.kt:28)\n\tat com.nexa.mcui.widget.OSButton.\u003cinit\u003e(OSButton.kt:21)\n\tat com.nexa.mcui.widget.OSButton.\u003cinit\u003e(Unknown Source:11)\n\t... 28 more"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1304,
+        "tid": 4237,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityTaskManager",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 862000000
+        }
+      },
+      "message": "  Force finishing activity com.nexa.demoapp.app/com.nexa.demoapp.widgetdemo.DemoOSButtonActivity"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1304,
+        "tid": 4476,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DropBoxManagerService",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 862000000
+        }
+      },
+      "message": "add tag\u003ddata_app_crash isTagEnabled\u003dtrue flags\u003d0x2"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1162,
+        "tid": 1227,
+        "applicationId": "surfaceflinger",
+        "processName": "surfaceflinger",
+        "tag": "gralloc_x86",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 864000000
+        }
+      },
+      "message": "gralloc_alloc: Creating ashmem region of size 5763072"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 4408,
+        "tid": 4408,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "RenderThread",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 863000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11749): avc: denied { call } for scontext\u003du:r:untrusted_app:s0:c40,c256,c512,c768 tcontext\u003du:r:init:s0 tclass\u003dbinder permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 4408,
+        "tid": 4408,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "RenderThread",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 866000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11750): avc: denied { transfer } for scontext\u003du:r:untrusted_app:s0:c40,c256,c512,c768 tcontext\u003du:r:init:s0 tclass\u003dbinder permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1304,
+        "tid": 4237,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityTaskManager",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 871000000
+        }
+      },
+      "message": "  Force finishing activity com.nexa.demoapp.app/.MainActivity"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1304,
+        "tid": 4237,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "RecentTaskMonitor",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 872000000
+        }
+      },
+      "message": "onTaskFocusChanged [FALSE] 148"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1304,
+        "tid": 4237,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "RecentTaskMonitor",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 872000000
+        }
+      },
+      "message": "onTaskFocusChanged [TRUE] 2 ignoreTFC false"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1457,
+        "tid": 1457,
+        "applicationId": "com.netease.nemu_vapi_android.nemu",
+        "processName": "com.netease.nemu_vapi_android.nemu",
+        "tag": "DropboxReceiver",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 879000000
+        }
+      },
+      "message": "dropbox tag: data_app_crash"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1457,
+        "tid": 1457,
+        "applicationId": "com.netease.nemu_vapi_android.nemu",
+        "processName": "com.netease.nemu_vapi_android.nemu",
+        "tag": "DropboxReceiver",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 879000000
+        }
+      },
+      "message": "dropbox time: 1772089908863"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1457,
+        "tid": 1457,
+        "applicationId": "com.netease.nemu_vapi_android.nemu",
+        "processName": "com.netease.nemu_vapi_android.nemu",
+        "tag": "pool-2-thread-1",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 876000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11751): avc: denied { search } for name\u003d\"dropbox\" dev\u003d\"sdc3\" ino\u003d4849667 scontext\u003du:r:system_app:s0 tcontext\u003du:object_r:dropbox_data_file:s0 tclass\u003ddir permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1457,
+        "tid": 2998,
+        "applicationId": "com.netease.nemu_vapi_android.nemu",
+        "processName": "com.netease.nemu_vapi_android.nemu",
+        "tag": "DropboxReceiver",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 879000000
+        }
+      },
+      "message": "dropbox gz file  /data/system/dropbox/data_app_crash@1772089908863.txt.gz not exist"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1457,
+        "tid": 2998,
+        "applicationId": "com.netease.nemu_vapi_android.nemu",
+        "processName": "com.netease.nemu_vapi_android.nemu",
+        "tag": "DropboxReceiver",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 879000000
+        }
+      },
+      "message": "dropbox file: /data/system/dropbox/data_app_crash@1772089908863.txt is to be tracked"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1457,
+        "tid": 1457,
+        "applicationId": "com.netease.nemu_vapi_android.nemu",
+        "processName": "com.netease.nemu_vapi_android.nemu",
+        "tag": "pool-2-thread-1",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 876000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11752): avc: denied { open } for path\u003d\"/data/system/dropbox/data_app_crash@1772089908863.txt\" dev\u003d\"sdc3\" ino\u003d4850761 scontext\u003du:r:system_app:s0 tcontext\u003du:object_r:dropbox_data_file:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1457,
+        "tid": 1457,
+        "applicationId": "com.netease.nemu_vapi_android.nemu",
+        "processName": "com.netease.nemu_vapi_android.nemu",
+        "tag": "pool-2-thread-1",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 880000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11753): avc: denied { call } for scontext\u003du:r:system_app:s0 tcontext\u003du:r:init:s0 tclass\u003dbinder permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1050,
+        "tid": 1050,
+        "applicationId": "servicemanager",
+        "processName": "servicemanager",
+        "tag": "servicemanager",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 880000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11754): avc: denied { transfer } for scontext\u003du:r:init:s0 tcontext\u003du:r:system_app:s0 tclass\u003dbinder permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 4408,
+        "tid": 4408,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "Process",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 880000000
+        }
+      },
+      "message": "Sending signal. PID: 4408 SIG: 9"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 4408,
+        "tid": 4408,
+        "applicationId": "com.nexa.demoapp.app",
+        "processName": "com.nexa.demoapp.app",
+        "tag": "exa.demoapp.app",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 880000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11755): avc: denied { sendto } for path\u003d\"/dev/socket/logdw\" scontext\u003du:r:untrusted_app:s0:c40,c256,c512,c768 tcontext\u003du:r:init:s0 tclass\u003dunix_dgram_socket permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1304,
+        "tid": 1324,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "RecentTaskMonitor",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 891000000
+        }
+      },
+      "message": "task null or not sub display in notifyDisplayOpened"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1304,
+        "tid": 1324,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "RecentTaskMonitor",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 891000000
+        }
+      },
+      "message": "VAddressShellNotifier#notifyOpenTab :{\"uri\":\"player\\/tab\",\"need_response\":false,\"params\":{\"id\":\"task:2\",\"displayId\":0,\"userId\":0,\"name\":\"Lawnchair\",\"originName\":\"Lawnchair\",\"packageName\":\"app.lawnchair\",\"launcher\":true,\"newTask\":false,\"icon\":\"iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAARtSURBVEiJbZVLbBZVFMd\\/586dKW3TFgrV8g5SisZUfGJIxBIMSHhIiI8dunCBC5W4QGVjcEMiKCsSXCiaGBcuNCQoiBofMagREXWBsVgNRQq0Flta+vWbxz0uZr6Z+bSTnJmbOeee5\\/+cI71v6iojHAJWKIoqgKCqICCQ\\/QPNCK2dBVDWzX2PLQsPs2LmNwxNzePTwcf4YGDH4OXJhTtk7Rt6VoWbUZVMD4pQO4tqyYDgcg6IOp7pfp5HFx9Cyi4ojEVtPP7dqYtWleW4lK+ZWO5mfhS0pLjG6G45w9bOwxCB5vGkUbfJKNsX7J9nNVGT\\/pJCqQr\\/01bOjYA6pbf9CEESQlK+XXxXzzwqVh1pQkQKjoColHzWnCekcuqUxcGvEBduSCENQIe5hMGBOtBEwZFSrJCkpImisUACmgAJuBhwyg9XVqERaYrCgggVIugf7caQkCtWB+oEccr2u+HlDdDs1XiS8Qv5k0PrGZ9sgShVWEchHBt4GIPWLgiSgCTgHMxvjuhdCi9tKJRK7auAGi5Wl7Ht82NUq0EadaxIDBrBycFVvH3+OeT+Ay7Pbq2CziUEWuGF9Ya1tzbyeZ+w9wTEiZaQpjiXEIdTLPTOsKb9KPe2f8tgZT4nrmzi9PV1qD8LWb3faa14qul1h+LiiCicYs9DPhvvaOKrPth7XJmoFs2XNqYjjkKSJMI5l2oyHp4N8Dwfi6sDYxaDQcTH94U9RyaJE2XLXU0Ygd3vl9EOohbrGYzx84YUMakhNRicQFZAyUgTQAURi+fN4LWPI071h6xeJuzeqHhZH3TNhl0PKk+tEQwWg0WwiHqIGjQBq64O7UU1ssQZE7BojqFnkaXqYjbdZmkOlPMjE2y706e5IeDDHyNwft0k0CxKixbKCkNKOHuE68vPMatzkoNdvcwIDDv\\/OMqz7SvpXd7JeNXw9Ugfr\\/z2J1d\\/6aE5XoQYD1RSmGW9aTWpFVepLL7A5LLfqd44RNw2jhF4q3UzbYHlelxl1w33EVYq\\/PzPALe3LyZstgwsGSDs\\/otrU20Ewx009nXR1L80A4BiHTHh3MtcW3mKcO7lPIpW9Xm9dQMr\\/U5UFd94nI9H2f\\/3l\\/wUDXHAbWTr7B6aGhrZOf4ZE\\/4YlZYxKkvOMT7UQev39xBcWIB0nX1Hk1mjIKV5qbCv9QEeabwFEeHsxCBPnHuXK0EEDT54gk5FHOzYzNY5PXxS6efJ0Y\\/Sq1LU1Iy2YJO2YWpQzaugyujkGGfiAV699AWno0tUm8EEFmw6fB0eu4ePE2tEZMAkISrFuFPAtVxFbrqwr36Qk0KQyRANEwi8lKxJJ25JRqMEKlHKa\\/TB1E9gBazRJMdn3iiq0CBoYMGTbJI7CsRlPlnNpqGSjllKBlITFo3zDqjhXwRqa6jOcjpQSuu09gJVV+igcMKKiyg\\/2e4sdUU5e6U1WuZr3mK5bE3SQtIvylKmef6ruP5fnYU6B0v7edi6JHzawxwUpjeSRzXN0i9cndaBEQwv\\/gvpnGOJrI9bzgAAAABJRU5ErkJggg\u003d\u003d\",\"canChangeAppOrientation\":false,\"canReceiveFile\":false,\"pid\":1610,\"uid\":10015,\"action\":\"open\"}}"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1304,
+        "tid": 3798,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 899000000
+        }
+      },
+      "message": "WIN DEATH: Window{5d203c4 u0 com.nexa.demoapp.app/com.nexa.demoapp.app.MainActivity}"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1133,
+        "tid": 1133,
+        "applicationId": "pid-1133",
+        "processName": "pid-1133",
+        "tag": "Zygote",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 900000000
+        }
+      },
+      "message": "Process 4408 exited due to signal 9 (Killed)"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1304,
+        "tid": 1363,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityManager",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 901000000
+        }
+      },
+      "message": "Process com.nexa.demoapp.app (pid 4408) has died: fg  TOP "
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1304,
+        "tid": 1335,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "libprocessgroup",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 902000000
+        }
+      },
+      "message": "Successfully killed process cgroup uid 10040 pid 4408 in 0ms"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1304,
+        "tid": 3798,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "InputManager-JNI",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 902000000
+        }
+      },
+      "message": "Input channel object \u00275d203c4 com.nexa.demoapp.app/com.nexa.demoapp.app.MainActivity (client)\u0027 was disposed without first being removed with the input manager!"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 1078,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 913000000
+        }
+      },
+      "message": "start name: vapi, operation: {\"uri\":\"/tools/cmd\",\"method\":\"POST\",\"params\":{\"action\":\"switch_fps_mode\",\"packageName\":\"\"}}, id: 416"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4478,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 916000000
+        }
+      },
+      "message": "Proxy: use callback: 2081, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/cmd\",\"method\":\"POST\",\"params\":{\"action\":\"switch_fps_mode\",\"packageName\":\"\"}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 0,
+        "tid": 0,
+        "applicationId": "",
+        "processName": "",
+        "tag": "",
+        "timestamp": {
+          "seconds": 0,
+          "nanos": 0
+        }
+      },
+      "message": "---------------------------- PROCESS ENDED (4408) for package com.nexa.demoapp.app ----------------------------"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4478,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 917000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4478,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 918000000
+        }
+      },
+      "message": "Proxy: use callback: 1457, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/cmd\",\"method\":\"POST\",\"params\":{\"action\":\"switch_fps_mode\",\"packageName\":\"\"}}, res: {\"errcode\":0,\"message\":\"OK\"}"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4478,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 919000000
+        }
+      },
+      "message": "Proxy: finish handleNemuInitMessage"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1610,
+        "tid": 1610,
+        "applicationId": "app.lawnchair",
+        "processName": "app.lawnchair",
+        "tag": "FEED",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 928000000
+        }
+      },
+      "message": "1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1610,
+        "tid": 1610,
+        "applicationId": "app.lawnchair",
+        "processName": "app.lawnchair",
+        "tag": "FEED",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 928000000
+        }
+      },
+      "message": "2"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1049,
+        "tid": 1049,
+        "applicationId": "lmkd",
+        "processName": "lmkd",
+        "tag": "lmkd",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 930000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11756): avc: denied { write } for name\u003d\"oom_score_adj\" dev\u003d\"proc\" ino\u003d18471 scontext\u003du:r:init:s0 tcontext\u003du:r:platform_app:s0:c512,c768 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1304,
+        "tid": 1791,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityManager",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 933000000
+        }
+      },
+      "message": "Unable to start service Intent { act\u003dcom.android.launcher3.WINDOW_OVERLAY dat\u003dapp://app.lawnchair:10015?v\u003d7\u0026cv\u003d9 pkg\u003dcom.google.android.googlequicksearchbox } U\u003d0: not found"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1049,
+        "tid": 1049,
+        "applicationId": "lmkd",
+        "processName": "lmkd",
+        "tag": "lmkd",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 936000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11757): avc: denied { write } for name\u003d\"oom_score_adj\" dev\u003d\"proc\" ino\u003d19051 scontext\u003du:r:init:s0 tcontext\u003du:r:system_app:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1162,
+        "tid": 1162,
+        "applicationId": "surfaceflinger",
+        "processName": "surfaceflinger",
+        "tag": "ClientCache",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 946000000
+        }
+      },
+      "message": "failed to get buffer, invalid process token"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 2081,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "WidgetOperateReceiver",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 950000000
+        }
+      },
+      "message": "onReceive: intent \u003d Intent { act\u003dcom.mumu.LAUNCHER_LIFECYCLE flg\u003d0x10 pkg\u003dcom.mumu.store cmp\u003dcom.mumu.store/.widget.receiver.WidgetOperateReceiver (has extras) } action \u003d com.mumu.LAUNCHER_LIFECYCLE"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 2081,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "WidgetOperateReceiver",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 950000000
+        }
+      },
+      "message": "onLauncherLifecycle: launcherLifecycle \u003d ON_RESUME"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 2081,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "WidgetManager",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 950000000
+        }
+      },
+      "message": "updateLauncherLifecycle: launcherLifecycleName \u003d ON_RESUME"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 2081,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "AdBannerWidgetManager",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 956000000
+        }
+      },
+      "message": "onHoverAdBannerFlipper: appWidgetId \u003d 2, isHovered \u003d false, updatePreSwitchHovered \u003d false, updateNextSwitchHovered \u003d false"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1610,
+        "tid": 1789,
+        "applicationId": "app.lawnchair",
+        "processName": "app.lawnchair",
+        "tag": "gralloc_x86",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 961000000
+        }
+      },
+      "message": "gralloc_alloc: Creating ashmem region of size 5763072"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1304,
+        "tid": 1325,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 962000000
+        }
+      },
+      "message": "Failed to deliver inset state change to w\u003dWindow{5d203c4 u0 com.nexa.demoapp.app/com.nexa.demoapp.app.MainActivity EXITING}\nandroid.os.DeadObjectException\n\tat android.os.BinderProxy.transactNative(Native Method)\n\tat android.os.BinderProxy.transact(BinderProxy.java:571)\n\tat android.view.IWindow$Stub$Proxy.insetsControlChanged(IWindow.java:687)\n\tat com.android.server.wm.WindowState.notifyInsetsControlChanged(WindowState.java:4044)\n\tat com.android.server.wm.InsetsStateController.lambda$notifyPendingInsetsControlChanged$6$InsetsStateController(InsetsStateController.java:552)\n\tat com.android.server.wm.InsetsStateController$$ExternalSyntheticLambda1.run(Unknown Source:2)\n\tat com.android.server.wm.WindowAnimator.executeAfterPrepareSurfacesRunnables(WindowAnimator.java:345)\n\tat com.android.server.wm.WindowAnimator.animate(WindowAnimator.java:226)\n\tat com.android.server.wm.WindowAnimator.lambda$new$1$WindowAnimator(WindowAnimator.java:106)\n\tat com.android.server.wm.WindowAnimator$$ExternalSyntheticLambda0.doFrame(Unknown Source:2)\n\tat android.view.Choreographer$CallbackRecord.run(Choreographer.java:1045)\n\tat android.view.Choreographer.doCallbacks(Choreographer.java:845)\n\tat android.view.Choreographer.doFrame(Choreographer.java:775)\n\tat android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1032)\n\tat android.os.Handler.handleCallback(Handler.java:938)\n\tat android.os.Handler.dispatchMessage(Handler.java:99)\n\tat android.os.Looper.loopOnce(Looper.java:201)\n\tat android.os.Looper.loop(Looper.java:288)\n\tat android.os.HandlerThread.run(HandlerThread.java:67)\n\tat com.android.server.ServiceThread.run(ServiceThread.java:44)"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1610,
+        "tid": 4480,
+        "applicationId": "app.lawnchair",
+        "processName": "app.lawnchair",
+        "tag": "app.lawnchair",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 974000000
+        }
+      },
+      "message": "Features: 0 0 0"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1610,
+        "tid": 4480,
+        "applicationId": "app.lawnchair",
+        "processName": "app.lawnchair",
+        "tag": "app.lawnchair",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 974000000
+        }
+      },
+      "message": "vulkan version is 4211011"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1610,
+        "tid": 4480,
+        "applicationId": "app.lawnchair",
+        "processName": "app.lawnchair",
+        "tag": "gralloc_x86",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 977000000
+        }
+      },
+      "message": "gralloc_alloc: Creating ashmem region of size 5763072"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1610,
+        "tid": 4480,
+        "applicationId": "app.lawnchair",
+        "processName": "app.lawnchair",
+        "tag": "gralloc_x86",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 980000000
+        }
+      },
+      "message": "gralloc_alloc: Creating ashmem region of size 5763072"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1304,
+        "tid": 1324,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityManager",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 994000000
+        }
+      },
+      "message": "setHasOverlayUi called on unknown pid: 4408"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1162,
+        "tid": 1162,
+        "applicationId": "surfaceflinger",
+        "processName": "surfaceflinger",
+        "tag": "BpTransactionCompletedListener",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 994000000
+        }
+      },
+      "message": "Failed to transact (-32)"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1304,
+        "tid": 1325,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityTaskManager",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 999000000
+        }
+      },
+      "message": "Can\u0027t find TaskDisplayArea to determine support for multi window. Task id\u003d148 attached\u003dfalse"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1304,
+        "tid": 1325,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityTaskManager",
+        "timestamp": {
+          "seconds": 1772089908,
+          "nanos": 999000000
+        }
+      },
+      "message": "Can\u0027t find TaskDisplayArea to determine support for multi window. Task id\u003d148 attached\u003dfalse"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1304,
+        "tid": 1324,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "RecentTaskMonitor",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 2000000
+        }
+      },
+      "message": "VAddressShellNotifier#notifyCloseTab :{\"uri\":\"player\\/tab\",\"need_response\":false,\"params\":{\"id\":\"task:148\",\"action\":\"close\"}}"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1304,
+        "tid": 1324,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "RecentTaskMonitor",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 3000000
+        }
+      },
+      "message": "broadcast tab closed in android as it\u0027s closed task taskId: 148, elapseTime: 18674"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1457,
+        "tid": 1457,
+        "applicationId": "com.netease.nemu_vapi_android.nemu",
+        "processName": "com.netease.nemu_vapi_android.nemu",
+        "tag": "Watchdog",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 5000000
+        }
+      },
+      "message": "ignore events AppExit: {\"app_name\":\"MCuiDemo\",\"app_package\":\"com.nexa.demoapp.app\",\"event_duration\":0,\"failure_reason\":\"\",\"status_code\":0}"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1457,
+        "tid": 1457,
+        "applicationId": "com.netease.nemu_vapi_android.nemu",
+        "processName": "com.netease.nemu_vapi_android.nemu",
+        "tag": "Watchdog",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 5000000
+        }
+      },
+      "message": "CrashBehavior: call notifyClosing: error is java.lang.NoSuchMethodException: android.app.ActivityManager.getCrashBehaviorDataAndClean [class java.lang.String]"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1997,
+        "tid": 1997,
+        "applicationId": "com.mumu.acc",
+        "processName": "com.mumu.acc",
+        "tag": "AccMsgReceiver",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 6000000
+        }
+      },
+      "message": "AccMsgReceiver: onReceive action \u003d uu.intent.action.STOP_ACCELERATE"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1457,
+        "tid": 2378,
+        "applicationId": "com.netease.nemu_vapi_android.nemu",
+        "processName": "com.netease.nemu_vapi_android.nemu",
+        "tag": "Watchdog",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 7000000
+        }
+      },
+      "message": "upload event: {\"architecture\":\"x86_64\",\"channel\":\"gw-win\",\"country\":\"zh-CN\",\"engine\":\"NEMUX\",\"fchannel\":\"gw-win\",\"language\":\"zh-Hans\",\"mpid\":\"0\",\"package\":\"mumu\",\"product\":\"MuMu5.0\",\"product_version\":\"5.22.0.3094\",\"usage\":\"0\",\"uuid\":\"d8b1f7a1-6f6c-479d-ae4f-46c5204b2845\",\"version\":\"5.22.0.3094\",\"x\":{\"app_elapse\":18,\"app_name\":\"MCuiDemo\",\"app_package\":\"com.nexa.demoapp.app\",\"error\":{\"code\":0,\"msg\":\"ok\"},\"extra\":{\"amp_name\":\"MCuiDemo\",\"ampid\":0,\"is_remote_control\":0},\"token\":\"b31ba9a1-033d-47d1-9e0c-55c33af3b59f\"}}\ttype: ExitAPP\tsign: umm0UGgL+PIXoJwQsPKI7QGxvzQ\u003d\tuid: 1000\tjson:{\"app_elapse\":18,\"app_name\":\"MCuiDemo\",\"app_package\":\"com.nexa.demoapp.app\",\"error\":{\"code\":0,\"msg\":\"ok\"},\"extra\":{\"amp_name\":\"MCuiDemo\",\"ampid\":0,\"is_remote_control\":0},\"token\":\"b31ba9a1-033d-47d1-9e0c-55c33af3b59f\"}"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 1078,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 11000000
+        }
+      },
+      "message": "start name: vapi, operation: {\"uri\":\"/apps\",\"method\":\"GET\",\"params\":{}}, id: 417"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4481,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 16000000
+        }
+      },
+      "message": "Proxy: use callback: 2081, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/apps\",\"method\":\"GET\",\"params\":{}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4481,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 16000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1304,
+        "tid": 3796,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 18000000
+        }
+      },
+      "message": "Foreground service started from background can not have location/camera/microphone access: service com.mumu.acc/.AccService"
+    },
+    {
+      "header": {
+        "logLevel": "VERBOSE",
+        "pid": 1304,
+        "tid": 1333,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 18000000
+        }
+      },
+      "message": "Attempted to start a foreground service (com.mumu.acc/.AccService) with a broken notification (no icon: Notification(channel\u003dacc-service shortcut\u003dnull contentView\u003dnull vibrate\u003dnull sound\u003dnull defaults\u003d0x0 flags\u003d0x40 color\u003d0x00000000 vis\u003dPRIVATE))"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1997,
+        "tid": 1997,
+        "applicationId": "com.mumu.acc",
+        "processName": "com.mumu.acc",
+        "tag": "AccInterceptManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 23000000
+        }
+      },
+      "message": "onAccInterceptConfirm: packageName \u003d com.nexa.demoapp.app, hasAccSuccess \u003d false"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4481,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 32000000
+        }
+      },
+      "message": "Proxy: use callback: 1457, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/apps\",\"method\":\"GET\",\"params\":{}}, res: {\"errcode\":0,\"message\":\"OK\",\"return\":{\"active\":\"app.lawnchair\",\"installed\":[{\"appName\":\"CommonUI\",\"packageName\":\"space.syncore.commonui\",\"version\":\"1.0\",\"versionCode\":1},{\"appName\":\"MiniCui\",\"packageName\":\"com.nexa.minicui.app\",\"version\":\"1.0\",\"versionCode\":1},{\"appName\":\"DrawTest\",\"packageName\":\"com.nexa.drawtest\",\"version\":\"1.0\",\"versionCode\":1},{\"appName\":\"MCuiDemo\",\"packageName\":\"com.nexa.demoapp.app\",\"version\":\"1.0\",\"versionCode\":1}],\"recent\":[]}}"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4481,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 32000000
+        }
+      },
+      "message": "Proxy: finish handleNemuInitMessage"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1457,
+        "tid": 2378,
+        "applicationId": "com.netease.nemu_vapi_android.nemu",
+        "processName": "com.netease.nemu_vapi_android.nemu",
+        "tag": "Watchdog",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 48000000
+        }
+      },
+      "message": "upload server response: {\"errcode\": 100, \"errmsg\": \"ok\"}"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1457,
+        "tid": 2378,
+        "applicationId": "com.netease.nemu_vapi_android.nemu",
+        "processName": "com.netease.nemu_vapi_android.nemu",
+        "tag": "Watchdog",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 48000000
+        }
+      },
+      "message": "upload result: true"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1304,
+        "tid": 1315,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "System",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 128000000
+        }
+      },
+      "message": "A resource failed to call close. "
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1304,
+        "tid": 1315,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "System",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 128000000
+        }
+      },
+      "message": "A resource failed to call close. "
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1304,
+        "tid": 1315,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "System",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 128000000
+        }
+      },
+      "message": "A resource failed to call release. "
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1304,
+        "tid": 1315,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "System",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 128000000
+        }
+      },
+      "message": "A resource failed to call close. "
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1304,
+        "tid": 1315,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "System",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 129000000
+        }
+      },
+      "message": "A resource failed to call close. "
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 2476,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "AdBannerWidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 206000000
+        }
+      },
+      "message": "onHoverAdBannerFlipper: newIsHovered \u003d false"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 2476,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "AdBannerWidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 206000000
+        }
+      },
+      "message": "prepareAdBannerFlipperHover: isHovered \u003d false  false  false"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 1078,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 327000000
+        }
+      },
+      "message": "start name: vapi, operation: {\"uri\":\"/tools/inputdevice\",\"method\":\"POST\",\"params\":{\"action\":\"set_input_device_list\",\"device\":8,\"packageName\":\"app.lawnchair\",\"pid\":1610,\"uid\":10015}}, id: 418"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 1078,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 328000000
+        }
+      },
+      "message": "start name: vapi, operation: {\"uri\":\"/tools/cmd\",\"method\":\"POST\",\"params\":{\"action\":\"switch_fps_mode\",\"packageName\":\"\"}}, id: 419"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4483,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 328000000
+        }
+      },
+      "message": "Proxy: use callback: 2081, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/cmd\",\"method\":\"POST\",\"params\":{\"action\":\"switch_fps_mode\",\"packageName\":\"\"}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4483,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 329000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 1078,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 331000000
+        }
+      },
+      "message": "start name: vapi, operation: {\"uri\":\"/tools/inputdevice\",\"method\":\"POST\",\"params\":{\"action\":\"set_input_device_list\",\"device\":8,\"packageName\":\"app.lawnchair\",\"pid\":1610,\"uid\":10015}}, id: 420"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 1078,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 333000000
+        }
+      },
+      "message": "start name: vapi, operation: {\"uri\":\"/tools/inputdevice\",\"method\":\"POST\",\"params\":{\"action\":\"set_input_device_list\",\"device\":8,\"packageName\":\"app.lawnchair\",\"pid\":1610,\"uid\":10015}}, id: 421"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 1078,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 335000000
+        }
+      },
+      "message": "start name: vapi, operation: {\"uri\":\"/tools/cmd\",\"method\":\"POST\",\"params\":{\"action\":\"switch_fps_mode\",\"packageName\":\"\"}}, id: 422"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 1078,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 335000000
+        }
+      },
+      "message": "start name: vapi, operation: {\"uri\":\"/tools/inputdevice\",\"method\":\"POST\",\"params\":{\"action\":\"set_input_device_list\",\"device\":8,\"packageName\":\"app.lawnchair\",\"pid\":1610,\"uid\":10015}}, id: 423"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 1078,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 336000000
+        }
+      },
+      "message": "start name: vapi, operation: {\"uri\":\"/tools/inputdevice\",\"method\":\"POST\",\"params\":{\"action\":\"set_gamepad_guid\",\"guid\":\"off\",\"name\":\"off\",\"type\":\"off\"}}, id: 424"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4486,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 336000000
+        }
+      },
+      "message": "Proxy: use callback: 2081, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/cmd\",\"method\":\"POST\",\"params\":{\"action\":\"switch_fps_mode\",\"packageName\":\"\"}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4486,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 336000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4488,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 337000000
+        }
+      },
+      "message": "Proxy: use callback: 2081, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/inputdevice\",\"method\":\"POST\",\"params\":{\"action\":\"set_gamepad_guid\",\"guid\":\"off\",\"name\":\"off\",\"type\":\"off\"}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4488,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 337000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4482,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 337000000
+        }
+      },
+      "message": "Proxy: use callback: 2081, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/inputdevice\",\"method\":\"POST\",\"params\":{\"action\":\"set_input_device_list\",\"device\":8,\"packageName\":\"app.lawnchair\",\"pid\":1610,\"uid\":10015}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4482,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 337000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4487,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 337000000
+        }
+      },
+      "message": "Proxy: use callback: 2081, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/inputdevice\",\"method\":\"POST\",\"params\":{\"action\":\"set_input_device_list\",\"device\":8,\"packageName\":\"app.lawnchair\",\"pid\":1610,\"uid\":10015}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4487,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 337000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 1078,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 337000000
+        }
+      },
+      "message": "start name: vapi, operation: {\"uri\":\"/tools/inputdevice\",\"method\":\"POST\",\"params\":{\"action\":\"set_input_device_list\",\"device\":8,\"packageName\":\"app.lawnchair\",\"pid\":1610,\"uid\":10015}}, id: 425"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 1078,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 338000000
+        }
+      },
+      "message": "start name: vapi, operation: {\"uri\":\"/tools/inputdevice\",\"method\":\"POST\",\"params\":{\"action\":\"set_gamepad_guid\",\"guid\":\"off\",\"name\":\"off\",\"type\":\"off\"}}, id: 426"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 1078,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 338000000
+        }
+      },
+      "message": "start name: vapi, operation: {\"uri\":\"/tools/inputdevice\",\"method\":\"POST\",\"params\":{\"action\":\"set_input_device_list\",\"device\":8,\"packageName\":\"app.lawnchair\",\"pid\":1610,\"uid\":10015}}, id: 427"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4487,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 339000000
+        }
+      },
+      "message": "Proxy: use callback: 1457, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/inputdevice\",\"method\":\"POST\",\"params\":{\"action\":\"set_input_device_list\",\"device\":8,\"packageName\":\"app.lawnchair\",\"pid\":1610,\"uid\":10015}}, res: {\"errcode\":0,\"message\":\"OK\"}"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4487,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 339000000
+        }
+      },
+      "message": "Proxy: finish handleNemuInitMessage"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4485,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 340000000
+        }
+      },
+      "message": "Proxy: use callback: 2081, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/inputdevice\",\"method\":\"POST\",\"params\":{\"action\":\"set_input_device_list\",\"device\":8,\"packageName\":\"app.lawnchair\",\"pid\":1610,\"uid\":10015}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4485,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 340000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4491,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 341000000
+        }
+      },
+      "message": "Proxy: use callback: 2081, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/inputdevice\",\"method\":\"POST\",\"params\":{\"action\":\"set_input_device_list\",\"device\":8,\"packageName\":\"app.lawnchair\",\"pid\":1610,\"uid\":10015}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4491,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 341000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4489,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 344000000
+        }
+      },
+      "message": "Proxy: use callback: 2081, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/inputdevice\",\"method\":\"POST\",\"params\":{\"action\":\"set_input_device_list\",\"device\":8,\"packageName\":\"app.lawnchair\",\"pid\":1610,\"uid\":10015}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4489,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 344000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4482,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 347000000
+        }
+      },
+      "message": "Proxy: use callback: 1457, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/inputdevice\",\"method\":\"POST\",\"params\":{\"action\":\"set_input_device_list\",\"device\":8,\"packageName\":\"app.lawnchair\",\"pid\":1610,\"uid\":10015}}, res: {\"errcode\":0,\"message\":\"OK\"}"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4482,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 347000000
+        }
+      },
+      "message": "Proxy: finish handleNemuInitMessage"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4485,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 347000000
+        }
+      },
+      "message": "Proxy: use callback: 1457, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/inputdevice\",\"method\":\"POST\",\"params\":{\"action\":\"set_input_device_list\",\"device\":8,\"packageName\":\"app.lawnchair\",\"pid\":1610,\"uid\":10015}}, res: {\"errcode\":0,\"message\":\"OK\"}"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4485,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 347000000
+        }
+      },
+      "message": "Proxy: finish handleNemuInitMessage"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4486,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 348000000
+        }
+      },
+      "message": "Proxy: use callback: 1457, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/cmd\",\"method\":\"POST\",\"params\":{\"action\":\"switch_fps_mode\",\"packageName\":\"\"}}, res: {\"errcode\":0,\"message\":\"OK\"}"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4486,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 348000000
+        }
+      },
+      "message": "Proxy: finish handleNemuInitMessage"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4489,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 348000000
+        }
+      },
+      "message": "Proxy: use callback: 1457, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/inputdevice\",\"method\":\"POST\",\"params\":{\"action\":\"set_input_device_list\",\"device\":8,\"packageName\":\"app.lawnchair\",\"pid\":1610,\"uid\":10015}}, res: {\"errcode\":0,\"message\":\"OK\"}"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4489,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 348000000
+        }
+      },
+      "message": "Proxy: finish handleNemuInitMessage"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4484,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 348000000
+        }
+      },
+      "message": "Proxy: use callback: 2081, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/inputdevice\",\"method\":\"POST\",\"params\":{\"action\":\"set_input_device_list\",\"device\":8,\"packageName\":\"app.lawnchair\",\"pid\":1610,\"uid\":10015}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4484,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 348000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4490,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 349000000
+        }
+      },
+      "message": "Proxy: use callback: 2081, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/inputdevice\",\"method\":\"POST\",\"params\":{\"action\":\"set_gamepad_guid\",\"guid\":\"off\",\"name\":\"off\",\"type\":\"off\"}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4490,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 349000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4483,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 349000000
+        }
+      },
+      "message": "Proxy: use callback: 1457, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/cmd\",\"method\":\"POST\",\"params\":{\"action\":\"switch_fps_mode\",\"packageName\":\"\"}}, res: {\"errcode\":0,\"message\":\"OK\"}"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4483,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 349000000
+        }
+      },
+      "message": "Proxy: finish handleNemuInitMessage"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4488,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 350000000
+        }
+      },
+      "message": "Proxy: use callback: 1457, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/inputdevice\",\"method\":\"POST\",\"params\":{\"action\":\"set_gamepad_guid\",\"guid\":\"off\",\"name\":\"off\",\"type\":\"off\"}}, res: {\"errcode\":0,\"message\":\"OK\"}"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4488,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 350000000
+        }
+      },
+      "message": "Proxy: finish handleNemuInitMessage"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4490,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 351000000
+        }
+      },
+      "message": "Proxy: use callback: 1457, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/inputdevice\",\"method\":\"POST\",\"params\":{\"action\":\"set_gamepad_guid\",\"guid\":\"off\",\"name\":\"off\",\"type\":\"off\"}}, res: {\"errcode\":0,\"message\":\"OK\"}"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4490,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 351000000
+        }
+      },
+      "message": "Proxy: finish handleNemuInitMessage"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4491,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 352000000
+        }
+      },
+      "message": "Proxy: use callback: 1457, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/inputdevice\",\"method\":\"POST\",\"params\":{\"action\":\"set_input_device_list\",\"device\":8,\"packageName\":\"app.lawnchair\",\"pid\":1610,\"uid\":10015}}, res: {\"errcode\":0,\"message\":\"OK\"}"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4484,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 352000000
+        }
+      },
+      "message": "Proxy: use callback: 1457, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/inputdevice\",\"method\":\"POST\",\"params\":{\"action\":\"set_input_device_list\",\"device\":8,\"packageName\":\"app.lawnchair\",\"pid\":1610,\"uid\":10015}}, res: {\"errcode\":0,\"message\":\"OK\"}"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4484,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 352000000
+        }
+      },
+      "message": "Proxy: finish handleNemuInitMessage"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4491,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 353000000
+        }
+      },
+      "message": "Proxy: finish handleNemuInitMessage"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1304,
+        "tid": 1324,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityTaskManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 368000000
+        }
+      },
+      "message": "Activity top resumed state loss timeout for ActivityRecord{f76002 u0 com.nexa.demoapp.app/com.nexa.demoapp.widgetdemo.DemoOSButtonActivity t-1 f}}"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 2081,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "WidgetOperateReceiver",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 481000000
+        }
+      },
+      "message": "onReceive: intent \u003d Intent { act\u003dandroid.appwidget.action.MUMU_HOVER_AD_BANNER_FLIPPER flg\u003d0x10000010 pkg\u003dcom.mumu.store cmp\u003dcom.mumu.store/.widget.receiver.WidgetOperateReceiver bnds\u003d[111,141][474,386] (has extras) } action \u003d android.appwidget.action.MUMU_HOVER_AD_BANNER_FLIPPER"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 2081,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "AdBannerWidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 482000000
+        }
+      },
+      "message": "onHoverAdBannerFlipper: appWidgetId \u003d 2, isHovered \u003d true, updatePreSwitchHovered \u003d false, updateNextSwitchHovered \u003d false"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "AdBannerWidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 482000000
+        }
+      },
+      "message": "prepareAdBannerFlipperHover: isHovered \u003d true  false  false"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "AdBannerWidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 482000000
+        }
+      },
+      "message": "prepareAdBannerFlipperHover: start"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "AdBannerWidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 483000000
+        }
+      },
+      "message": "restoreWidgetUIByUpdated: ignoreWidgetFlipper \u003d true"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "AdBannerWidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 484000000
+        }
+      },
+      "message": "restoreWidgetUIByUpdated: appWidgetId \u003d 2"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "WidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 494000000
+        }
+      },
+      "message": "getWidgetRootSize: "
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "WidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 496000000
+        }
+      },
+      "message": "getDefaultWidgetPadding: resourcesId \u003d 17105168"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "WidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 496000000
+        }
+      },
+      "message": "getDefaultWidgetPadding: resourcesId \u003d 17105170"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "WidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 497000000
+        }
+      },
+      "message": "getDefaultWidgetPadding: resourcesId \u003d 17105169"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "WidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 498000000
+        }
+      },
+      "message": "getDefaultWidgetPadding: resourcesId \u003d 17105167"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "WidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 498000000
+        }
+      },
+      "message": "getDefaultWidgetPadding: resourcesId \u003d 17105168"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "WidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 499000000
+        }
+      },
+      "message": "getDefaultWidgetPadding: resourcesId \u003d 17105170"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "WidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 500000000
+        }
+      },
+      "message": "getDefaultWidgetPadding: resourcesId \u003d 17105169"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "WidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 500000000
+        }
+      },
+      "message": "getDefaultWidgetPadding: resourcesId \u003d 17105167"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "AdBannerWidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 503000000
+        }
+      },
+      "message": "formatWidgetDataIfNeed: dataList has data, size \u003d 1"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "AdBannerWidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 503000000
+        }
+      },
+      "message": "formatWidgetData: appWidgetId \u003d 2"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "AdBannerWidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 503000000
+        }
+      },
+      "message": "formatWidgetCustomUIByData: adBannerDescMarginEnd \u003d 42.23, widgetDataSize \u003d 1"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "AdBannerWidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 504000000
+        }
+      },
+      "message": "formatCurrentWidgetUIByData: widgetDataIndex \u003d 0, widgetFlipperIndex \u003d 0, preWidgetDataIndex \u003d 0, preWidgetFlipperIndex \u003d 0"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "AdBannerWidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 504000000
+        }
+      },
+      "message": "prepareAdBannerFlipperHover: isHovered \u003d true exceptedScaleXY \u003d 1.05 adBannerFlipperScaleXY \u003d 1.0"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "AdBannerWidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 504000000
+        }
+      },
+      "message": "prepareAdBannerFlipperHover: newFlipperScaleXY \u003d 1.01"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "AdBannerWidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 504000000
+        }
+      },
+      "message": "updateAppWidget: partiallyUpdated \u003d false"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 2081,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "WidgetOperateReceiver",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 532000000
+        }
+      },
+      "message": "onReceive: intent \u003d Intent { act\u003dandroid.appwidget.action.MUMU_HOVER_AD_BANNER_FLIPPER flg\u003d0x10000010 pkg\u003dcom.mumu.store cmp\u003dcom.mumu.store/.widget.receiver.WidgetOperateReceiver bnds\u003d[111,141][474,386] (has extras) } action \u003d android.appwidget.action.MUMU_HOVER_AD_BANNER_FLIPPER"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 2081,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "AdBannerWidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 534000000
+        }
+      },
+      "message": "onHoverAdBannerFlipper: appWidgetId \u003d 2, isHovered \u003d false, updatePreSwitchHovered \u003d false, updateNextSwitchHovered \u003d false"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 3427,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "AdBannerWidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 536000000
+        }
+      },
+      "message": "prepareAdBannerFlipperHover: newFlipperScaleXY \u003d 1.02"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 3427,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "AdBannerWidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 536000000
+        }
+      },
+      "message": "updateAppWidget: partiallyUpdated \u003d false"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 3427,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "System.err",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 540000000
+        }
+      },
+      "message": "kotlinx.coroutines.JobCancellationException: G0 was cancelled; job\u003dG0{Cancelling}@cc1aa2e"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "AdBannerWidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 737000000
+        }
+      },
+      "message": "onHoverAdBannerFlipper: newIsHovered \u003d false"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "AdBannerWidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 738000000
+        }
+      },
+      "message": "prepareAdBannerFlipperHover: isHovered \u003d false  false  false"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "AdBannerWidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 738000000
+        }
+      },
+      "message": "prepareAdBannerFlipperHover: start"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "AdBannerWidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 738000000
+        }
+      },
+      "message": "restoreWidgetUIByUpdated: ignoreWidgetFlipper \u003d false"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "AdBannerWidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 738000000
+        }
+      },
+      "message": "restoreWidgetUIByUpdated: appWidgetId \u003d 2"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "WidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 744000000
+        }
+      },
+      "message": "getWidgetRootSize: "
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "WidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 748000000
+        }
+      },
+      "message": "getDefaultWidgetPadding: resourcesId \u003d 17105168"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "WidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 748000000
+        }
+      },
+      "message": "getDefaultWidgetPadding: resourcesId \u003d 17105170"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "WidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 749000000
+        }
+      },
+      "message": "getDefaultWidgetPadding: resourcesId \u003d 17105169"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "WidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 749000000
+        }
+      },
+      "message": "getDefaultWidgetPadding: resourcesId \u003d 17105167"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "WidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 750000000
+        }
+      },
+      "message": "getDefaultWidgetPadding: resourcesId \u003d 17105168"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "WidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 750000000
+        }
+      },
+      "message": "getDefaultWidgetPadding: resourcesId \u003d 17105170"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "WidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 751000000
+        }
+      },
+      "message": "getDefaultWidgetPadding: resourcesId \u003d 17105169"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "WidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 751000000
+        }
+      },
+      "message": "getDefaultWidgetPadding: resourcesId \u003d 17105167"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "AdBannerWidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 754000000
+        }
+      },
+      "message": "formatWidgetDataIfNeed: dataList has data, size \u003d 1"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "AdBannerWidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 754000000
+        }
+      },
+      "message": "formatWidgetData: appWidgetId \u003d 2"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "AdBannerWidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 754000000
+        }
+      },
+      "message": "formatWidgetCustomUIByData: adBannerDescMarginEnd \u003d 42.23, widgetDataSize \u003d 1"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "AdBannerWidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 754000000
+        }
+      },
+      "message": "formatCurrentWidgetUIByData: widgetDataIndex \u003d 0, widgetFlipperIndex \u003d 0, preWidgetDataIndex \u003d 0, preWidgetFlipperIndex \u003d 0"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "AdBannerWidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 754000000
+        }
+      },
+      "message": "prepareAdBannerFlipperHover: isHovered \u003d false exceptedScaleXY \u003d 1.0 adBannerFlipperScaleXY \u003d 1.02"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "AdBannerWidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 754000000
+        }
+      },
+      "message": "prepareAdBannerFlipperHover: newFlipperScaleXY \u003d 1.01"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "AdBannerWidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 754000000
+        }
+      },
+      "message": "updateAppWidget: partiallyUpdated \u003d false"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "AdBannerWidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 784000000
+        }
+      },
+      "message": "prepareAdBannerFlipperHover: newFlipperScaleXY \u003d 1.0"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2081,
+        "tid": 4373,
+        "applicationId": "com.mumu.store",
+        "processName": "com.mumu.store",
+        "tag": "AdBannerWidgetManager",
+        "timestamp": {
+          "seconds": 1772089909,
+          "nanos": 784000000
+        }
+      },
+      "message": "updateAppWidget: partiallyUpdated \u003d false"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2352,
+        "tid": 2352,
+        "applicationId": "com.android.phone",
+        "processName": "com.android.phone",
+        "tag": "m.android.phone",
+        "timestamp": {
+          "seconds": 1772089911,
+          "nanos": 130000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11760): avc: denied { sendto } for path\u003d\"/dev/socket/logdw\" scontext\u003du:r:radio:s0 tcontext\u003du:r:init:s0 tclass\u003dunix_dgram_socket permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2352,
+        "tid": 2352,
+        "applicationId": "com.android.phone",
+        "processName": "com.android.phone",
+        "tag": "m.android.phone",
+        "timestamp": {
+          "seconds": 1772089911,
+          "nanos": 130000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11761): avc: denied { call } for scontext\u003du:r:radio:s0 tcontext\u003du:r:init:s0 tclass\u003dbinder permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1183,
+        "tid": 1183,
+        "applicationId": "rild",
+        "processName": "rild",
+        "tag": "rild",
+        "timestamp": {
+          "seconds": 1772089911,
+          "nanos": 130000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11762): avc: denied { call } for scontext\u003du:r:init:s0 tcontext\u003du:r:radio:s0 tclass\u003dbinder permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1050,
+        "tid": 1050,
+        "applicationId": "servicemanager",
+        "processName": "servicemanager",
+        "tag": "servicemanager",
+        "timestamp": {
+          "seconds": 1772089911,
+          "nanos": 133000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11763): avc: denied { transfer } for scontext\u003du:r:init:s0 tcontext\u003du:r:radio:s0 tclass\u003dbinder permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1304,
+        "tid": 1978,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "TaskPersister",
+        "timestamp": {
+          "seconds": 1772089911,
+          "nanos": 256000000
+        }
+      },
+      "message": "File error accessing recents directory (directory doesn\u0027t exist?)."
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 1078,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089911,
+          "nanos": 957000000
+        }
+      },
+      "message": "start name: vapi, operation: {\"uri\":\"/tools/cmd\",\"method\":\"POST\",\"params\":{\"action\":\"switch_fps_mode\",\"packageName\":\"\"}}, id: 428"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 1078,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089911,
+          "nanos": 957000000
+        }
+      },
+      "message": "start name: vapi, operation: {\"uri\":\"/svma\",\"method\":\"POST\",\"params\":{\"action\":\"request_display_framerate\",\"display_id\":\"0\",\"high_fps\":60,\"low_fps\":60}}, id: 429"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4492,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089911,
+          "nanos": 958000000
+        }
+      },
+      "message": "Proxy: use callback: 2081, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/cmd\",\"method\":\"POST\",\"params\":{\"action\":\"switch_fps_mode\",\"packageName\":\"\"}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4492,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089911,
+          "nanos": 958000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4493,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089911,
+          "nanos": 958000000
+        }
+      },
+      "message": "Proxy: use callback: 2081, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/svma\",\"method\":\"POST\",\"params\":{\"action\":\"request_display_framerate\",\"display_id\":\"0\",\"high_fps\":60,\"low_fps\":60}}, res: "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4493,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089911,
+          "nanos": 958000000
+        }
+      },
+      "message": "Proxy: not handleNemuInitMessage, use next callback"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4493,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089911,
+          "nanos": 959000000
+        }
+      },
+      "message": "Proxy: use callback: 1457, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/svma\",\"method\":\"POST\",\"params\":{\"action\":\"request_display_framerate\",\"display_id\":\"0\",\"high_fps\":60,\"low_fps\":60}}, res: {\"errcode\":0,\"message\":\"OK\"}"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4493,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089911,
+          "nanos": 959000000
+        }
+      },
+      "message": "Proxy: finish handleNemuInitMessage"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4492,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089911,
+          "nanos": 959000000
+        }
+      },
+      "message": "Proxy: use callback: 1457, handleNemuInitMessage, name: vapi, params: {\"uri\":\"/tools/cmd\",\"method\":\"POST\",\"params\":{\"action\":\"switch_fps_mode\",\"packageName\":\"\"}}, res: {\"errcode\":0,\"message\":\"OK\"}"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1066,
+        "tid": 4492,
+        "applicationId": "nemuinit",
+        "processName": "nemuinit",
+        "tag": "nemuinit",
+        "timestamp": {
+          "seconds": 1772089911,
+          "nanos": 959000000
+        }
+      },
+      "message": "Proxy: finish handleNemuInitMessage"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1304,
+        "tid": 1555,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "SntpClient",
+        "timestamp": {
+          "seconds": 1772089912,
+          "nanos": 805000000
+        }
+      },
+      "message": "request time failed: java.net.SocketTimeoutException: Poll timed out"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1304,
+        "tid": 1555,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "SntpClient",
+        "timestamp": {
+          "seconds": 1772089917,
+          "nanos": 808000000
+        }
+      },
+      "message": "request time failed: java.net.SocketTimeoutException: Poll timed out"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1304,
+        "tid": 1304,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1772089919,
+          "nanos": 30000000
+        }
+      },
+      "message": "removeWindowToken: Attempted to remove non-existing token: android.os.Binder@1aaa2d8"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1304,
+        "tid": 1555,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "SntpClient",
+        "timestamp": {
+          "seconds": 1772089922,
+          "nanos": 809000000
+        }
+      },
+      "message": "request time failed: java.net.SocketTimeoutException: Poll timed out"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1304,
+        "tid": 1555,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "SntpClient",
+        "timestamp": {
+          "seconds": 1772089922,
+          "nanos": 809000000
+        }
+      },
+      "message": "request time failed"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 4494,
+        "tid": 4494,
+        "applicationId": "pid-4494",
+        "processName": "pid-4494",
+        "tag": "getprop",
+        "timestamp": {
+          "seconds": 1772089930,
+          "nanos": 940000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11764): avc: denied { open } for path\u003d\"/dev/__properties__/u:object_r:aac_drc_prop:s0\" dev\u003d\"tmpfs\" ino\u003d9158 scontext\u003du:r:adbd:s0 tcontext\u003du:object_r:aac_drc_prop:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 4494,
+        "tid": 4494,
+        "applicationId": "pid-4494",
+        "processName": "pid-4494",
+        "tag": "getprop",
+        "timestamp": {
+          "seconds": 1772089930,
+          "nanos": 940000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11765): avc: denied { getattr } for path\u003d\"/dev/__properties__/u:object_r:aac_drc_prop:s0\" dev\u003d\"tmpfs\" ino\u003d9158 scontext\u003du:r:adbd:s0 tcontext\u003du:object_r:aac_drc_prop:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 4494,
+        "tid": 4494,
+        "applicationId": "pid-4494",
+        "processName": "pid-4494",
+        "tag": "getprop",
+        "timestamp": {
+          "seconds": 1772089930,
+          "nanos": 940000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11766): avc: denied { map } for path\u003d\"/dev/__properties__/u:object_r:aac_drc_prop:s0\" dev\u003d\"tmpfs\" ino\u003d9158 scontext\u003du:r:adbd:s0 tcontext\u003du:object_r:aac_drc_prop:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 4494,
+        "tid": 4494,
+        "applicationId": "pid-4494",
+        "processName": "pid-4494",
+        "tag": "getprop",
+        "timestamp": {
+          "seconds": 1772089930,
+          "nanos": 940000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11767): avc: denied { open } for path\u003d\"/dev/__properties__/u:object_r:ab_update_gki_prop:s0\" dev\u003d\"tmpfs\" ino\u003d9160 scontext\u003du:r:adbd:s0 tcontext\u003du:object_r:ab_update_gki_prop:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 4494,
+        "tid": 4494,
+        "applicationId": "pid-4494",
+        "processName": "pid-4494",
+        "tag": "getprop",
+        "timestamp": {
+          "seconds": 1772089930,
+          "nanos": 940000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11768): avc: denied { getattr } for path\u003d\"/dev/__properties__/u:object_r:ab_update_gki_prop:s0\" dev\u003d\"tmpfs\" ino\u003d9160 scontext\u003du:r:adbd:s0 tcontext\u003du:object_r:ab_update_gki_prop:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 4494,
+        "tid": 4494,
+        "applicationId": "pid-4494",
+        "processName": "pid-4494",
+        "tag": "getprop",
+        "timestamp": {
+          "seconds": 1772089930,
+          "nanos": 940000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:11769): avc: denied { map } for path\u003d\"/dev/__properties__/u:object_r:ab_update_gki_prop:s0\" dev\u003d\"tmpfs\" ino\u003d9160 scontext\u003du:r:adbd:s0 tcontext\u003du:object_r:ab_update_gki_prop:s0 tclass\u003dfile permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1155,
+        "tid": 1155,
+        "applicationId": "android.hardware.wifi@1.0-service",
+        "processName": "android.hardware.wifi@1.0-service",
+        "tag": "wifi@1.0-servic",
+        "timestamp": {
+          "seconds": 1772089933,
+          "nanos": 520000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:12186): avc: denied { write } for scontext\u003du:r:init:s0 tcontext\u003du:r:init:s0 tclass\u003dnetlink_route_socket permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1155,
+        "tid": 1155,
+        "applicationId": "android.hardware.wifi@1.0-service",
+        "processName": "android.hardware.wifi@1.0-service",
+        "tag": "wifi@1.0-servic",
+        "timestamp": {
+          "seconds": 1772089933,
+          "nanos": 520000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:12187): avc: denied { nlmsg_readpriv } for scontext\u003du:r:init:s0 tcontext\u003du:r:init:s0 tclass\u003dnetlink_route_socket permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1155,
+        "tid": 1155,
+        "applicationId": "android.hardware.wifi@1.0-service",
+        "processName": "android.hardware.wifi@1.0-service",
+        "tag": "wifi@1.0-servic",
+        "timestamp": {
+          "seconds": 1772089933,
+          "nanos": 520000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:12188): avc: denied { read } for scontext\u003du:r:init:s0 tcontext\u003du:r:init:s0 tclass\u003dnetlink_route_socket permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1060,
+        "tid": 1060,
+        "applicationId": "vold",
+        "processName": "vold",
+        "tag": "Binder:1060_2",
+        "timestamp": {
+          "seconds": 1772089950,
+          "nanos": 3000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:12189): avc: denied { read } for scontext\u003du:r:init:s0 tcontext\u003du:r:init:s0 tclass\u003dnetlink_kobject_uevent_socket permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1132,
+        "tid": 1132,
+        "applicationId": "netd",
+        "processName": "netd",
+        "tag": "netd",
+        "timestamp": {
+          "seconds": 1772089950,
+          "nanos": 3000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:12190): avc: denied { call } for scontext\u003du:r:init:s0 tcontext\u003du:r:network_stack:s0 tclass\u003dbinder permissive\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1567,
+        "tid": 1567,
+        "applicationId": "com.android.networkstack.process",
+        "processName": "com.android.networkstack.process",
+        "tag": "IpClient.wlan0",
+        "timestamp": {
+          "seconds": 1772089955,
+          "nanos": 123000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:12191): avc: denied { call } for scontext\u003du:r:network_stack:s0 tcontext\u003du:r:init:s0 tclass\u003dbinder permissive\u003d1"
+    }
+  ]
+}
