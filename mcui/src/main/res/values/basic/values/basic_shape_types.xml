@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="shape_type_rectangle">0</integer>
+    <integer name="shape_type_oval">1</integer>
+    <integer name="shape_type_round_rectangle">2</integer>
+    <integer name="shape_type_custom">3</integer>
+</resources>

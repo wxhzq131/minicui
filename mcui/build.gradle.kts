@@ -32,6 +32,19 @@ android {
     kotlinOptions {
         jvmTarget = "11"
     }
+    sourceSets {
+        getByName("main") {
+            res.srcDirs(
+                "src/main/res/values/widget_styles",
+                "src/main/res/values/attrs_export",
+                "src/main/res/values/attr_styles",
+                "src/main/res/values/schemes",
+                "src/main/res/values/basic",
+                "src/main/res/values",
+                "src/main/res",
+            )
+        }
+    }
 }
 
 dependencies {

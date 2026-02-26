@@ -31,9 +31,9 @@ android {
     sourceSets {
         getByName("main") {
             res.srcDirs(
-                "src/main/res/layout/app",
-                "src/main/res/layout/playground",
                 "src/main/res/layout/widgetdemo",
+                "src/main/res/layout/playground",
+                "src/main/res/layout/app",
                 "src/main/res/layout",
                 "src/main/res",
             )
