@@ -1,12 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="os_style_text_size_default">
-        <item name="core_text_size">@array/core_scheme_text_size_plaintext</item>
-    </style>
-    <style name="os_style_text_size_heading">
+    <style name="os_text_size_default" parent="os_text_size_plaintext" />
+    <style name="os_text_size_heading">
         <item name="core_text_size">@array/core_scheme_text_size_heading</item>
     </style>
-    <style name="os_style_text_size_plaintext">
+    <style name="os_text_size_plaintext">
         <item name="core_text_size">@array/core_scheme_text_size_plaintext</item>
     </style>
 </resources>

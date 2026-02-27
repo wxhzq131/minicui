@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="os_shape_type_default" parent="os_shape_type_rectangle" />
+    <style name="os_shape_type_rectangle">
+        <item name="core_shape_type">@integer/shape_type_rectangle</item>
+    </style>
+    <style name="os_shape_type_oval">
+        <item name="core_shape_type">@integer/shape_type_oval</item>
+    </style>
+    <style name="os_shape_type_round_rect">
+        <item name="core_shape_type">@integer/shape_type_round_rectangle</item>
+    </style>
+    <style name="os_shape_type_custom">
+        <item name="core_shape_type">@integer/shape_type_custom</item>
+    </style>
+</resources>

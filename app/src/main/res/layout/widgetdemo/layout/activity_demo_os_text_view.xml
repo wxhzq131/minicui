@@ -4,14 +4,46 @@
     android:layout_height="match_parent"
     xmlns:app="http://schemas.android.com/apk/res-auto">
 
-    <com.nexa.mcui.widget.OSTextView
-        android:id="@+id/os_text_view"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintLeft_toLeftOf="parent"
-        app:layout_constraintRight_toRightOf="parent"
-        android:text="点击更换效果"/>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <com.nexa.mcui.widget.OSTextView
+            android:id="@+id/os_text_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toTopOf="parent"
+            android:text="默认不带任何style"/>
+
+<!--        <com.nexa.mcui.widget.OSTextView-->
+<!--            android:id="@+id/os_text_view"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            app:layout_constraintTop_toTopOf="parent"-->
+<!--            app:os_text_color="@style/os_text_color_brand"-->
+<!--            android:text="点击更换效果"/>-->
+
+<!--        <com.nexa.mcui.widget.OSTextView-->
+<!--            android:id="@+id/os_text_view_1"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            app:layout_constraintTop_toTopOf="@+id/os_text_view"-->
+<!--            android:layout_marginTop="10dp"-->
+<!--            style="@style/os_text_view_heading_brand"-->
+<!--            android:text="style=heading_brand"/>-->
+
+        <com.nexa.mcui.widget.OSTextView
+            android:id="@+id/os_text_view_2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toTopOf="@+id/os_text_view_1"
+            style="@style/os_text_view_heading_brand"
+            app:os_text_size="@style/os_text_size_plaintext"
+            app:os_text_color="@style/os_text_color_normal"
+            android:text="style=plaintext"/>
+    </LinearLayout>
+
+
 
 </androidx.constraintlayout.widget.ConstraintLayout>

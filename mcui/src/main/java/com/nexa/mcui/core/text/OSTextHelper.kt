@@ -4,7 +4,6 @@ import android.content.Context
 import android.content.res.TypedArray
 import android.graphics.Canvas
 import android.util.AttributeSet
-import android.util.Log
 import android.view.View
 import android.widget.TextView
 import com.nexa.mcui.R
@@ -27,7 +26,7 @@ class OSTextHelper(helper: AtomicLevelHelper): OSBaseHelper(helper) {
 
     companion object {
         private const val TAG = "OSTextHelper"
-        private val OS_STYLE_TEXT_VIEW_DEFAULT_RES_ID = R.style.os_style_text_view_default
+        private val OS_STYLE_TEXT_VIEW_DEFAULT_RES_ID = R.style.os_text_view_default
     }
 
 
@@ -46,7 +45,7 @@ class OSTextHelper(helper: AtomicLevelHelper): OSBaseHelper(helper) {
         var coreAttrsText: TypedArray?
         try {
             // 字体大小
-            val textSizeId = oSAttrsText.getResourceId(R.styleable.OSAttrsText_os_style_text_size, 0)
+            val textSizeId = oSAttrsText.getResourceId(R.styleable.OSAttrsText_os_text_size, 0)
             if (textSizeId > 0) {
                 coreAttrsText = context.obtainStyledAttributes(textSizeId, R.styleable.CoreAttrsText)
                 coreAttrsText.getResourceId(R.styleable.CoreAttrsText_core_text_size, INVALID_SCHEME_ID).takeIf {
@@ -59,11 +58,11 @@ class OSTextHelper(helper: AtomicLevelHelper): OSBaseHelper(helper) {
             }
 
             //字体颜色
-            val colorResId = oSAttrsText.getResourceId(R.styleable.OSAttrsText_os_style_text_color, 0)
+            val colorResId = oSAttrsText.getResourceId(R.styleable.OSAttrsText_os_text_color, 0)
             if (colorResId > 0) {
                 coreAttrsText = context.obtainStyledAttributes(colorResId, R.styleable.CoreAttrsText)
-                textColorSchemeResID = coreAttrsText.getResourceId(R.styleable.OSAttrsText_os_style_text_color, INVALID_SCHEME_ID)
-                textAlphaSchemeResID = coreAttrsText.getResourceId(R.styleable.OSAttrsText_os_style_text_alpha, INVALID_SCHEME_ID)
+                textColorSchemeResID = coreAttrsText.getResourceId(R.styleable.OSAttrsText_os_text_color, INVALID_SCHEME_ID)
+                textAlphaSchemeResID = coreAttrsText.getResourceId(R.styleable.OSAttrsText_os_text_alpha, INVALID_SCHEME_ID)
                 setTextColorWithState(viewStateIndex)
             }
         } finally {
@@ -85,21 +84,15 @@ class OSTextHelper(helper: AtomicLevelHelper): OSBaseHelper(helper) {
 
     override fun onStateChange(state: Int, inOrOutStatus: Int) {
         val statusStr = if (inOrOutStatus == 0) "EXIT" else "ENTER"
-        Log.d(TAG, "========== onStateChange START ==========")
-        Log.d(TAG, "state=$state, status=$statusStr")
 
         // inOrOutStatus: 0 = 退出状态, 1 = 进入状态
         if (inOrOutStatus == 0) {
-            Log.d(TAG, "【EXIT】退出状态 $state")
-            Log.d(TAG, "========== onStateChange END (EXIT) ==========")
             return
         }
 
         // 进入状态时直接更新属性
         setTextSizeWithState(state)
         setTextColorWithState(state)
-
-        Log.d(TAG, "========== onStateChange END (SUCCESS) ==========")
     }
 
     override fun getHelperType(): Int {

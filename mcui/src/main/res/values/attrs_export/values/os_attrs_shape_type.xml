@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="OSAttrsShapeType">
+        <attr name="os_shape_type" format="reference" />
+    </declare-styleable>
+</resources>

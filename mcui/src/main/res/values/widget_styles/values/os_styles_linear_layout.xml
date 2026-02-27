@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="os_linear_layout_default">
+        <item name="os_shape_type">@style/os_shape_type_default</item>
+    </style>
+    <style name="os_linear_layout_oval_shadow">
+        <item name="os_shape_type">@style/os_shape_type_oval</item>
+    </style>
+</resources>

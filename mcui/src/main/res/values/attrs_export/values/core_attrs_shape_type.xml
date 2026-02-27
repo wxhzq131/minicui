@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="CoreAttrsShapeType">
+        <attr name="core_shape_type" format="reference">
+            <enum name="rectangle" value="0" />  <!-- 矩形 -->
+            <enum name="oval" value="1" />       <!-- 椭圆 -->
+            <enum name="roundRect" value="2" />  <!-- 圆角矩形 -->
+            <enum name="custom" value="3" />     <!-- 自定义圆角 -->
+        </attr>
+        <!--圆角则可以指定角度-->
+        <attr name="core_corner_radius" format="reference" />
+        <!--启动custom则可以指定四个角的角度-->
+        <attr name="core_corner_top_left_radius" format="reference" />
+        <attr name="core_corner_top_right_radius" format="reference" />
+        <attr name="core_corner_bottom_left_radius" format="reference" />
+        <attr name="core_corner_bottom_right_radius" format="reference" />
+    </declare-styleable>
+
+    <declare-styleable name="CoreAttrsShapeCornerRadius">
+
+    </declare-styleable>
+</resources>

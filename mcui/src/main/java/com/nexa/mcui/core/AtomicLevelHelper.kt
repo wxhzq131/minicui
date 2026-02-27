@@ -8,6 +8,7 @@ import com.nexa.mcui.core.viewstate.OSViewStateHelper
 import java.lang.ref.WeakReference
 import androidx.annotation.StringDef
 import com.nexa.mcui.core.color.OSColorHelper
+import com.nexa.mcui.core.shadow.OSShadowHelper
 import com.nexa.mcui.core.shape.OSShapeHelper
 import com.nexa.mcui.core.text.OSTextHelper
 
@@ -25,10 +26,14 @@ class AtomicLevelHelper(target: OSTarget) {
             initAttr(context, attrs, defStyle)
             helperList.add(this)
         }
-//        OSShapeHelper(this).apply {
-//            initAttr(context, attrs, defStyle)
-//            helperList.add(this)
-//        }
+        OSShapeHelper(this).apply {
+            initAttr(context, attrs, defStyle)
+            helperList.add(this)
+        }
+        OSShadowHelper(this).apply {
+            initAttr(context, attrs, defStyle)
+            helperList.add(this)
+        }
         OSTextHelper(this).apply {
             initAttr(context, attrs, defStyle)
             helperList.add(this)
