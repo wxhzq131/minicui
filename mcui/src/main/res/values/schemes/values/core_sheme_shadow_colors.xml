@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="core_scheme_shadow_color_default">
+        <item>@color/color_text_normal</item>
+    </array>
+</resources>

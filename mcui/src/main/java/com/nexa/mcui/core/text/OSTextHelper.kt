@@ -64,6 +64,7 @@ class OSTextHelper(helper: AtomicLevelHelper): OSBaseHelper(helper) {
                 textColorSchemeResID = coreAttrsText.getResourceId(R.styleable.OSAttrsText_os_text_color, INVALID_SCHEME_ID)
                 textAlphaSchemeResID = coreAttrsText.getResourceId(R.styleable.OSAttrsText_os_text_alpha, INVALID_SCHEME_ID)
                 setTextColorWithState(viewStateIndex)
+                coreAttrsText.recycle()
             }
         } finally {
             oSAttrsText.recycle()

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="os_shadow_default" parent="os_shadow_darkness_normal_alpha_6" />
+    <style name="os_shadow_default_normal_alpha_6">
+        <item name="core_shadow_type">@integer/shadow_type_default</item>
+        <item name="core_shadow_color">@array/core_scheme_shadow_color_default</item>
+        <item name="core_shadow_alpha">@array/core_scheme_shadow_alpha_6</item>
+    </style>
+    <style name="os_shadow_default_normal_alpha_12">
+        <item name="core_shadow_type">@integer/shadow_type_default</item>
+        <item name="core_shadow_color">@array/core_scheme_shadow_color_default</item>
+        <item name="core_shadow_alpha">@array/core_scheme_shadow_alpha_12</item>
+    </style>
+    <style name="os_shadow_darkness_normal_alpha_6">
+        <item name="core_shadow_type">@integer/shadow_type_darkness</item>
+        <item name="core_shadow_color">@array/core_scheme_shadow_color_default</item>
+        <item name="core_shadow_alpha">@array/core_scheme_shadow_alpha_6</item>
+    </style>
+    <style name="os_shadow_darkness_normal_alpha_12">
+        <item name="core_shadow_type">@integer/shadow_type_darkness</item>
+        <item name="core_shadow_color">@array/core_scheme_shadow_color_default</item>
+        <item name="core_shadow_alpha">@array/core_scheme_shadow_alpha_12</item>
+    </style>
+</resources>

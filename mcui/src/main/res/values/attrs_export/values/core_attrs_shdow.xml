@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="CoreAttrsShadow">
+        <attr name="core_shadow_type" format="enum">
+            <enum name="defaultType" value="0" />
+            <enum name="darkness" value="1" />
+        </attr>
+        <attr name="core_shadow_color" format="reference" />
+        <attr name="core_shadow_alpha" format="reference" />
+    </declare-styleable>
+</resources>

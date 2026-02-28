@@ -176,6 +176,12 @@ class OSShapeHelper(helper: AtomicLevelHelper): OSBaseHelper(helper) {
         }
     }
 
+    override fun updateAttr(context: Context, newStyleId: Int) {
+        super.updateAttr(context, newStyleId)
+        initAttr(context, null, newStyleId)
+        updatePath()
+    }
+
     fun getShapePath() = path
 
     private sealed class OSShape {

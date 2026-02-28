@@ -165,7 +165,7 @@ class OSColorHelper(helper: AtomicLevelHelper) : OSBaseHelper(helper) {
                 // 使用 ApplicationContext 避免 Activity 泄漏
                 val appContext = context.applicationContext
 
-                ColorsAlphasConfig.getTextColorArrayResList().forEach { colorArrayResID ->
+                ColorsAlphasConfig.getColorArrayResList().forEach { colorArrayResID ->
                     COLOR_CONFIG_MAP[colorArrayResID] = LoadResUtils.loadResIDArrayToMap(
                         appContext,
                         colorArrayResID,
@@ -173,7 +173,7 @@ class OSColorHelper(helper: AtomicLevelHelper) : OSBaseHelper(helper) {
                     )
                 }
 
-                ColorsAlphasConfig.getTextAlphaArrayResList().forEach { alphaArrayResID ->
+                ColorsAlphasConfig.getAlphaArrayResList().forEach { alphaArrayResID ->
                     ALPHA_CONFIG_MAP[alphaArrayResID] = LoadResUtils.loadResIDArrayToMap(
                         appContext,
                         alphaArrayResID,

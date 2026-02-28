@@ -23,9 +23,7 @@ class OSLinearLayout: LinearLayout, OSTarget {
 
     override fun onSizeChanged(w: Int, h: Int, oldw: Int, oldh: Int) {
         super.onSizeChanged(w, h, oldw, oldh)
-        debugLog("onSizeChanged")
         atomicLevelHelper.onSizeChanged(w, h, oldw, oldh)
-
     }
 
     override fun getTargetAtomicLevelHelper(): AtomicLevelHelper {

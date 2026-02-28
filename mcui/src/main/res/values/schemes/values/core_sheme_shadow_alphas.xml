@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="core_scheme_shadow_alpha_6">
+        <item>@integer/alpha_6</item>
+    </array>
+
+    <array name="core_scheme_shadow_alpha_12">
+        <item>@integer/alpha_12</item>
+    </array>
+</resources>
